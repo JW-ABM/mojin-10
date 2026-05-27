@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>东京华人按摩SPA | 上门推拿·足疗·全身放松 | 悦舒Tokyo</title>
+<meta name="description" content="东京华人专业按摩SPA，提供上门推拿、足疗、全身放松、肩颈调理。中文沟通，华人技师，LINE/微信预约，东京23区上门服务。">
+<meta name="keywords" content="东京按摩,日本华人按摩,东京SPA,东京推拿,东京足疗,上门按摩东京,华人按摩师">
+<meta property="og:title" content="东京华人按摩SPA · 悦舒Tokyo | 上门推拿足疗">
+<meta property="og:description" content="东京华人专业按摩，上门推拿足疗全身放松，中文沟通，LINE/微信预约，23区覆盖。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org","@type":"HealthAndBeautyBusiness",
+  "name":"悦舒Tokyo","description":"东京华人专业按摩SPA上门服务",
+  "areaServed":{"@type":"City","name":"Tokyo","addressCountry":"JP"},
+  "availableLanguage":["Chinese","Japanese"],
+  "serviceType":["推拿","足疗","全身按摩","肩颈调理","SPA护理"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --stone:#2A2420;--stone-m:#3A3430;--stone-l:#5A5450;
+  --sage:#6B8C6E;--sage-l:#EAF0EA;--sage-d:#4A6A4D;
+  --gold:#B8903A;--gold-l:#D4AE58;--gold-pale:#FBF5E8;
+  --cream:#FAF6F0;--sand:#F2EBE0;--white:#FFFDF9;
+  --ink:#1A1410;--muted:#8A7A6A;--border:#E0D4C4;
+  --dark:#120E0A;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Noto Sans SC',sans-serif;background:var(--cream);color:var(--ink);line-height:1.75;font-size:15px}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:100;background:rgba(250,246,240,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:58px}
+.logo{display:flex;align-items:center;gap:.7rem}
+.logo-icon{width:36px;height:36px;background:var(--sage);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1rem}
+.logo-text{font-family:'Noto Serif SC',serif;font-weight:700;font-size:1.1rem;color:var(--ink);letter-spacing:.04em}
+.logo-sub{font-size:.6rem;color:var(--muted);display:block;letter-spacing:.14em}
+.nav-links{display:flex;gap:1.8rem;list-style:none}
+.nav-links a{font-size:.8rem;color:var(--muted);text-decoration:none;transition:color .2s}
+.nav-links a:hover{color:var(--sage)}
+.nav-cta{background:var(--sage);color:white;padding:.42rem 1.3rem;border-radius:20px;font-size:.8rem;font-weight:700;text-decoration:none;transition:background .2s}
+.nav-cta:hover{background:var(--sage-d)}
+
+/* HERO */
+.hero{min-height:94vh;display:grid;grid-template-columns:1fr 1.1fr;overflow:hidden}
+.hero-left{display:flex;flex-direction:column;justify-content:center;padding:5rem 3rem 4rem 2rem;background:var(--sand);position:relative}
+.hero-left::before{content:'悦';position:absolute;right:2rem;bottom:3rem;font-family:'Noto Serif SC',serif;font-size:14rem;color:rgba(107,140,110,.05);pointer-events:none;line-height:1}
+.hero-eyebrow{font-size:.72rem;letter-spacing:.22em;color:var(--sage);text-transform:uppercase;margin-bottom:1.4rem;display:flex;align-items:center;gap:.7rem}
+.hero-eyebrow::before{content:'';width:28px;height:1px;background:var(--sage)}
+h1.hero-h1{font-family:'Noto Serif SC',serif;font-size:clamp(1.8rem,3.8vw,3rem);line-height:1.3;color:var(--ink);margin-bottom:1rem;font-weight:700}
+h1.hero-h1 em{color:var(--sage);font-style:italic}
+.hero-desc{font-size:.92rem;color:var(--muted);max-width:380px;line-height:1.9;margin-bottom:2rem;padding-left:1rem;border-left:2px solid var(--gold)}
+.hero-perks{display:flex;flex-direction:column;gap:.5rem;margin-bottom:2rem}
+.perk{display:flex;align-items:center;gap:.5rem;font-size:.82rem;color:var(--ink)}
+.perk-dot{width:6px;height:6px;border-radius:50%;background:var(--sage);flex-shrink:0}
+.hero-btns{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn-sage{background:var(--sage);color:white;padding:.82rem 1.8rem;border-radius:4px;font-size:.88rem;font-weight:700;text-decoration:none;transition:all .2s;display:inline-flex;align-items:center;gap:.4rem}
+.btn-sage:hover{background:var(--sage-d);transform:translateY(-2px);box-shadow:0 6px 20px rgba(107,140,110,.25)}
+.btn-outline{border:1.5px solid var(--border);color:var(--stone-m);padding:.82rem 1.8rem;border-radius:4px;font-size:.88rem;text-decoration:none;transition:all .2s;background:transparent;display:inline-flex;align-items:center;gap:.4rem}
+.btn-outline:hover{border-color:var(--sage);color:var(--sage)}
+/* 右侧场景图 */
+.hero-right{position:relative;overflow:hidden;background:var(--dark)}
+.hero-right svg{width:100%;height:100%;display:block}
+
+/* SECTION */
+section{padding:5rem 2rem;position:relative}
+.container{max-width:1100px;margin:0 auto}
+.sec-label{font-size:.7rem;letter-spacing:.2em;color:var(--sage);text-transform:uppercase;margin-bottom:.4rem;display:flex;align-items:center;gap:.6rem}
+.sec-label::after{content:'';flex:1;height:1px;background:var(--border)}
+.sec-title{font-family:'Noto Serif SC',serif;font-size:clamp(1.5rem,3vw,2rem);color:var(--ink);margin-bottom:.6rem;font-weight:700}
+.sec-desc{font-size:.88rem;color:var(--muted);max-width:520px;margin-bottom:2.8rem;line-height:1.9}
+
+/* SERVICES */
+#services{background:var(--white)}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.svc-card{background:var(--cream);border:1px solid var(--border);border-radius:12px;padding:1.8rem;transition:all .3s;position:relative;overflow:hidden}
+.svc-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--sage),var(--gold));transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.svc-card:hover{transform:translateY(-4px);box-shadow:0 12px 36px rgba(107,140,110,.12);background:var(--white)}
+.svc-card:hover::before{transform:scaleX(1)}
+.svc-ico{width:50px;height:50px;background:var(--sage-l);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.4rem;margin-bottom:1rem}
+.svc-name{font-family:'Noto Serif SC',serif;font-size:1rem;font-weight:700;color:var(--ink);margin-bottom:.4rem}
+.svc-desc{font-size:.82rem;color:var(--muted);line-height:1.8;margin-bottom:1rem}
+.svc-price{font-family:'Noto Serif SC',serif;font-size:1.2rem;color:var(--sage);font-weight:600}
+.svc-price small{font-family:'Noto Sans SC',sans-serif;font-size:.72rem;color:var(--muted);font-weight:400}
+.svc-duration{font-size:.74rem;color:var(--muted);margin-top:.2rem}
+
+/* THERAPISTS */
+#therapists{background:var(--sand)}
+.therapist-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem}
+.therapist-card{background:var(--white);border:1px solid var(--border);border-radius:12px;overflow:hidden;transition:all .3s}
+.therapist-card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(107,140,110,.1)}
+.therapist-img{height:200px;overflow:hidden;background:var(--sage-l);position:relative}
+.therapist-img svg{width:100%;height:100%;display:block}
+.therapist-body{padding:1.4rem}
+.therapist-name{font-family:'Noto Serif SC',serif;font-size:1rem;font-weight:700;color:var(--ink);margin-bottom:.2rem}
+.therapist-title{font-size:.78rem;color:var(--sage);margin-bottom:.6rem;font-weight:500}
+.therapist-desc{font-size:.8rem;color:var(--muted);line-height:1.75}
+.therapist-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.8rem}
+.ttag{font-size:.68rem;background:var(--sage-l);color:var(--sage-d);padding:.16rem .55rem;border-radius:2px}
+
+/* GALLERY */
+#gallery{background:var(--cream)}
+.gallery-mosaic{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:180px;gap:4px}
+.gm{overflow:hidden;position:relative;cursor:pointer;background:var(--sand)}
+.gm.tall{grid-row:span 2}
+.gm svg{width:100%;height:100%;display:block;transition:transform .5s}
+.gm:hover svg{transform:scale(1.06)}
+.gm-label{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(26,20,16,.65));color:white;font-size:.74rem;padding:1.2rem .8rem .5rem;opacity:0;transition:opacity .3s}
+.gm:hover .gm-label{opacity:1}
+
+/* WHY */
+#why{background:var(--white)}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem}
+.why-card{padding:1.8rem;border:1px solid var(--border);border-radius:12px;background:var(--cream);transition:border-color .25s}
+.why-card:hover{border-color:var(--sage)}
+.why-ico{width:44px;height:44px;background:var(--sage-l);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.2rem;margin-bottom:1rem}
+.why-title{font-family:'Noto Serif SC',serif;font-size:.95rem;font-weight:700;color:var(--ink);margin-bottom:.3rem}
+.why-desc{font-size:.8rem;color:var(--muted);line-height:1.8}
+
+/* PROCESS */
+#process{background:var(--sage-l)}
+.proc-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+.proc-steps::before{content:'';position:absolute;top:28px;left:12.5%;right:12.5%;height:1px;background:rgba(107,140,110,.3)}
+.pstep{text-align:center;padding:0 .8rem}
+.pstep-dot{width:56px;height:56px;border-radius:50%;border:2px solid var(--sage);background:white;display:flex;align-items:center;justify-content:center;font-family:'Noto Serif SC',serif;font-size:1.3rem;color:var(--sage);margin:0 auto 1rem;position:relative;z-index:1;box-shadow:0 4px 12px rgba(107,140,110,.15)}
+.pstep-title{font-size:.88rem;font-weight:700;color:var(--ink);margin-bottom:.3rem}
+.pstep-desc{font-size:.76rem;color:var(--muted);line-height:1.7}
+
+/* REVIEWS */
+#reviews{background:var(--sand)}
+.rv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.rv-card{background:var(--white);border:1px solid var(--border);border-radius:12px;padding:1.6rem;position:relative}
+.rv-card::before{content:'';position:absolute;top:0;left:0;width:3px;height:100%;background:var(--sage);border-radius:12px 0 0 12px}
+.rv-stars{color:var(--gold-l);font-size:.88rem;letter-spacing:.08em;margin-bottom:.7rem}
+.rv-text{font-size:.86rem;color:var(--ink);line-height:1.85;margin-bottom:1rem}
+.rv-author{font-size:.78rem;font-weight:700;color:var(--sage-d)}
+.rv-detail{font-size:.72rem;color:var(--muted)}
+
+/* FAQ */
+#faq{background:var(--white)}
+.faq-list{max-width:760px;display:flex;flex-direction:column;gap:.8rem}
+.faq-item{border:1px solid var(--border);border-radius:10px;cursor:pointer;background:var(--cream);transition:border-color .2s}
+.faq-item:hover,.faq-item.open{border-color:var(--sage)}
+.faq-q{padding:1rem 1.2rem;font-size:.9rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:.5rem;user-select:none}
+.faq-ico{width:22px;height:22px;border-radius:50%;background:var(--sage-l);color:var(--sage);display:flex;align-items:center;justify-content:center;font-size:.9rem;flex-shrink:0;transition:all .25s}
+.faq-item.open .faq-ico{background:var(--sage);color:white;transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem 1rem;font-size:.83rem;color:var(--muted);line-height:1.85;display:none}
+.faq-item.open .faq-a{display:block}
+
+/* CTA */
+#cta{background:var(--stone);position:relative;overflow:hidden}
+#cta::before{content:'';position:absolute;top:-100px;right:-100px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(107,140,110,.12),transparent)}
+.cta-inner{max-width:680px;margin:0 auto;text-align:center;position:relative;z-index:1}
+.cta-title{font-family:'Noto Serif SC',serif;font-size:clamp(1.6rem,3.5vw,2.5rem);font-weight:700;color:white;margin-bottom:.7rem}
+.cta-sub{color:rgba(255,255,255,.65);font-size:.9rem;margin-bottom:2.5rem;line-height:1.85}
+.cta-btns{display:flex;justify-content:center;gap:.8rem;flex-wrap:wrap;margin-bottom:1rem}
+.cta-btn{background:var(--sage);color:white;padding:.9rem 2rem;border-radius:4px;font-size:.9rem;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:.45rem;transition:all .2s}
+.cta-btn:hover{background:var(--sage-d);transform:translateY(-2px)}
+.cta-btn.outline{background:transparent;color:rgba(255,255,255,.85);border:1.5px solid rgba(255,255,255,.3)}
+.cta-btn.outline:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.6)}
+.cta-note{font-size:.76rem;color:rgba(255,255,255,.45)}
+
+footer{background:var(--dark);color:rgba(255,255,255,.4);text-align:center;padding:2rem;font-size:.8rem}
+footer strong{color:rgba(255,255,255,.7)}
+footer a{color:rgba(255,255,255,.4);text-decoration:none}
+footer a:hover{color:var(--sage)}
+
+@media(max-width:768px){
+  .hero{grid-template-columns:1fr}
+  .hero-right{height:280px}
+  .hero-left{padding:3rem 1.5rem 2rem}
+  .hero-left::before{display:none}
+  .gallery-mosaic{grid-template-columns:1fr 1fr;grid-auto-rows:150px}
+  .proc-steps{grid-template-columns:1fr 1fr}
+  .proc-steps::before{display:none}
+  .nav-links{display:none}
+  section{padding:3.5rem 1.5rem}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">
+    <div class="logo-icon">🌿</div>
+    <div>
+      <div class="logo-text">悦舒 Tokyo</div>
+      <span class="logo-sub">YUESHU · 东京华人按摩SPA</span>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#services">服务项目</a></li>
+    <li><a href="#therapists">技师介绍</a></li>
+    <li><a href="#why">为什么选我们</a></li>
+    <li><a href="#process">预约流程</a></li>
+    <li><a href="#reviews">评价</a></li>
+  </ul>
+  <a href="#cta" class="nav-cta">立即预约</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-left">
+    <div class="hero-eyebrow">东京 · 上门按摩SPA</div>
+    <h1 class="hero-h1">
+      不用出门<br>
+      <em>舒缓一整天</em>的疲惫
+    </h1>
+    <p class="hero-desc">华人专业技师上门服务，推拿、足疗、全身放松、肩颈调理，中文沟通，当天可约，东京23区覆盖。</p>
+    <div class="hero-perks">
+      <div class="perk"><div class="perk-dot"></div>上门服务，不用出门</div>
+      <div class="perk"><div class="perk-dot"></div>华人技师，中文沟通</div>
+      <div class="perk"><div class="perk-dot"></div>专业手法，持证上岗</div>
+      <div class="perk"><div class="perk-dot"></div>男女技师均可选择</div>
+      <div class="perk"><div class="perk-dot"></div>当天预约，准时到达</div>
+    </div>
+    <div class="hero-btns">
+      <a href="#cta" class="btn-sage">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        LINE 立即预约
+      </a>
+      <a href="#services" class="btn-outline">查看服务项目</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <svg viewBox="0 0 560 760" xmlns="http://www.w3.org/2000/svg">
+      <rect width="560" height="760" fill="#120E0A"/>
+      <defs>
+        <radialGradient id="spaglow" cx="50%" cy="45%" r="55%">
+          <stop offset="0%" stop-color="#6B8C6E" stop-opacity=".12"/>
+          <stop offset="100%" stop-color="transparent"/>
+        </radialGradient>
+        <linearGradient id="spafade" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#F2EBE0"/>
+          <stop offset="15%" stop-color="transparent"/>
+        </linearGradient>
+      </defs>
+      <rect width="560" height="760" fill="url(#spaglow)"/>
+      <!-- 竹子背景 -->
+      <g opacity=".12" stroke="#6B8C6E" stroke-width="8" fill="none">
+        <line x1="60" y1="0" x2="60" y2="760"/>
+        <line x1="100" y1="0" x2="100" y2="760"/>
+        <line x1="460" y1="0" x2="460" y2="760"/>
+        <line x1="500" y1="0" x2="500" y2="760"/>
+      </g>
+      <g opacity=".08" stroke="#6B8C6E" stroke-width="1">
+        <line x1="60" y1="120" x2="100" y2="120"/>
+        <line x1="60" y1="240" x2="100" y2="240"/>
+        <line x1="60" y1="360" x2="100" y2="360"/>
+        <line x1="60" y1="480" x2="100" y2="480"/>
+        <line x1="60" y1="600" x2="100" y2="600"/>
+        <line x1="460" y1="150" x2="500" y2="150"/>
+        <line x1="460" y1="300" x2="500" y2="300"/>
+        <line x1="460" y1="450" x2="500" y2="450"/>
+        <line x1="460" y1="600" x2="500" y2="600"/>
+      </g>
+      <!-- 按摩床 -->
+      <rect x="90" y="340" width="380" height="140" rx="8" fill="#2A2018" opacity=".95"/>
+      <rect x="90" y="340" width="380" height="140" rx="8" fill="none" stroke="#3A3028" stroke-width="1.5"/>
+      <!-- 床垫 -->
+      <rect x="95" y="345" width="370" height="130" rx="6" fill="#3A3028"/>
+      <rect x="100" y="350" width="360" height="120" rx="5" fill="#C8B890" opacity=".15"/>
+      <!-- 床单纹理线 -->
+      <g stroke="#C8B890" stroke-width=".5" opacity=".1">
+        <line x1="95" y1="370" x2="465" y2="370"/>
+        <line x1="95" y1="390" x2="465" y2="390"/>
+        <line x1="95" y1="410" x2="465" y2="410"/>
+        <line x1="95" y1="430" x2="465" y2="430"/>
+        <line x1="95" y1="450" x2="465" y2="450"/>
+      </g>
+      <!-- 躺着的人（轮廓） -->
+      <!-- 头部 -->
+      <ellipse cx="160" cy="390" rx="30" ry="35" fill="#C4A070" opacity=".7"/>
+      <ellipse cx="160" cy="378" rx="22" ry="16" fill="#C4A070" opacity=".5"/>
+      <!-- 身体 -->
+      <path d="M145,418 Q160,430 280,435 Q360,436 420,428 L420,460 Q360,468 280,467 Q160,462 145,450Z" fill="#C4A070" opacity=".35"/>
+      <!-- 手臂 -->
+      <path d="M178,418 L130,450 Q118,456 112,448" stroke="#C4A070" stroke-width="14" fill="none" stroke-linecap="round" opacity=".35"/>
+      <!-- 按摩巾 -->
+      <rect x="150" y="424" width="270" height="46" rx="4" fill="#E8DCC8" opacity=".2"/>
+      <!-- 技师的手（按摩动作） -->
+      <ellipse cx="280" cy="410" rx="22" ry="14" fill="#B8906A" opacity=".6"/>
+      <ellipse cx="310" cy="406" rx="18" ry="12" fill="#B8906A" opacity=".5"/>
+      <!-- 精油瓶 -->
+      <rect x="430" y="320" width="20" height="50" rx="4" fill="#8B6B3A" opacity=".8"/>
+      <rect x="432" y="318" width="16" height="8" rx="3" fill="#A07840" opacity=".7"/>
+      <rect x="435" y="308" width="10" height="12" rx="2" fill="#C49A50" opacity=".6"/>
+      <!-- 精油瓶2 -->
+      <rect x="458" y="328" width="16" height="42" rx="3" fill="#6B8C6E" opacity=".7"/>
+      <rect x="460" y="326" width="12" height="6" rx="2" fill="#7A9C7A" opacity=".6"/>
+      <!-- 蜡烛 -->
+      <rect x="118" y="308" width="24" height="36" rx="3" fill="#F5E8C0" opacity=".6"/>
+      <path d="M130,308 Q131,295 130,290" stroke="#F8C040" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <ellipse cx="130" cy="290" rx="4" ry="5" fill="#FFD840" opacity=".7"/>
+      <!-- 烛光晕 -->
+      <ellipse cx="130" cy="292" rx="16" ry="18" fill="#FFD840" opacity=".06"/>
+      <!-- 蜡烛2 -->
+      <rect x="408" y="318" width="18" height="28" rx="2" fill="#F5E8C0" opacity=".55"/>
+      <path d="M417,318 Q418,308 417,303" stroke="#F8C040" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <ellipse cx="417" cy="303" rx="3" ry="4" fill="#FFD840" opacity=".65"/>
+      <!-- 花瓣装饰 -->
+      <g opacity=".3">
+        <ellipse cx="200" cy="350" rx="6" ry="10" fill="#E8C0B8" transform="rotate(-30 200 350)"/>
+        <ellipse cx="212" cy="344" rx="6" ry="10" fill="#E8C0B8" transform="rotate(10 212 344)"/>
+        <ellipse cx="225" cy="348" rx="6" ry="10" fill="#E8C0B8" transform="rotate(40 225 348)"/>
+        <circle cx="212" cy="350" r="5" fill="#F5D0C8"/>
+      </g>
+      <g opacity=".25">
+        <ellipse cx="340" cy="345" rx="5" ry="9" fill="#C8D8B8" transform="rotate(-20 340 345)"/>
+        <ellipse cx="352" cy="340" rx="5" ry="9" fill="#C8D8B8" transform="rotate(15 352 340)"/>
+        <circle cx="348" cy="346" r="4" fill="#D8E8C8"/>
+      </g>
+      <!-- 床脚 -->
+      <rect x="100" y="478" width="16" height="24" rx="3" fill="#1E1810"/>
+      <rect x="444" y="478" width="16" height="24" rx="3" fill="#1E1810"/>
+      <rect x="100" y="340" width="16" height="20" rx="3" fill="#1E1810"/>
+      <rect x="444" y="340" width="16" height="20" rx="3" fill="#1E1810"/>
+      <!-- 地板木纹 -->
+      <rect x="0" y="500" width="560" height="260" fill="#1A1410"/>
+      <g stroke="#221A12" stroke-width="1" opacity=".6">
+        <line x1="0" y1="520" x2="560" y2="520"/>
+        <line x1="0" y1="548" x2="560" y2="548"/>
+        <line x1="0" y1="576" x2="560" y2="576"/>
+        <line x1="0" y1="604" x2="560" y2="604"/>
+        <line x1="0" y1="632" x2="560" y2="632"/>
+        <line x1="140" y1="500" x2="140" y2="760"/>
+        <line x1="280" y1="500" x2="280" y2="760"/>
+        <line x1="420" y1="500" x2="420" y2="760"/>
+      </g>
+      <!-- 地毯 -->
+      <rect x="60" y="500" width="440" height="30" fill="#3A3028" opacity=".5"/>
+      <!-- 提示 -->
+      <text x="280" y="660" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="rgba(107,140,110,.5)">↑ 替换为真实服务/环境照片</text>
+      <rect width="560" height="760" fill="url(#spafade)"/>
+    </svg>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="sec-label">Services · 服务项目</div>
+    <h2 class="sec-title">专业服务项目</h2>
+    <p class="sec-desc">所有服务均可上门到府，也可到我们的工作室体验。预约前可说明身体状况，技师量身定制手法。</p>
+    <div class="svc-grid">
+      <div class="svc-card">
+        <div class="svc-ico">🙌</div>
+        <div class="svc-name">全身推拿</div>
+        <p class="svc-desc">经络推拿手法，疏通全身气血，缓解深层肌肉紧张，适合久坐久站、运动后恢复。</p>
+        <div class="svc-price">¥8,000 <small>起</small></div>
+        <div class="svc-duration">60 / 90 / 120 分钟可选</div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-ico">🦶</div>
+        <div class="svc-name">足部反射理疗</div>
+        <p class="svc-desc">足底反射区按摩，促进全身循环，缓解脚部疲劳，改善睡眠质量，一周做一次效果更佳。</p>
+        <div class="svc-price">¥5,500 <small>起</small></div>
+        <div class="svc-duration">60 / 90 分钟可选</div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-ico">💆</div>
+        <div class="svc-name">肩颈头部调理</div>
+        <p class="svc-desc">专攻肩颈酸痛、头痛、眼疲劳。办公室族、手机族最爱，30分钟快速舒缓，当天预约当天做。</p>
+        <div class="svc-price">¥4,000 <small>起</small></div>
+        <div class="svc-duration">45 / 60 分钟可选</div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-ico">🌸</div>
+        <div class="svc-name">精油芳香SPA</div>
+        <p class="svc-desc">天然精油配合轻柔按摩手法，舒缓压力、滋养肌肤，让身心同时得到深度放松。</p>
+        <div class="svc-price">¥10,000 <small>起</small></div>
+        <div class="svc-duration">90 / 120 分钟可选</div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-ico">🤱</div>
+        <div class="svc-name">孕期/产后调理</div>
+        <p class="svc-desc">专为孕妇和产后妈妈设计的温和手法，缓解腰背不适，放松水肿，专业安全可信赖。</p>
+        <div class="svc-price">¥9,000 <small>起</small></div>
+        <div class="svc-duration">60 / 90 分钟可选</div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-ico">🎁</div>
+        <div class="svc-name">双人套餐</div>
+        <p class="svc-desc">情侣/闺蜜/夫妻共享套餐，两位技师同时服务，同等享受，适合纪念日或放松聚会。</p>
+        <div class="svc-price">¥15,000 <small>起/2人</small></div>
+        <div class="svc-duration">90 分钟</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 技师 -->
+<section id="therapists">
+  <div class="container">
+    <div class="sec-label">Therapists · 技师介绍</div>
+    <h2 class="sec-title">专业有资质的技师</h2>
+    <p class="sec-desc">每位技师均有专业资质认证，华人背景，中文沟通，预约时可指定技师性别。</p>
+    <div class="therapist-grid">
+      <div class="therapist-card">
+        <div class="therapist-img">
+          <svg viewBox="0 0 280 200" xmlns="http://www.w3.org/2000/svg">
+            <rect width="280" height="200" fill="#EAF0EA"/>
+            <circle cx="140" cy="75" r="40" fill="#B8D4B8"/>
+            <ellipse cx="140" cy="70" rx="24" ry="28" fill="#A0C4A0"/>
+            <ellipse cx="140" cy="58" rx="26" ry="16" fill="#90B490"/>
+            <path d="M80,200 Q100,145 140,138 Q180,145 200,200Z" fill="#B8D4B8"/>
+            <text x="140" y="186" text-anchor="middle" font-family="Noto Sans SC" font-size="10" fill="#4A6A4D" opacity=".6">技师照片放这里</text>
+          </svg>
+        </div>
+        <div class="therapist-body">
+          <div class="therapist-name">林技师</div>
+          <div class="therapist-title">全身推拿 · 足疗专家</div>
+          <p class="therapist-desc">中医推拿资质，在日从业6年，擅长经络调理和运动后恢复，深受回头客喜爱。</p>
+          <div class="therapist-tags"><span class="ttag">推拿</span><span class="ttag">足疗</span><span class="ttag">运动恢复</span></div>
+        </div>
+      </div>
+      <div class="therapist-card">
+        <div class="therapist-img">
+          <svg viewBox="0 0 280 200" xmlns="http://www.w3.org/2000/svg">
+            <rect width="280" height="200" fill="#FBF5E8"/>
+            <circle cx="140" cy="75" r="40" fill="#E8D4A8"/>
+            <ellipse cx="140" cy="70" rx="24" ry="28" fill="#D8C090"/>
+            <ellipse cx="140" cy="58" rx="26" ry="16" fill="#C8B078"/>
+            <path d="M80,200 Q100,145 140,138 Q180,145 200,200Z" fill="#E8D4A8"/>
+            <text x="140" y="186" text-anchor="middle" font-family="Noto Sans SC" font-size="10" fill="#8B6B3A" opacity=".6">技师照片放这里</text>
+          </svg>
+        </div>
+        <div class="therapist-body">
+          <div class="therapist-name">Maya 技师</div>
+          <div class="therapist-title">精油SPA · 孕期调理</div>
+          <p class="therapist-desc">芳香疗法认证，专攻精油SPA和孕产期调理，手法轻柔细腻，女性客户首选。</p>
+          <div class="therapist-tags"><span class="ttag">精油SPA</span><span class="ttag">孕期</span><span class="ttag">产后</span></div>
+        </div>
+      </div>
+      <div class="therapist-card">
+        <div class="therapist-img">
+          <svg viewBox="0 0 280 200" xmlns="http://www.w3.org/2000/svg">
+            <rect width="280" height="200" fill="#EEF4FF"/>
+            <circle cx="140" cy="75" r="40" fill="#C8D8F8"/>
+            <ellipse cx="140" cy="70" rx="24" ry="28" fill="#B0C4F0"/>
+            <ellipse cx="140" cy="58" rx="26" ry="16" fill="#98B0E8"/>
+            <path d="M80,200 Q100,145 140,138 Q180,145 200,200Z" fill="#C8D8F8"/>
+            <text x="140" y="186" text-anchor="middle" font-family="Noto Sans SC" font-size="10" fill="#3A5A9A" opacity=".6">技师照片放这里</text>
+          </svg>
+        </div>
+        <div class="therapist-body">
+          <div class="therapist-name">陈技师</div>
+          <div class="therapist-title">肩颈调理 · 运动按摩</div>
+          <p class="therapist-desc">体育康复专业背景，擅长肩颈深层调理和运动损伤恢复，力道适中，效果显著。</p>
+          <div class="therapist-tags"><span class="ttag">肩颈</span><span class="ttag">运动按摩</span><span class="ttag">康复</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 环境图 -->
+<section id="gallery">
+  <div class="container">
+    <div class="sec-label">Gallery · 服务环境</div>
+    <h2 class="sec-title">干净专业的服务环境</h2>
+    <p class="sec-desc">无论上门还是到店，我们都提供安静、整洁、专业的服务环境。</p>
+  </div>
+  <div class="gallery-mosaic" style="max-width:1100px;margin:0 auto">
+    <div class="gm tall">
+      <svg viewBox="0 0 200 360" xmlns="http://www.w3.org/2000/svg">
+        <rect width="200" height="360" fill="#1A1410"/>
+        <rect width="200" height="360" fill="url(#spaglow)"/>
+        <rect x="20" y="140" width="160" height="100" rx="6" fill="#2A2018"/>
+        <rect x="25" y="145" width="150" height="90" rx="4" fill="#C8B890" opacity=".12"/>
+        <rect x="20" y="136" width="14" height="20" rx="2" fill="#1A1410"/>
+        <rect x="166" y="136" width="14" height="20" rx="2" fill="#1A1410"/>
+        <rect x="40" y="105" width="18" height="36" rx="3" fill="#F5E8C0" opacity=".5"/>
+        <path d="M49,105 Q50,95 49,90" stroke="#F8C040" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+        <ellipse cx="49" cy="90" rx="3" ry="4" fill="#FFD840" opacity=".6"/>
+        <ellipse cx="49" cy="92" rx="12" ry="14" fill="#FFD840" opacity=".05"/>
+        <ellipse cx="100" cy="350" rx="80" ry="8" fill="#6B8C6E" opacity=".1"/>
+        <text x="100" y="325" text-anchor="middle" font-family="Noto Sans SC" font-size="9" fill="rgba(107,140,110,.4)">按摩床实拍</text>
+      </svg>
+      <div class="gm-label">专业按摩床</div>
+    </div>
+    <div class="gm">
+      <svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+        <rect width="200" height="180" fill="#181410"/>
+        <ellipse cx="100" cy="90" rx="60" ry="50" fill="#2A2018" opacity=".7"/>
+        <g opacity=".5">
+          <rect x="60" y="55" width="16" height="50" rx="3" fill="#8B6B3A"/>
+          <rect x="62" y="53" width="12" height="5" rx="2" fill="#A07840"/>
+          <rect x="65" y="45" width="6" height="10" rx="1" fill="#C49A50"/>
+          <rect x="82" y="62" width="14" height="42" rx="3" fill="#6B8C6E"/>
+          <rect x="84" y="60" width="10" height="5" rx="2" fill="#7A9C7A"/>
+          <rect x="100" y="58" width="18" height="46" rx="3" fill="#8B6B3A" opacity=".8"/>
+          <rect x="102" y="56" width="14" height="5" rx="2" fill="#A07840"/>
+        </g>
+        <g opacity=".3">
+          <ellipse cx="140" cy="75" rx="8" ry="14" fill="#E8C0B8" transform="rotate(-20 140 75)"/>
+          <ellipse cx="150" cy="70" rx="7" ry="12" fill="#E8C0B8" transform="rotate(10 150 70)"/>
+          <circle cx="146" cy="76" r="5" fill="#F5D0C8"/>
+        </g>
+        <text x="100" y="168" text-anchor="middle" font-family="Noto Sans SC" font-size="9" fill="rgba(107,140,110,.4)">精油&用品</text>
+      </svg>
+      <div class="gm-label">天然精油用品</div>
+    </div>
+    <div class="gm">
+      <svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+        <rect width="200" height="180" fill="#120E0A"/>
+        <rect x="0" y="120" width="200" height="60" fill="#1A1410"/>
+        <rect x="20" y="80" width="160" height="40" rx="4" fill="#2A2018"/>
+        <g stroke="#3A3028" stroke-width=".8" opacity=".5">
+          <line x1="20" y1="92" x2="180" y2="92"/>
+          <line x1="20" y1="106" x2="180" y2="106"/>
+        </g>
+        <rect x="30" y="50" width="44" height="60" rx="4" fill="#3A3028"/>
+        <rect x="34" y="54" width="36" height="52" rx="2" fill="white" opacity=".08"/>
+        <rect x="86" y="55" width="40" height="55" rx="4" fill="#4A4038"/>
+        <rect x="90" y="59" width="32" height="47" rx="2" fill="white" opacity=".06"/>
+        <rect x="134" y="52" width="46" height="58" rx="4" fill="#3A3028"/>
+        <rect x="138" y="56" width="38" height="50" rx="2" fill="white" opacity=".08"/>
+        <text x="100" y="168" text-anchor="middle" font-family="Noto Sans SC" font-size="9" fill="rgba(107,140,110,.4)">工作室环境</text>
+      </svg>
+      <div class="gm-label">整洁工作室</div>
+    </div>
+    <div class="gm">
+      <svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+        <rect width="200" height="180" fill="#0E1410"/>
+        <rect x="0" y="110" width="200" height="70" fill="#1A1410"/>
+        <g stroke="#1E1E14" stroke-width="1" opacity=".7">
+          <line x1="0" y1="125" x2="200" y2="125"/>
+          <line x1="0" y1="142" x2="200" y2="142"/>
+          <line x1="0" y1="160" x2="200" y2="160"/>
+          <line x1="50" y1="110" x2="50" y2="180"/>
+          <line x1="100" y1="110" x2="100" y2="180"/>
+          <line x1="150" y1="110" x2="150" y2="180"/>
+        </g>
+        <ellipse cx="100" cy="110" rx="80" ry="8" fill="#2A2018" opacity=".5"/>
+        <rect x="40" y="50" width="120" height="65" rx="5" fill="#2A2018"/>
+        <rect x="45" y="55" width="110" height="55" rx="3" fill="#3A3028" opacity=".8"/>
+        <ellipse cx="100" cy="82" rx="35" ry="22" fill="#C8B890" opacity=".1"/>
+        <path d="M70,70 Q80,65 90,72 Q100,65 110,72 Q120,65 130,72" stroke="#C8B890" stroke-width="1" fill="none" opacity=".2"/>
+        <ellipse cx="100" cy="110" rx="55" ry="7" fill="#C8B890" opacity=".06"/>
+        <text x="100" y="168" text-anchor="middle" font-family="Noto Sans SC" font-size="9" fill="rgba(107,140,110,.4)">上门服务场景</text>
+      </svg>
+      <div class="gm-label">上门服务</div>
+    </div>
+    <div class="gm">
+      <svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+        <rect width="200" height="180" fill="#180E10"/>
+        <defs>
+          <radialGradient id="candlelight" cx="50%" cy="50%" r="60%">
+            <stop offset="0%" stop-color="#F8D840" stop-opacity=".1"/>
+            <stop offset="100%" stop-color="transparent"/>
+          </radialGradient>
+        </defs>
+        <rect width="200" height="180" fill="url(#candlelight)"/>
+        <g opacity=".6">
+          <rect x="55" y="95" width="22" height="55" rx="3" fill="#F5E8C0"/>
+          <path d="M66,95 Q67,82 66,76" stroke="#F8C040" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <ellipse cx="66" cy="76" rx="4" ry="5" fill="#FFD840" opacity=".8"/>
+          <ellipse cx="66" cy="78" rx="18" ry="22" fill="#FFD840" opacity=".06"/>
+          <rect x="82" y="100" width="18" height="50" rx="3" fill="#F5E8C0" opacity=".9"/>
+          <path d="M91,100 Q92,89 91,84" stroke="#F8C040" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+          <ellipse cx="91" cy="84" rx="3" ry="4" fill="#FFD840" opacity=".7"/>
+          <rect x="108" y="98" width="20" height="52" rx="3" fill="#F5E8C0" opacity=".85"/>
+          <path d="M118,98 Q119,86 118,80" stroke="#F8C040" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <ellipse cx="118" cy="80" rx="4" ry="5" fill="#FFD840" opacity=".75"/>
+        </g>
+        <g opacity=".25">
+          <ellipse cx="140" cy="108" rx="8" ry="13" fill="#E8C0B8" transform="rotate(-15 140 108)"/>
+          <ellipse cx="152" cy="104" rx="7" ry="12" fill="#E8C0B8" transform="rotate(20 152 104)"/>
+          <circle cx="148" cy="110" r="5" fill="#F5D0C8"/>
+          <ellipse cx="50" cy="115" rx="6" ry="10" fill="#C8D8B8" transform="rotate(-10 50 115)"/>
+          <circle cx="52" cy="117" r="4" fill="#D8E8C8"/>
+        </g>
+        <rect x="25" y="148" width="150" height="12" rx="3" fill="#2A2018" opacity=".8"/>
+        <text x="100" y="170" text-anchor="middle" font-family="Noto Sans SC" font-size="9" fill="rgba(107,140,110,.4)">蜡烛氛围</text>
+      </svg>
+      <div class="gm-label">放松氛围</div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why">
+  <div class="container">
+    <div class="sec-label">Why Us · 为什么选我们</div>
+    <h2 class="sec-title">放心交给我们</h2>
+    <div class="why-grid">
+      <div class="why-card"><div class="why-ico">🏠</div><div class="why-title">上门服务，零出行成本</div><p class="why-desc">不用打车、不用找路，技师准时上门，你只需要躺着。做完可以直接睡觉，体验完整的放松感。</p></div>
+      <div class="why-card"><div class="why-ico">💬</div><div class="why-title">中文沟通，说清楚才开始</div><p class="why-desc">哪里最不舒服、力道想重还是轻、有没有受伤部位——中文说清楚，技师精准对应，不猜不乱。</p></div>
+      <div class="why-card"><div class="why-ico">📜</div><div class="why-title">持证技师，专业有保障</div><p class="why-desc">所有技师均持有专业资质认证，定期进修，操作规范，人身安全和隐私保护放在第一位。</p></div>
+      <div class="why-card"><div class="why-ico">⚧</div><div class="why-title">技师性别可选择</div><p class="why-desc">预约时可明确指定男技师或女技师，我们尊重每位客户的舒适度和个人偏好，不强制安排。</p></div>
+      <div class="why-card"><div class="why-ico">🌿</div><div class="why-title">天然用品，皮肤友好</div><p class="why-desc">使用天然植物精油和无刺激按摩膏，过敏体质客户提前告知，可调换适合的产品。</p></div>
+      <div class="why-card"><div class="why-ico">🔄</div><div class="why-title">固定回头客优惠</div><p class="why-desc">第二次起享受9折，办理月卡享受8.5折，指定固定技师，每次服务都有延续性，效果更好。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 流程 -->
+<section id="process">
+  <div class="container">
+    <div class="sec-label">Flow · 预约流程</div>
+    <h2 class="sec-title">4步轻松预约</h2>
+    <p class="sec-desc">全程中文跟进，准时上门，让你完全放松。</p>
+    <div class="proc-steps">
+      <div class="pstep"><div class="pstep-dot">1</div><div class="pstep-title">LINE/微信联系</div><p class="pstep-desc">说明想要的服务项目、时长、上门地址和希望的时间</p></div>
+      <div class="pstep"><div class="pstep-dot">2</div><div class="pstep-title">确认技师与时间</div><p class="pstep-desc">确认技师性别、姓名，报价，预约时间，定金入账</p></div>
+      <div class="pstep"><div class="pstep-dot">3</div><div class="pstep-title">技师准时上门</div><p class="pstep-desc">携带专业器具和用品，服务前再次确认身体状况和需求</p></div>
+      <div class="pstep"><div class="pstep-dot">4</div><div class="pstep-title">服务完成付款</div><p class="pstep-desc">服务满意后付清尾款，支持现金/PayPay/微信/银行转账</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 评价 -->
+<section id="reviews">
+  <div class="container">
+    <div class="sec-label">Reviews · 客户评价</div>
+    <h2 class="sec-title">他们的身体说谢谢</h2>
+    <div class="rv-grid">
+      <div class="rv-card"><div class="rv-stars">★★★★★</div><p class="rv-text">在东京工作压力很大，每周约一次肩颈调理，做完第二天整个人都轻了很多。林技师手法很准，知道哪里有结节。</p><div class="rv-author">阿明</div><div class="rv-detail">肩颈调理 · 长期客户</div></div>
+      <div class="rv-card"><div class="rv-stars">★★★★★</div><p class="rv-text">第一次做精油SPA，中文讲解每个步骤，一点都不紧张。做完皮肤很滑，整个人放松到快睡着，以前在国内都没做过这么好的。</p><div class="rv-author">小雨</div><div class="rv-detail">精油芳香SPA · 2024.11</div></div>
+      <div class="rv-card"><div class="rv-stars">★★★★★</div><p class="rv-text">孕晚期腰酸得很厉害，Maya技师的孕期按摩让我舒服了整整两天，手法温柔专业，全程让我很放心。</p><div class="rv-author">晓玲</div><div class="rv-detail">孕期调理 · 2024.10</div></div>
+      <div class="rv-card"><div class="rv-stars">★★★★★</div><p class="rv-text">上门服务真的太方便了，约好时间，技师准时来，做完我直接躺着睡着了，不用打车回家超爽。</p><div class="rv-author">老李</div><div class="rv-detail">全身推拿 · 2024.12</div></div>
+      <div class="rv-card"><div class="rv-stars">★★★★★</div><p class="rv-text">双人套餐给老公和我一起做，两个技师同时服务，时间刚好一样结束。结婚纪念日很有仪式感的体验！</p><div class="rv-author">小美夫妻</div><div class="rv-detail">双人套餐 · 2024.09</div></div>
+      <div class="rv-card"><div class="rv-stars">★★★★☆</div><p class="rv-text">足疗做了90分钟，把之前在国内做的感觉全找回来了。就是旺季要提前约，不然档期容易满，建议早点联系。</p><div class="rv-author">Coco</div><div class="rv-detail">足部理疗 · 2024.11</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="sec-label">FAQ · 常见问题</div>
+    <h2 class="sec-title">预约前了解一下</h2>
+    <div class="faq-list">
+      <div class="faq-item"><div class="faq-q">上门服务安全吗？技师会独自上门吗？<span class="faq-ico">＋</span></div><div class="faq-a">所有技师均持证，并通过背景审查。技师上门前会发照片和姓名，您可以事先了解。如有顾虑，可以要求双人上门或选择在工作室服务，我们完全尊重您的选择。</div></div>
+      <div class="faq-item"><div class="faq-q">上门需要我准备什么？<span class="faq-ico">＋</span></div><div class="faq-a">技师会携带折叠按摩床和全套用品上门，您只需要提供一个约2×2米的空间（客厅或卧室均可）、换洗毛巾和沐浴条件即可。按摩前建议洗澡，效果更好。</div></div>
+      <div class="faq-item"><div class="faq-q">有身体不适/受伤可以做按摩吗？<span class="faq-ico">＋</span></div><div class="faq-a">请在预约时告知身体状况，包括受伤部位、手术史、皮肤过敏等。技师会根据情况调整手法或建议暂缓，您的身体安全是第一优先。</div></div>
+      <div class="faq-item"><div class="faq-q">服务时间多久？需要提前预约多久？<span class="faq-ico">＋</span></div><div class="faq-a">档期充裕时可以当天预约，建议提前1–2天确保有您想要的时段和技师。周末和节假日建议提前3–5天。</div></div>
+      <div class="faq-item"><div class="faq-q">覆盖哪些区域？有交通费吗？<span class="faq-ico">＋</span></div><div class="faq-a">覆盖东京23区，新宿/涩谷/渋谷/世田谷/港区等核心区无附加费。23区边缘或周边城市（横滨/川崎等）需附加¥500–¥1,500交通费，预约时告知。</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="container">
+    <div class="cta-inner">
+      <h2 class="cta-title">今晚，让自己好好放松</h2>
+      <p class="cta-sub">选一个项目，告诉我们你在哪里、想几点开始。<br>技师准时上门，你只需要准备好躺下。</p>
+      <div class="cta-btns">
+        <a href="https://line.me/ti/p/XXXXXXXX" class="cta-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          LINE 立即预约
+        </a>
+        <a href="weixin://dl/business" class="cta-btn outline">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="12" r="1"/><circle cx="15" cy="12" r="1"/><path d="M12 2C6.48 2 2 6.02 2 11c0 2.76 1.28 5.23 3.3 6.94L4 22l4.36-1.59A10.66 10.66 0 0 0 12 21c5.52 0 10-4.02 10-9S17.52 2 12 2z"/></svg>
+          微信：YUESHU_TOKYO
+        </a>
+        <a href="tel:+81-XXXXXXXXXX" class="cta-btn outline">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.11 12 19.79 19.79 0 0 1 1.09 3.38 2 2 0 0 1 3.08 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21 16.92z"/></svg>
+          直接致电
+        </a>
+      </div>
+      <p class="cta-note">每日 10:00–23:00 · 通常30分钟内回复 · 当天可约</p>
+    </div>
+  </div>
+</section>
+
+<div style="background:#1A1A1A;border-top:1px solid #2A2A2A;border-bottom:1px solid #2A2A2A;padding:1.1rem 2rem;display:flex;align-items:center;justify-content:center;gap:1.5rem;flex-wrap:wrap;">
+  <p style="font-size:0.84rem;color:#888;margin:0;">🏗️ <strong style="color:#E8632A;">这个页面由墨金建站团队制作</strong> ——「帮东京华人小商家整理线上门面，当天上线，手机端优先」</p>
+  <a href="https://abm-mj.pages.dev" target="_blank" style="background:#E8632A;color:white;padding:0.45rem 1.2rem;border-radius:3px;font-size:0.82rem;font-weight:700;text-decoration:none;white-space:nowrap;flex-shrink:0;">了解建站服务 →</a>
+</div>
+<footer>
+  <p><strong>悦舒 Tokyo · YUESHU</strong> — 东京华人按摩SPA</p>
+  <p style="margin-top:.4rem">© 2025 悦舒Tokyo · 东京华人按摩上门服务 · 推拿足疗精油SPA · <a href="https://abm-mj.pages.dev" target="_blank">网站：墨金建站</a></p>
+</footer>
+<script>
+document.querySelectorAll('.faq-item').forEach(i=>{i.addEventListener('click',()=>{const o=i.classList.contains('open');document.querySelectorAll('.faq-item').forEach(x=>x.classList.remove('open'));if(!o)i.classList.add('open')})});
+const obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting){x.target.style.opacity='1';x.target.style.transform='translateY(0)'}})},{threshold:.08});
+document.querySelectorAll('.svc-card,.therapist-card,.why-card,.rv-card,.pstep,.gm').forEach(el=>{el.style.cssText+='opacity:0;transform:translateY(16px);transition:opacity .5s,transform .5s';obs.observe(el)});
+</script>
+</body>
+</html>

@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>东京华人私厨 | 家宴订制·外卖上门 | 味家Tokyo</title>
+<meta name="description" content="东京华人私厨，提供家宴订制、上门做饭、外卖套餐服务。正宗中餐，食材新鲜，微信预约，当天可约，覆盖东京23区。">
+<meta name="keywords" content="东京私厨,东京中餐,日本华人厨师,东京家宴,上门做饭,东京外卖中餐,华人私厨">
+<meta property="og:title" content="东京华人私厨 · 味家Tokyo | 家宴订制">
+<meta property="og:description" content="东京私厨上门做饭，家宴订制，正宗中餐，食材新鲜，微信预约当天可约。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org","@type":"FoodEstablishment",
+  "name":"味家Tokyo","description":"东京华人私厨家宴订制服务",
+  "servesCuisine":"Chinese","areaServed":{"@type":"City","name":"Tokyo","addressCountry":"JP"},
+  "availableLanguage":["Chinese","Japanese"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --red:#C83020;--red-l:#E84030;--red-d:#A02010;
+  --gold:#C8900A;--gold-l:#E8B020;
+  --ink:#1A0E08;--muted:#7A6050;--border:#E8D8C8;
+  --bg:#FBF7F2;--cream:#F5EDE0;--white:#FFFDF9;--dark:#1A0808;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Noto Sans SC',sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;font-size:15px}
+
+nav{position:sticky;top:0;z-index:100;background:rgba(251,247,242,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{display:flex;align-items:center;gap:.6rem}
+.logo-icon{width:34px;height:34px;background:var(--red);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:1.1rem}
+.logo-text{font-family:'Noto Serif SC',serif;font-weight:700;font-size:1.1rem;color:var(--ink)}
+.logo-sub{font-size:.6rem;color:var(--muted);display:block;letter-spacing:.12em}
+.nav-links{display:flex;gap:1.8rem;list-style:none}
+.nav-links a{font-size:.8rem;color:var(--muted);text-decoration:none;transition:color .2s}
+.nav-links a:hover{color:var(--red)}
+.nav-cta{background:var(--red);color:white;padding:.4rem 1.2rem;border-radius:20px;font-size:.8rem;font-weight:700;text-decoration:none;transition:background .2s}
+.nav-cta:hover{background:var(--red-d)}
+
+/* HERO */
+.hero{min-height:92vh;display:grid;grid-template-columns:1.1fr 1fr;overflow:hidden;padding-top:0}
+.hero-img{position:relative;overflow:hidden;background:var(--dark)}
+.hero-img svg{width:100%;height:100%;display:block}
+.hero-content{display:flex;flex-direction:column;justify-content:center;padding:5rem 3rem 4rem;background:var(--cream);position:relative}
+.hero-content::before{content:'味';position:absolute;right:2rem;top:50%;transform:translateY(-50%);font-family:'Noto Serif SC',serif;font-size:12rem;color:rgba(200,48,32,.04);pointer-events:none;line-height:1}
+.hero-eyebrow{font-size:.72rem;letter-spacing:.2em;color:var(--red);text-transform:uppercase;margin-bottom:1.2rem;display:flex;align-items:center;gap:.6rem}
+.hero-eyebrow::before{content:'';width:24px;height:1px;background:var(--red)}
+h1.hero-h1{font-family:'Noto Serif SC',serif;font-size:clamp(1.8rem,4vw,3rem);line-height:1.3;color:var(--ink);margin-bottom:1rem}
+h1.hero-h1 em{color:var(--red);font-style:italic}
+.hero-desc{font-size:.92rem;color:var(--muted);max-width:380px;line-height:1.9;margin-bottom:2rem;border-left:2px solid var(--gold);padding-left:1rem}
+.hero-perks{display:flex;flex-direction:column;gap:.5rem;margin-bottom:2rem}
+.perk{display:flex;align-items:center;gap:.5rem;font-size:.82rem;color:var(--ink)}
+.perk::before{content:'✦';color:var(--red);font-size:.7rem;flex-shrink:0}
+.hero-btns{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn-red{background:var(--red);color:white;padding:.82rem 1.8rem;border-radius:4px;font-size:.88rem;font-weight:700;text-decoration:none;transition:all .2s;display:inline-flex;align-items:center;gap:.4rem}
+.btn-red:hover{background:var(--red-l);transform:translateY(-2px)}
+.btn-outline{border:1.5px solid var(--border);color:var(--ink);padding:.82rem 1.8rem;border-radius:4px;font-size:.88rem;text-decoration:none;transition:all .2s;background:transparent;display:inline-flex;align-items:center;gap:.4rem}
+.btn-outline:hover{border-color:var(--red);color:var(--red)}
+
+/* SECTION */
+section{padding:5rem 2rem}
+.container{max-width:1100px;margin:0 auto}
+.sec-label{font-size:.7rem;letter-spacing:.2em;color:var(--red);text-transform:uppercase;margin-bottom:.4rem;display:flex;align-items:center;gap:.6rem}
+.sec-label::after{content:'';flex:1;height:1px;background:var(--border)}
+.sec-title{font-family:'Noto Serif SC',serif;font-size:clamp(1.5rem,3vw,2rem);color:var(--ink);margin-bottom:.6rem}
+.sec-desc{font-size:.88rem;color:var(--muted);max-width:520px;margin-bottom:2.5rem;line-height:1.9}
+
+/* MENU */
+#menu{background:var(--white)}
+.menu-tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:2rem}
+.mtab{padding:.35rem 1rem;border-radius:20px;font-size:.8rem;border:1.5px solid var(--border);color:var(--muted);cursor:pointer;transition:all .2s;background:white}
+.mtab.active,.mtab:hover{background:var(--red);border-color:var(--red);color:white}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem}
+.dish-card{background:var(--bg);border:1px solid var(--border);border-radius:10px;overflow:hidden;transition:all .25s}
+.dish-card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(200,48,32,.1)}
+.dish-img{height:160px;overflow:hidden;position:relative;background:var(--cream)}
+.dish-img svg{width:100%;height:100%;display:block;transition:transform .5s}
+.dish-card:hover .dish-img svg{transform:scale(1.05)}
+.dish-body{padding:1rem}
+.dish-name{font-family:'Noto Serif SC',serif;font-size:.95rem;font-weight:700;color:var(--ink);margin-bottom:.3rem}
+.dish-desc{font-size:.78rem;color:var(--muted);line-height:1.7;margin-bottom:.6rem}
+.dish-price{font-family:'Noto Serif SC',serif;font-size:1.1rem;color:var(--red);font-weight:600}
+.dish-price small{font-family:'Noto Sans SC',sans-serif;font-size:.7rem;color:var(--muted);font-weight:400}
+
+/* SERVICES */
+#services{background:var(--cream)}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.svc-card{background:var(--white);border:1px solid var(--border);border-radius:10px;padding:1.6rem;transition:all .25s;position:relative;overflow:hidden}
+.svc-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--red),var(--gold));transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.svc-card:hover{box-shadow:0 8px 24px rgba(200,48,32,.08);transform:translateY(-3px)}
+.svc-card:hover::before{transform:scaleX(1)}
+.svc-ico{font-size:2rem;margin-bottom:1rem}
+.svc-name{font-family:'Noto Serif SC',serif;font-size:.95rem;font-weight:700;color:var(--ink);margin-bottom:.3rem}
+.svc-desc{font-size:.82rem;color:var(--muted);line-height:1.75;margin-bottom:.8rem}
+.svc-price{font-family:'Noto Serif SC',serif;font-size:1.1rem;color:var(--red)}
+.svc-price small{font-family:'Noto Sans SC',sans-serif;font-size:.7rem;color:var(--muted);font-weight:400}
+
+/* PROCESS */
+#process{background:var(--white)}
+.proc-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+.proc-steps::before{content:'';position:absolute;top:28px;left:12.5%;right:12.5%;height:1px;background:var(--border)}
+.pstep{text-align:center;padding:0 .8rem}
+.pstep-dot{width:56px;height:56px;border-radius:50%;border:2px solid var(--red);background:white;display:flex;align-items:center;justify-content:center;font-family:'Noto Serif SC',serif;font-size:1.3rem;color:var(--red);margin:0 auto 1rem;position:relative;z-index:1}
+.pstep-title{font-size:.88rem;font-weight:700;color:var(--ink);margin-bottom:.3rem}
+.pstep-desc{font-size:.76rem;color:var(--muted);line-height:1.7}
+
+/* REVIEWS */
+#reviews{background:var(--bg)}
+.rv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.rv-card{background:var(--white);border:1px solid var(--border);border-radius:10px;padding:1.5rem;position:relative}
+.rv-card::before{content:'「';font-family:'Noto Serif SC',serif;font-size:4rem;line-height:1;color:var(--cream);position:absolute;top:-8px;left:12px}
+.rv-stars{color:var(--gold-l);font-size:.88rem;letter-spacing:.08em;margin-bottom:.7rem;margin-top:.5rem}
+.rv-text{font-size:.86rem;color:var(--ink);line-height:1.85;margin-bottom:1rem}
+.rv-author{font-size:.78rem;font-weight:700;color:var(--red)}
+.rv-detail{font-size:.72rem;color:var(--muted)}
+
+/* FAQ */
+#faq{background:var(--cream)}
+.faq-list{max-width:760px;display:flex;flex-direction:column;gap:.8rem}
+.faq-item{border:1px solid var(--border);border-radius:8px;cursor:pointer;background:white;transition:border-color .2s}
+.faq-item:hover,.faq-item.open{border-color:var(--red)}
+.faq-q{padding:1rem 1.2rem;font-size:.9rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:.5rem;user-select:none}
+.faq-ico{width:22px;height:22px;border-radius:50%;background:var(--cream);color:var(--red);display:flex;align-items:center;justify-content:center;font-size:.9rem;flex-shrink:0;transition:all .25s}
+.faq-item.open .faq-ico{background:var(--red);color:white;transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem 1rem;font-size:.83rem;color:var(--muted);line-height:1.85;display:none}
+.faq-item.open .faq-a{display:block}
+
+/* CTA */
+#cta{background:var(--red);position:relative;overflow:hidden}
+#cta::before{content:'';position:absolute;top:-80px;right:-80px;width:300px;height:300px;border-radius:50%;background:rgba(255,255,255,.08)}
+.cta-inner{max-width:680px;margin:0 auto;text-align:center;position:relative;z-index:1}
+.cta-title{font-family:'Noto Serif SC',serif;font-size:clamp(1.6rem,3.5vw,2.4rem);color:white;margin-bottom:.6rem}
+.cta-sub{color:rgba(255,255,255,.8);font-size:.9rem;margin-bottom:2.5rem;line-height:1.8}
+.cta-btns{display:flex;justify-content:center;gap:.8rem;flex-wrap:wrap;margin-bottom:1rem}
+.cta-btn{background:white;color:var(--red);padding:.9rem 2rem;border-radius:4px;font-size:.9rem;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:.45rem;transition:all .2s}
+.cta-btn:hover{background:#FFEEE8;transform:translateY(-2px)}
+.cta-btn.outline{background:transparent;color:white;border:1.5px solid rgba(255,255,255,.5)}
+.cta-btn.outline:hover{background:rgba(255,255,255,.12)}
+.cta-note{font-size:.76rem;color:rgba(255,255,255,.6)}
+
+footer{background:var(--dark);color:rgba(255,255,255,.45);text-align:center;padding:2rem;font-size:.8rem}
+footer strong{color:rgba(255,255,255,.75)}
+footer a{color:rgba(255,255,255,.45);text-decoration:none}
+footer a:hover{color:var(--gold-l)}
+
+@media(max-width:768px){
+  .hero{grid-template-columns:1fr}
+  .hero-img{height:280px}
+  .hero-content{padding:2.5rem 1.5rem}
+  .hero-content::before{display:none}
+  .proc-steps{grid-template-columns:1fr 1fr}
+  .proc-steps::before{display:none}
+  .nav-links{display:none}
+  section{padding:3.5rem 1.5rem}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">
+    <div class="logo-icon">🍜</div>
+    <div>
+      <div class="logo-text">味家 Tokyo</div>
+      <span class="logo-sub">WEIJIA · 东京华人私厨</span>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#menu">菜品</a></li>
+    <li><a href="#services">服务</a></li>
+    <li><a href="#process">预约</a></li>
+    <li><a href="#reviews">评价</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <a href="#cta" class="nav-cta">立即预约</a>
+</nav>
+
+<div class="hero">
+  <div class="hero-img">
+    <svg viewBox="0 0 580 700" xmlns="http://www.w3.org/2000/svg">
+      <rect width="580" height="700" fill="#1A0808"/>
+      <defs>
+        <radialGradient id="steamglow" cx="50%" cy="40%" r="50%">
+          <stop offset="0%" stop-color="#C83020" stop-opacity=".12"/>
+          <stop offset="100%" stop-color="transparent"/>
+        </radialGradient>
+        <radialGradient id="dishglow" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#E8C840" stop-opacity=".08"/>
+          <stop offset="100%" stop-color="transparent"/>
+        </radialGradient>
+      </defs>
+      <rect width="580" height="700" fill="url(#steamglow)"/>
+      <!-- 木桌面 -->
+      <rect x="0" y="360" width="580" height="340" fill="#3A2010"/>
+      <g stroke="#302010" stroke-width="1.5" opacity=".4">
+        <line x1="0" y1="380" x2="580" y2="380"/>
+        <line x1="0" y1="420" x2="580" y2="420"/>
+        <line x1="0" y1="460" x2="580" y2="460"/>
+        <line x1="145" y1="360" x2="145" y2="700"/>
+        <line x1="290" y1="360" x2="290" y2="700"/>
+        <line x1="435" y1="360" x2="435" y2="700"/>
+      </g>
+      <!-- 主菜盘：红烧肉 -->
+      <ellipse cx="290" cy="400" rx="160" ry="50" fill="#2A1808" opacity=".9"/>
+      <ellipse cx="290" cy="388" rx="155" ry="45" fill="#8B3A10"/>
+      <ellipse cx="290" cy="380" rx="142" ry="38" fill="#A04818" opacity=".9"/>
+      <!-- 红烧肉块 -->
+      <rect x="180" y="358" width="52" height="38" rx="6" fill="#8B2810"/>
+      <rect x="184" y="362" width="44" height="30" rx="4" fill="#A03820"/>
+      <rect x="242" y="355" width="56" height="42" rx="6" fill="#7A2208"/>
+      <rect x="246" y="359" width="48" height="34" rx="4" fill="#943018"/>
+      <rect x="308" y="358" width="50" height="38" rx="6" fill="#8B2810"/>
+      <rect x="312" y="362" width="42" height="30" rx="4" fill="#A03820"/>
+      <!-- 葱花点缀 -->
+      <ellipse cx="200" cy="360" rx="5" ry="3" fill="#5A8A30" opacity=".8"/>
+      <ellipse cx="270" cy="356" rx="4" ry="2.5" fill="#5A8A30" opacity=".8"/>
+      <ellipse cx="340" cy="358" rx="5" ry="3" fill="#5A8A30" opacity=".8"/>
+      <!-- 蒸汽 -->
+      <path d="M200,340 Q195,310 205,285 Q210,265 200,248" stroke="rgba(255,255,255,.12)" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M260,335 Q255,300 268,272 Q275,252 262,232" stroke="rgba(255,255,255,.1)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <path d="M320,338 Q318,305 328,280 Q335,260 322,240" stroke="rgba(255,255,255,.1)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <!-- 碗：番茄蛋花汤 -->
+      <ellipse cx="100" cy="490" rx="72" ry="25" fill="#1A0808"/>
+      <ellipse cx="100" cy="480" rx="70" ry="22" fill="#C83010" opacity=".8"/>
+      <ellipse cx="100" cy="472" rx="64" ry="17" fill="#D84018" opacity=".7"/>
+      <ellipse cx="100" cy="468" rx="55" ry="12" fill="#E0581A" opacity=".6"/>
+      <!-- 蛋花 -->
+      <path d="M75,466 Q85,460 95,468 Q105,460 115,466" stroke="#F8D860" stroke-width="2" fill="none" opacity=".7"/>
+      <!-- 碗：清炒时蔬 -->
+      <ellipse cx="480" cy="490" rx="72" ry="25" fill="#1A0808"/>
+      <ellipse cx="480" cy="480" rx="70" ry="22" fill="#2A4A18" opacity=".8"/>
+      <ellipse cx="480" cy="472" rx="64" ry="17" fill="#3A6020" opacity=".7"/>
+      <!-- 蔬菜 -->
+      <ellipse cx="460" cy="470" rx="18" ry="8" fill="#4A7828" opacity=".8"/>
+      <ellipse cx="490" cy="468" rx="16" ry="7" fill="#5A8830" opacity=".8"/>
+      <ellipse cx="474" cy="474" rx="14" ry="6" fill="#3A6820" opacity=".9"/>
+      <!-- 筷子 -->
+      <line x1="370" y1="380" x2="420" y2="560" stroke="#C4A060" stroke-width="4" stroke-linecap="round"/>
+      <line x1="382" y1="380" x2="430" y2="560" stroke="#C4A060" stroke-width="4" stroke-linecap="round"/>
+      <!-- 茶壶 -->
+      <ellipse cx="150" cy="590" rx="45" ry="35" fill="#3A2808"/>
+      <ellipse cx="150" cy="572" rx="40" ry="20" fill="#4A3410" opacity=".8"/>
+      <path d="M150,555 Q152,548 150,545" stroke="#C4A060" stroke-width="2" fill="none"/>
+      <ellipse cx="150" cy="544" rx="8" ry="5" fill="#C4A060" opacity=".6"/>
+      <path d="M108,578 Q90,570 88,590 Q90,605 108,598" stroke="#3A2808" stroke-width="6" fill="none"/>
+      <!-- 品牌水印 -->
+      <text x="290" y="200" text-anchor="middle" font-family="Noto Serif SC,serif" font-size="20" font-weight="700" fill="rgba(200,48,32,.3)">味家 Tokyo</text>
+      <text x="290" y="228" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="rgba(255,255,255,.2)">替换为真实菜品照片</text>
+      <rect width="580" height="700" fill="url(#dishglow)"/>
+      <defs>
+        <linearGradient id="herofade" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="80%" stop-color="transparent"/>
+          <stop offset="100%" stop-color="#F5EDE0"/>
+        </linearGradient>
+      </defs>
+      <rect width="580" height="700" fill="url(#herofade)"/>
+    </svg>
+  </div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">东京 · 华人私厨</div>
+    <h1 class="hero-h1">在东京<br>吃一顿<em>正宗中餐</em></h1>
+    <p class="hero-desc">华人大厨上门做饭，也可订制家宴外送。食材当天采购，正宗家乡味，微信预约，当天可约。</p>
+    <div class="hero-perks">
+      <div class="perk">华人主厨，正宗川湘粤菜均可</div>
+      <div class="perk">食材当天新鲜采购</div>
+      <div class="perk">上门做饭，也可自取外送</div>
+      <div class="perk">家宴/生日/聚餐订制</div>
+    </div>
+    <div class="hero-btns">
+      <a href="#cta" class="btn-red">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        微信预约
+      </a>
+      <a href="#menu" class="btn-outline">查看菜单</a>
+    </div>
+  </div>
+</div>
+
+<!-- 菜品 -->
+<section id="menu">
+  <div class="container">
+    <div class="sec-label">Menu · 招牌菜品</div>
+    <h2 class="sec-title">主厨招牌菜</h2>
+    <p class="sec-desc">以下为常备菜品，可按需定制，节假日特备菜单请提前咨询。</p>
+    <div class="menu-tabs">
+      <div class="mtab active">全部</div>
+      <div class="mtab">家常热菜</div>
+      <div class="mtab">汤类</div>
+      <div class="mtab">主食</div>
+      <div class="mtab">宴席套餐</div>
+    </div>
+    <div class="menu-grid">
+      <!-- 菜1 -->
+      <div class="dish-card">
+        <div class="dish-img">
+          <svg viewBox="0 0 240 160" xmlns="http://www.w3.org/2000/svg">
+            <rect width="240" height="160" fill="#1A0808"/>
+            <ellipse cx="120" cy="100" rx="90" ry="32" fill="#2A1008"/>
+            <ellipse cx="120" cy="90" rx="86" ry="27" fill="#8B2810"/>
+            <rect x="70" y="68" width="40" height="32" rx="5" fill="#A03018"/>
+            <rect x="118" y="65" width="44" height="35" rx="5" fill="#8B2010"/>
+            <rect x="170" y="70" width="36" height="28" rx="5" fill="#A03018"/>
+            <ellipse cx="90" cy="68" rx="4" ry="2.5" fill="#5A8A30" opacity=".8"/>
+            <ellipse cx="140" cy="65" rx="4" ry="2.5" fill="#5A8A30" opacity=".8"/>
+            <text x="120" y="148" text-anchor="middle" font-size="9" font-family="Noto Sans SC" fill="#C83020" opacity=".6">菜品照片</text>
+          </svg>
+        </div>
+        <div class="dish-body">
+          <div class="dish-name">红烧东坡肉</div>
+          <p class="dish-desc">慢火炖四小时，入口即化，肥而不腻，汁香浓郁</p>
+          <div class="dish-price">¥2,800 <small>/份</small></div>
+        </div>
+      </div>
+      <!-- 菜2 -->
+      <div class="dish-card">
+        <div class="dish-img">
+          <svg viewBox="0 0 240 160" xmlns="http://www.w3.org/2000/svg">
+            <rect width="240" height="160" fill="#081808"/>
+            <ellipse cx="120" cy="100" rx="88" ry="30" fill="#081808"/>
+            <ellipse cx="120" cy="90" rx="84" ry="24" fill="#1A3808"/>
+            <ellipse cx="90" cy="84" rx="22" ry="10" fill="#2A5010" opacity=".9"/>
+            <ellipse cx="130" cy="80" rx="20" ry="9" fill="#3A6018" opacity=".9"/>
+            <ellipse cx="110" cy="88" rx="18" ry="8" fill="#2A4A10" opacity=".8"/>
+            <ellipse cx="155" cy="86" rx="18" ry="8" fill="#3A5818" opacity=".8"/>
+            <ellipse cx="72" cy="88" rx="12" ry="6" fill="#4A7020" opacity=".8"/>
+            <text x="120" y="148" text-anchor="middle" font-size="9" font-family="Noto Sans SC" fill="#3A6018" opacity=".6">菜品照片</text>
+          </svg>
+        </div>
+        <div class="dish-body">
+          <div class="dish-name">清炒时令蔬菜</div>
+          <p class="dish-desc">当日新鲜采购，大火爆炒，保留蔬菜原味与营养</p>
+          <div class="dish-price">¥1,200 <small>/份</small></div>
+        </div>
+      </div>
+      <!-- 菜3 -->
+      <div class="dish-card">
+        <div class="dish-img">
+          <svg viewBox="0 0 240 160" xmlns="http://www.w3.org/2000/svg">
+            <rect width="240" height="160" fill="#181008"/>
+            <ellipse cx="120" cy="100" rx="90" ry="30" fill="#181008"/>
+            <ellipse cx="120" cy="88" rx="84" ry="24" fill="#C85820" opacity=".7"/>
+            <ellipse cx="120" cy="80" rx="75" ry="18" fill="#D86828" opacity=".6"/>
+            <ellipse cx="100" cy="76" rx="18" ry="8" fill="#F08040" opacity=".7"/>
+            <ellipse cx="140" cy="74" rx="16" ry="7" fill="#E87030" opacity=".7"/>
+            <!-- 蛋花 -->
+            <path d="M90,78 Q100,72 110,78 Q120,72 130,78" stroke="#F8D060" stroke-width="2" fill="none" opacity=".6"/>
+            <text x="120" y="148" text-anchor="middle" font-size="9" font-family="Noto Sans SC" fill="#C85820" opacity=".6">菜品照片</text>
+          </svg>
+        </div>
+        <div class="dish-body">
+          <div class="dish-name">番茄鸡蛋汤</div>
+          <p class="dish-desc">家常暖心汤，番茄鲜甜，蛋花嫩滑，老少咸宜</p>
+          <div class="dish-price">¥900 <small>/份</small></div>
+        </div>
+      </div>
+      <!-- 菜4 -->
+      <div class="dish-card">
+        <div class="dish-img">
+          <svg viewBox="0 0 240 160" xmlns="http://www.w3.org/2000/svg">
+            <rect width="240" height="160" fill="#100808"/>
+            <ellipse cx="120" cy="105" rx="90" ry="30" fill="#180808"/>
+            <ellipse cx="120" cy="92" rx="84" ry="24" fill="#901808" opacity=".7"/>
+            <!-- 火锅 -->
+            <ellipse cx="120" cy="82" rx="76" ry="18" fill="#A82010" opacity=".6"/>
+            <ellipse cx="80" cy="78" rx="15" ry="7" fill="#C03020" opacity=".5"/>
+            <ellipse cx="155" cy="76" rx="13" ry="6" fill="#C03020" opacity=".5"/>
+            <!-- 涮菜 -->
+            <rect x="88" y="65" width="18" height="12" rx="3" fill="#E8C860" opacity=".7"/>
+            <rect x="130" y="63" width="16" height="11" rx="3" fill="#F0D880" opacity=".7"/>
+            <!-- 辣椒圈 -->
+            <ellipse cx="108" cy="75" rx="6" ry="3" fill="#E83020" opacity=".8"/>
+            <ellipse cx="140" cy="73" rx="5" ry="3" fill="#E83020" opacity=".8"/>
+            <text x="120" y="148" text-anchor="middle" font-size="9" font-family="Noto Sans SC" fill="#901808" opacity=".6">菜品照片</text>
+          </svg>
+        </div>
+        <div class="dish-body">
+          <div class="dish-name">麻辣小火锅</div>
+          <p class="dish-desc">正宗川味麻辣底料，涮菜自选，辣度可调，聚餐首选</p>
+          <div class="dish-price">¥3,500 <small>/2人份</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 服务模式 -->
+<section id="services">
+  <div class="container">
+    <div class="sec-label">Services · 服务模式</div>
+    <h2 class="sec-title">怎么吃都可以</h2>
+    <p class="sec-desc">三种服务模式，总有一种适合你。</p>
+    <div class="svc-grid">
+      <div class="svc-card">
+        <div class="svc-ico">👨‍🍳</div>
+        <div class="svc-name">上门私厨</div>
+        <p class="svc-desc">厨师带食材上门，在您家厨房现场烹饪。适合家庭聚餐、生日宴、节日团圆饭，4–12人均可。</p>
+        <div class="svc-price">¥8,000 <small>起/4人（含食材）</small></div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-ico">🍱</div>
+        <div class="svc-name">外卖套餐</div>
+        <p class="svc-desc">当日现做，打包外送或自取。适合1–2人日常用餐，荤素搭配，每日限量，提前预约为主。</p>
+        <div class="svc-price">¥1,500 <small>起/人（套餐）</small></div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-ico">🎂</div>
+        <div class="svc-name">宴席订制</div>
+        <p class="svc-desc">生日宴、满月酒、庆功宴，全套中式宴席菜单，菜品可定制，提前1周预约，最多可承接30人。</p>
+        <div class="svc-price">¥3,000 <small>起/人（宴席）</small></div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-ico">📦</div>
+        <div class="svc-name">家乡小吃外送</div>
+        <p class="svc-desc">粽子、汤圆、饺子、春卷等中式小吃，节日特供，也可日常预约，自制手工无添加。</p>
+        <div class="svc-price">¥800 <small>起/份</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 流程 -->
+<section id="process">
+  <div class="container">
+    <div class="sec-label">Flow · 预约流程</div>
+    <h2 class="sec-title">预约4步搞定</h2>
+    <div class="proc-steps">
+      <div class="pstep"><div class="pstep-dot">1</div><div class="pstep-title">说需求</div><p class="pstep-desc">微信告知日期、人数、菜品喜好和忌口，上门地址</p></div>
+      <div class="pstep"><div class="pstep-dot">2</div><div class="pstep-title">确认菜单</div><p class="pstep-desc">厨师推荐菜单，根据需求调整，确认后定金入账</p></div>
+      <div class="pstep"><div class="pstep-dot">3</div><div class="pstep-title">当天采购做饭</div><p class="pstep-desc">当天早晨采购新鲜食材，按时上门烹饪，清理厨房</p></div>
+      <div class="pstep"><div class="pstep-dot">4</div><div class="pstep-title">开饭付尾款</div><p class="pstep-desc">上桌确认满意后付清尾款，支持微信/支付宝/PayPay</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 评价 -->
+<section id="reviews">
+  <div class="container">
+    <div class="sec-label">Reviews · 客户评价</div>
+    <h2 class="sec-title">他们吃了还想吃</h2>
+    <div class="rv-grid">
+      <div class="rv-card"><div class="rv-stars">★★★★★</div><p class="rv-text">妈妈从国内来探亲，特意预约了一顿家宴，红烧肉和清蒸鱼做得太好了，妈妈说比她自己做的还香，全家都很满意！</p><div class="rv-author">小杰</div><div class="rv-detail">上门家宴 · 8人 · 2024.11</div></div>
+      <div class="rv-card"><div class="rv-stars">★★★★★</div><p class="rv-text">在日本很难吃到正宗的川菜，这里的麻辣味道让我直接想起了成都。每周订两次外卖套餐，解决了最大的吃饭难题。</p><div class="rv-author">阿诚 · 成都人</div><div class="rv-detail">外卖套餐 · 2024.12</div></div>
+      <div class="rv-card"><div class="rv-stars">★★★★★</div><p class="rv-text">公司聚餐12个人，本来担心做不了，没想到厨师一个人全搞定了，8道菜出餐很快，同事们都说比餐厅好吃。</p><div class="rv-author">Lisa</div><div class="rv-detail">公司聚餐 · 12人 · 2024.10</div></div>
+      <div class="rv-card"><div class="rv-stars">★★★★★</div><p class="rv-text">春节定制了满汉全席小型版，饺子、年糕、红烧鱼都有，在东京过了一个最有年味的春节，感谢！</p><div class="rv-author">老王一家</div><div class="rv-detail">春节宴席 · 2025.02</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="sec-label">FAQ · 常见问题</div>
+    <h2 class="sec-title">预约前了解一下</h2>
+    <div class="faq-list">
+      <div class="faq-item"><div class="faq-q">需要提前多久预约？<span class="faq-ico">＋</span></div><div class="faq-a">上门私厨和宴席请至少提前2天预约，以便采购食材和安排时间。外卖套餐建议前一天预约，当日订单视情况而定。节假日（春节/中秋等）请提前1–2周。</div></div>
+      <div class="faq-item"><div class="faq-q">食材由谁提供？新鲜吗？<span class="faq-ico">＋</span></div><div class="faq-a">上门私厨服务由我们负责采购当天新鲜食材，在东京各大超市和中国食品店选购。采购后会拍照发给您确认，保证新鲜优质。</div></div>
+      <div class="faq-item"><div class="faq-q">可以做清真/素食/无麸质等特殊饮食吗？<span class="faq-ico">＋</span></div><div class="faq-a">可以，请在预约时告知饮食限制，我们会相应调整食材和烹饪方式。清真认证食材需要提前采购，请提前3天告知。</div></div>
+      <div class="faq-item"><div class="faq-q">上门服务后需要我们清理厨房吗？<span class="faq-ico">＋</span></div><div class="faq-a">不需要，上门服务包含烹饪后的厨房清洁整理，我们做完菜会把厨房恢复原样，锅具清洗、台面擦净、垃圾带走。</div></div>
+      <div class="faq-item"><div class="faq-q">覆盖哪些区域？有上门费吗？<span class="faq-ico">＋</span></div><div class="faq-a">覆盖东京23区，新宿/涩谷/池袋/世田谷等核心区域无上门费。23区外（神奈川/埼玉等）需要附加交通费，预约时会提前告知。</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="container">
+    <div class="cta-inner">
+      <h2 class="cta-title">想吃什么，告诉我们</h2>
+      <p class="cta-sub">微信发日期、人数和想吃的菜系，我们来帮你安排一顿好饭。<br>在东京，中餐可以很正宗。</p>
+      <div class="cta-btns">
+        <a href="weixin://dl/business" class="cta-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="12" r="1"/><circle cx="15" cy="12" r="1"/><path d="M12 2C6.48 2 2 6.02 2 11c0 2.76 1.28 5.23 3.3 6.94L4 22l4.36-1.59A10.66 10.66 0 0 0 12 21c5.52 0 10-4.02 10-9S17.52 2 12 2z"/></svg>
+          微信：WEIJIA_TOKYO
+        </a>
+        <a href="https://line.me/ti/p/XXXXXXXX" class="cta-btn outline">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          LINE 预约
+        </a>
+        <a href="tel:+81-XXXXXXXXXX" class="cta-btn outline">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.11 12 19.79 19.79 0 0 1 1.09 3.38 2 2 0 0 1 3.08 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21 16.92z"/></svg>
+          直接致电
+        </a>
+      </div>
+      <p class="cta-note">每日 9:00–21:00 · 节假日照常 · 中文服务</p>
+    </div>
+  </div>
+</section>
+
+<div style="background:#1A1A1A;border-top:1px solid #2A2A2A;border-bottom:1px solid #2A2A2A;padding:1.1rem 2rem;display:flex;align-items:center;justify-content:center;gap:1.5rem;flex-wrap:wrap;">
+  <p style="font-size:0.84rem;color:#888;margin:0;">🏗️ <strong style="color:#E8632A;">这个页面由墨金建站团队制作</strong> ——「帮东京华人小商家整理线上门面，当天上线，手机端优先」</p>
+  <a href="https://abm-mj.pages.dev" target="_blank" style="background:#E8632A;color:white;padding:0.45rem 1.2rem;border-radius:3px;font-size:0.82rem;font-weight:700;text-decoration:none;white-space:nowrap;flex-shrink:0;">了解建站服务 →</a>
+</div>
+<footer>
+  <p><strong>味家 Tokyo · WEIJIA</strong> — 东京华人私厨</p>
+  <p style="margin-top:.4rem">© 2025 味家Tokyo · 东京华人私厨 · 家宴订制外卖 · <a href="https://abm-mj.pages.dev" target="_blank">网站：墨金建站</a></p>
+</footer>
+<script>
+document.querySelectorAll('.faq-item').forEach(i=>{i.addEventListener('click',()=>{const o=i.classList.contains('open');document.querySelectorAll('.faq-item').forEach(x=>x.classList.remove('open'));if(!o)i.classList.add('open')})});
+document.querySelectorAll('.mtab').forEach(t=>{t.addEventListener('click',()=>{document.querySelectorAll('.mtab').forEach(x=>x.classList.remove('active'));t.classList.add('active')})});
+const obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting){x.target.style.opacity='1';x.target.style.transform='translateY(0)'}})},{threshold:.08});
+document.querySelectorAll('.dish-card,.svc-card,.rv-card,.pstep').forEach(el=>{el.style.cssText+='opacity:0;transform:translateY(16px);transition:opacity .5s,transform .5s';obs.observe(el)});
+</script>
+</body>
+</html>

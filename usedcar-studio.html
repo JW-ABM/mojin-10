@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>东京华人二手车 | 买车卖车·验车代购 | 信驾Tokyo</title>
+<meta name="description" content="东京华人专业二手车服务，含选车咨询、代购代检、过户手续、融资保险全程中文协助。在日华人买车首选，微信/LINE沟通，价格透明无套路。">
+<meta name="keywords" content="东京二手车,日本华人买车,日本中古车,东京买车,日本车代购,在日华人买车,日本汽车咨询">
+<meta property="og:title" content="东京华人二手车 · 信驾Tokyo">
+<meta property="og:description" content="东京华人专业二手车，选车/验车/过户/保险全程中文。微信LINE直接咨询，透明报价无套路。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"AutoDealer",
+  "name":"信驾Tokyo",
+  "description":"东京华人专业二手车服务",
+  "areaServed":{"@type":"City","name":"Tokyo","addressCountry":"JP"},
+  "availableLanguage":["Chinese","Japanese"],
+  "priceRange":"¥¥¥",
+  "serviceType":["二手车代购","验车服务","过户手续","保险办理","融资咨询"],
+  "contactPoint":{"@type":"ContactPoint","contactType":"customer service","availableLanguage":"Chinese"}
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --black:#0A0A0A;
+  --dark:#141414;
+  --card:#1C1C1C;
+  --mid:#2A2A2A;
+  --silver:#E8E8E0;
+  --silver-d:#B0B0A8;
+  --red:#C82020;
+  --red-l:#E83030;
+  --blue:#1A5FA8;
+  --blue-l:#2878C8;
+  --muted:#6A6A68;
+  --border:#282828;
+  --white:#F8F8F6;
+  --gold:#C8A030;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Noto Sans SC',sans-serif;background:var(--black);color:var(--white);line-height:1.7;font-size:15px}
+
+/* ── NAV ── */
+nav{position:sticky;top:0;z-index:100;background:rgba(10,10,10,0.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{display:flex;align-items:center;gap:0.6rem}
+.logo-icon{width:32px;height:32px;background:var(--red);border-radius:3px;display:flex;align-items:center;justify-content:center}
+.logo-icon svg{width:18px;height:18px}
+.logo-text{font-family:'Rajdhani',sans-serif;font-size:1.3rem;font-weight:700;color:var(--white);letter-spacing:0.06em}
+.logo-sub{font-size:0.58rem;color:var(--muted);display:block;letter-spacing:0.15em;margin-top:-4px}
+.nav-links{display:flex;gap:1.8rem;list-style:none}
+.nav-links a{font-size:0.78rem;color:var(--muted);text-decoration:none;letter-spacing:0.06em;transition:color .2s}
+.nav-links a:hover{color:var(--silver)}
+.nav-cta{background:var(--red);color:white;padding:.4rem 1.3rem;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-decoration:none;transition:background .2s;border-radius:2px}
+.nav-cta:hover{background:var(--red-l)}
+
+/* ── HERO ── */
+.hero{min-height:95vh;position:relative;overflow:hidden;display:flex;align-items:center}
+.hero-bg{position:absolute;inset:0;z-index:0}
+.hero-bg svg{width:100%;height:100%;display:block}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,10,.92) 45%,rgba(10,10,10,.3) 100%);z-index:1}
+.hero-content{position:relative;z-index:2;padding:5rem 2rem 4rem;max-width:600px}
+.hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(200,32,32,.15);border:1px solid rgba(200,32,32,.4);color:var(--red-l);font-size:.72rem;letter-spacing:.12em;padding:.28rem .9rem;border-radius:2px;margin-bottom:1.5rem}
+h1.hero-h1{font-family:'Rajdhani',sans-serif;font-size:clamp(2.8rem,6vw,4.5rem);font-weight:700;line-height:1.05;letter-spacing:.03em;color:var(--white);margin-bottom:1rem}
+h1.hero-h1 em{color:var(--red-l);font-style:normal}
+.hero-desc{font-size:.92rem;color:var(--silver-d);max-width:420px;line-height:1.85;margin-bottom:2rem;border-left:2px solid var(--red);padding-left:1rem}
+.hero-btns{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:2.5rem}
+.btn-red{background:var(--red);color:white;padding:.82rem 2rem;border-radius:2px;font-size:.88rem;font-weight:700;letter-spacing:.06em;text-decoration:none;transition:all .2s;display:inline-flex;align-items:center;gap:.45rem}
+.btn-red:hover{background:var(--red-l);transform:translateY(-2px);box-shadow:0 6px 20px rgba(200,32,32,.3)}
+.btn-outline{border:1px solid var(--border);color:var(--silver-d);padding:.82rem 2rem;border-radius:2px;font-size:.88rem;letter-spacing:.06em;text-decoration:none;transition:all .2s;background:transparent;display:inline-flex;align-items:center;gap:.45rem}
+.btn-outline:hover{border-color:var(--silver);color:var(--white)}
+.hero-trust{display:flex;gap:2rem;flex-wrap:wrap}
+.ht-item{text-align:center}
+.ht-num{font-family:'Rajdhani',sans-serif;font-size:1.6rem;font-weight:700;color:var(--white);line-height:1}
+.ht-label{font-size:.7rem;color:var(--muted);letter-spacing:.08em;margin-top:.2rem}
+
+/* ── SECTION ── */
+section{padding:5rem 2rem}
+.container{max-width:1100px;margin:0 auto}
+.sec-tag{display:inline-flex;align-items:center;gap:.5rem;font-size:.7rem;letter-spacing:.18em;color:var(--red-l);text-transform:uppercase;margin-bottom:.5rem}
+.sec-tag::before{content:'';width:20px;height:1px;background:var(--red)}
+.sec-title{font-family:'Rajdhani',sans-serif;font-size:clamp(1.8rem,4vw,2.8rem);font-weight:700;letter-spacing:.04em;color:var(--white);margin-bottom:.6rem;line-height:1.1}
+.sec-desc{font-size:.88rem;color:var(--muted);max-width:500px;margin-bottom:3rem;line-height:1.85}
+
+/* ── CARS GRID ── */
+#cars{background:var(--dark)}
+.cars-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1px;background:var(--border)}
+.car-card{background:var(--card);overflow:hidden;transition:background .25s;position:relative}
+.car-card:hover{background:var(--mid)}
+.car-img{height:200px;overflow:hidden;position:relative;background:var(--mid)}
+.car-img svg{width:100%;height:100%;display:block;transition:transform .5s}
+.car-card:hover .car-img svg{transform:scale(1.03)}
+.car-badge{position:absolute;top:10px;left:10px;font-size:.68rem;font-weight:700;letter-spacing:.08em;padding:.22rem .7rem;border-radius:2px}
+.car-badge.hot{background:var(--red);color:white}
+.car-badge.new{background:var(--blue);color:white}
+.car-badge.sold{background:var(--muted);color:white}
+.car-body{padding:1.3rem}
+.car-name{font-family:'Rajdhani',sans-serif;font-size:1.1rem;font-weight:700;color:var(--white);letter-spacing:.05em;margin-bottom:.2rem}
+.car-spec{font-size:.78rem;color:var(--muted);margin-bottom:.8rem;line-height:1.6}
+.car-tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.8rem}
+.car-tag{font-size:.7rem;border:1px solid var(--border);color:var(--silver-d);padding:.15rem .55rem;border-radius:1px}
+.car-tag.red{border-color:rgba(200,32,32,.4);color:var(--red-l)}
+.car-footer{display:flex;justify-content:space-between;align-items:flex-end;padding-top:.8rem;border-top:1px solid var(--border)}
+.car-price{font-family:'Rajdhani',sans-serif;font-size:1.4rem;font-weight:700;color:var(--red-l)}
+.car-price small{font-family:'Noto Sans SC',sans-serif;font-size:.7rem;color:var(--muted);font-weight:400}
+.car-ask{background:var(--red);color:white;padding:.38rem .9rem;border-radius:2px;font-size:.75rem;font-weight:700;text-decoration:none;transition:background .2s}
+.car-ask:hover{background:var(--red-l)}
+
+/* ── SERVICES ── */
+#services{background:var(--black)}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1px;background:var(--border)}
+.svc-card{background:var(--dark);padding:1.8rem;position:relative;overflow:hidden;transition:background .25s}
+.svc-card:hover{background:var(--card)}
+.svc-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.svc-card:hover::before{transform:scaleX(1)}
+.svc-num{font-family:'Rajdhani',sans-serif;font-size:2.5rem;font-weight:700;color:var(--border);line-height:1;margin-bottom:.6rem;transition:color .25s}
+.svc-card:hover .svc-num{color:var(--red)}
+.svc-name{font-size:.95rem;font-weight:700;color:var(--white);margin-bottom:.4rem}
+.svc-desc{font-size:.8rem;color:var(--muted);line-height:1.75}
+
+/* ── WHY ── */
+#why{background:var(--dark)}
+.why-layout{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.why-visual{border:1px solid var(--border);overflow:hidden;height:400px;background:var(--card)}
+.why-visual svg{width:100%;height:100%;display:block}
+.why-points{display:flex;flex-direction:column;gap:1rem}
+.wp{display:flex;align-items:flex-start;gap:1rem;padding:1.1rem;border:1px solid var(--border);background:var(--card);transition:border-color .2s}
+.wp:hover{border-color:var(--red)}
+.wp-icon{width:36px;height:36px;background:rgba(200,32,32,.15);border-radius:2px;display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0;border:1px solid rgba(200,32,32,.3)}
+.wp-title{font-size:.9rem;font-weight:700;color:var(--white);margin-bottom:.2rem}
+.wp-desc{font-size:.8rem;color:var(--muted);line-height:1.75}
+
+/* ── PROCESS ── */
+#process{background:var(--black)}
+.proc-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative}
+.proc-steps::before{content:'';position:absolute;top:28px;left:10%;right:10%;height:1px;background:var(--border)}
+.pstep{text-align:center;padding:0 .8rem}
+.pstep-dot{width:56px;height:56px;border:1px solid var(--red);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Rajdhani',sans-serif;font-size:1.5rem;font-weight:700;color:var(--red);margin:0 auto 1rem;background:var(--black);position:relative;z-index:1}
+.pstep-title{font-size:.82rem;font-weight:700;color:var(--white);margin-bottom:.3rem;letter-spacing:.04em}
+.pstep-desc{font-size:.74rem;color:var(--muted);line-height:1.7}
+
+/* ── REVIEWS ── */
+#reviews{background:var(--dark)}
+.rv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1px;background:var(--border)}
+.rv-card{background:var(--card);padding:1.6rem}
+.rv-stars{color:var(--gold);font-size:.85rem;letter-spacing:.1em;margin-bottom:.8rem}
+.rv-text{font-size:.86rem;color:var(--silver-d);line-height:1.85;margin-bottom:1rem}
+.rv-line{width:20px;height:1px;background:var(--red);margin-bottom:.7rem}
+.rv-author{font-size:.8rem;font-weight:700;color:var(--white)}
+.rv-detail{font-size:.7rem;color:var(--muted);margin-top:.2rem}
+
+/* ── FAQ ── */
+#faq{background:var(--black)}
+.faq-list{max-width:760px;display:flex;flex-direction:column;gap:1px;background:var(--border)}
+.faq-item{background:var(--dark);cursor:pointer;transition:background .2s}
+.faq-item:hover,.faq-item.open{background:var(--card)}
+.faq-q{padding:1rem 1.2rem;font-size:.9rem;font-weight:700;color:var(--white);display:flex;justify-content:space-between;align-items:center;gap:.5rem;user-select:none}
+.faq-ico{font-family:'Rajdhani',sans-serif;font-size:1.3rem;color:var(--red);flex-shrink:0;transition:transform .25s}
+.faq-item.open .faq-ico{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem 1rem;font-size:.83rem;color:var(--muted);line-height:1.85;display:none}
+.faq-item.open .faq-a{display:block}
+
+/* ── CTA ── */
+#cta{background:var(--dark);border-top:1px solid var(--border);position:relative;overflow:hidden}
+#cta::before{content:'DRIVE';font-family:'Rajdhani',sans-serif;font-size:18rem;font-weight:700;letter-spacing:-.05em;color:rgba(255,255,255,.02);position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);white-space:nowrap;pointer-events:none}
+.cta-inner{max-width:680px;margin:0 auto;text-align:center;position:relative;z-index:1}
+.cta-title{font-family:'Rajdhani',sans-serif;font-size:clamp(2rem,5vw,3.5rem);font-weight:700;letter-spacing:.05em;color:var(--white);margin-bottom:.5rem}
+.cta-title em{color:var(--red-l);font-style:normal}
+.cta-sub{color:var(--muted);font-size:.9rem;margin-bottom:2.5rem;line-height:1.8}
+.cta-btns{display:flex;justify-content:center;gap:.8rem;flex-wrap:wrap;margin-bottom:1rem}
+.cta-btn{background:var(--red);color:white;padding:.9rem 2rem;border-radius:2px;font-size:.9rem;font-weight:700;letter-spacing:.08em;text-decoration:none;display:inline-flex;align-items:center;gap:.5rem;transition:all .2s}
+.cta-btn:hover{background:var(--red-l);transform:translateY(-2px)}
+.cta-btn.dark{background:transparent;color:var(--silver-d);border:1px solid var(--border)}
+.cta-btn.dark:hover{border-color:var(--silver);color:var(--white)}
+.cta-note{font-size:.74rem;color:var(--muted);letter-spacing:.05em}
+
+/* ── 建站Banner ── */
+.build-banner{background:#111;border-top:1px solid var(--border);padding:1.1rem 2rem;display:flex;align-items:center;justify-content:center;gap:1.5rem;flex-wrap:wrap}
+.build-text{font-size:.83rem;color:var(--muted)}
+.build-text strong{color:var(--red-l)}
+.build-btn{background:var(--red);color:white;padding:.45rem 1.2rem;border-radius:2px;font-size:.8rem;font-weight:700;text-decoration:none;transition:background .2s;white-space:nowrap}
+.build-btn:hover{background:var(--red-l)}
+
+/* ── FOOTER ── */
+footer{background:var(--black);border-top:1px solid var(--border);text-align:center;padding:1.8rem;font-size:.78rem;color:var(--muted)}
+footer strong{color:var(--silver-d)}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--red-l)}
+
+@media(max-width:900px){
+  .why-layout{grid-template-columns:1fr}
+  .why-visual{height:240px}
+  .proc-steps{grid-template-columns:1fr 1fr}
+  .proc-steps::before{display:none}
+  .nav-links{display:none}
+  section{padding:3.5rem 1.5rem}
+  .build-banner{flex-direction:column;text-align:center;gap:.8rem}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">
+    <div class="logo-icon">
+      <svg viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="1" y="6" width="16" height="8" rx="2" fill="white" opacity=".9"/>
+        <circle cx="5" cy="14" r="2.5" fill="white"/>
+        <circle cx="13" cy="14" r="2.5" fill="white"/>
+        <path d="M3 6 L5 2 L13 2 L15 6" stroke="white" stroke-width="1.2" fill="none"/>
+      </svg>
+    </div>
+    <div>
+      <div class="logo-text">信驾 Tokyo</div>
+      <span class="logo-sub">华人二手车专业服务</span>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#cars">在售车型</a></li>
+    <li><a href="#services">服务项目</a></li>
+    <li><a href="#why">为什么选我们</a></li>
+    <li><a href="#process">购车流程</a></li>
+    <li><a href="#reviews">客户评价</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <a href="#cta" class="nav-cta">免费咨询</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-bg">
+    <svg viewBox="0 0 1400 800" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+      <rect width="1400" height="800" fill="#0A0A0A"/>
+      <!-- 道路透视 -->
+      <defs>
+        <linearGradient id="roadGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#1A1A1A"/>
+          <stop offset="100%" stop-color="#0E0E0E"/>
+        </linearGradient>
+        <linearGradient id="carBody" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#E8E8E8"/>
+          <stop offset="40%" stop-color="#D0D0D0"/>
+          <stop offset="100%" stop-color="#909090"/>
+        </linearGradient>
+        <radialGradient id="headlight" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#FFF8D0" stop-opacity=".8"/>
+          <stop offset="100%" stop-color="transparent"/>
+        </radialGradient>
+        <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#C82020" stop-opacity=".15"/>
+          <stop offset="100%" stop-color="transparent"/>
+        </radialGradient>
+      </defs>
+      <!-- 路面 -->
+      <polygon points="400,800 700,400 1400,400 1400,800" fill="url(#roadGrad)"/>
+      <!-- 道路线 -->
+      <g stroke="#2A2A2A" stroke-width="2" opacity=".6">
+        <line x1="550" y1="800" x2="750" y2="400"/>
+        <line x1="600" y1="800" x2="780" y2="400"/>
+        <line x1="650" y1="800" x2="810" y2="400"/>
+        <line x1="700" y1="800" x2="840" y2="400"/>
+        <line x1="800" y1="800" x2="900" y2="400"/>
+      </g>
+      <!-- 背景城市轮廓 -->
+      <g opacity=".12" fill="#808080">
+        <rect x="700" y="200" width="40" height="200"/>
+        <rect x="760" y="150" width="55" height="250"/>
+        <rect x="840" y="180" width="35" height="220"/>
+        <rect x="895" y="130" width="60" height="270"/>
+        <rect x="975" y="200" width="45" height="200"/>
+        <rect x="1040" y="160" width="50" height="240"/>
+        <rect x="1110" y="210" width="40" height="190"/>
+        <rect x="1170" y="170" width="55" height="230"/>
+        <rect x="1250" y="145" width="70" height="255"/>
+        <rect x="1340" y="190" width="50" height="210"/>
+      </g>
+      <!-- 主角车辆（SUV轮廓） -->
+      <g transform="translate(620,440)">
+        <!-- 车身 -->
+        <path d="M-10,80 L-10,20 Q-5,0 50,0 L280,0 Q340,-5 350,15 L380,60 L380,80 Q380,90 370,90 L-5,90 Q-10,90 -10,80Z" fill="url(#carBody)"/>
+        <!-- 车顶/玻璃 -->
+        <path d="M50,0 L80,-50 L270,-50 L310,0Z" fill="#303030"/>
+        <path d="M85,-48 L105,-8 L265,-8 L285,-48Z" fill="#1A3A5A" opacity=".7"/>
+        <!-- 前挡风玻璃高光 -->
+        <path d="M90,-45 L108,-10 L140,-10 L125,-45Z" fill="white" opacity=".08"/>
+        <!-- 车轮 -->
+        <circle cx="80" cy="90" r="32" fill="#1A1A1A"/>
+        <circle cx="80" cy="90" r="22" fill="#282828"/>
+        <circle cx="80" cy="90" r="10" fill="#3A3A3A"/>
+        <g stroke="#404040" stroke-width="2">
+          <line x1="80" y1="68" x2="80" y2="112"/><line x1="58" y1="90" x2="102" y2="90"/>
+          <line x1="65" y1="75" x2="95" y2="105"/><line x1="95" y1="75" x2="65" y2="105"/>
+        </g>
+        <circle cx="290" cy="90" r="32" fill="#1A1A1A"/>
+        <circle cx="290" cy="90" r="22" fill="#282828"/>
+        <circle cx="290" cy="90" r="10" fill="#3A3A3A"/>
+        <g stroke="#404040" stroke-width="2">
+          <line x1="290" y1="68" x2="290" y2="112"/><line x1="268" y1="90" x2="312" y2="90"/>
+          <line x1="275" y1="75" x2="305" y2="105"/><line x1="305" y1="75" x2="275" y2="105"/>
+        </g>
+        <!-- 车灯 -->
+        <rect x="-8" y="25" width="18" height="12" rx="2" fill="#FFF0A0" opacity=".9"/>
+        <ellipse cx="-8" cy="31" rx="40" ry="20" fill="url(#headlight)"/>
+        <rect x="370" y="40" width="15" height="10" rx="2" fill="#C82020" opacity=".8"/>
+        <!-- 车身细节线 -->
+        <path d="M0,45 L370,45" stroke="#C0C0C0" stroke-width=".5" opacity=".4"/>
+        <path d="M40,0 L40,80" stroke="#B0B0B0" stroke-width=".5" opacity=".3"/>
+      </g>
+      <!-- 地面反光 -->
+      <ellipse cx="810" cy="575" rx="220" ry="25" fill="white" opacity=".04"/>
+      <!-- 红色氛围光 -->
+      <ellipse cx="800" cy="500" rx="300" ry="200" fill="url(#glow)"/>
+      <!-- 替换提示 -->
+      <rect x="950" y="420" width="200" height="30" rx="3" fill="rgba(200,32,32,.5)"/>
+      <text x="1050" y="439" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="white">替换为真实车辆照片</text>
+    </svg>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-badge">东京华人二手车专业服务</div>
+    <h1 class="hero-h1">
+      在日本<br>开上<em>心仪的车</em>
+    </h1>
+    <p class="hero-desc">不懂日语也能买到好车。选车、验车、砍价、过户、保险——全程中文陪同，零障碍搞定日本买车全流程。</p>
+    <div class="hero-btns">
+      <a href="#cta" class="btn-red">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        LINE 免费咨询
+      </a>
+      <a href="#cars" class="btn-outline">查看在售车型 →</a>
+    </div>
+    <div class="hero-trust">
+      <div class="ht-item"><div class="ht-num">200+</div><div class="ht-label">成功交易</div></div>
+      <div class="ht-item"><div class="ht-num">5年+</div><div class="ht-label">专业经验</div></div>
+      <div class="ht-item"><div class="ht-num">4.9★</div><div class="ht-label">客户评分</div></div>
+      <div class="ht-item"><div class="ht-num">0</div><div class="ht-label">隐藏收费</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- CARS -->
+<section id="cars">
+  <div class="container">
+    <div class="sec-tag">Stock · 在售车型</div>
+    <h2 class="sec-title">当前在售</h2>
+    <p class="sec-desc">以下为近期可选车型，库存实时更新。有意向的车款请直接联系，可代找指定车型。</p>
+    <div class="cars-grid">
+
+      <!-- 车1 -->
+      <div class="car-card">
+        <div class="car-img">
+          <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+            <rect width="320" height="200" fill="#181818"/>
+            <defs>
+              <linearGradient id="c1body" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#C0C0B8"/><stop offset="100%" stop-color="#606058"/>
+              </linearGradient>
+            </defs>
+            <!-- 地面 -->
+            <rect x="0" y="150" width="320" height="50" fill="#141414"/>
+            <ellipse cx="160" cy="160" rx="140" ry="12" fill="#222" opacity=".6"/>
+            <!-- Alphard轮廓 -->
+            <path d="M20,150 L20,80 Q22,58 80,50 L240,50 Q295,52 300,72 L305,150Z" fill="url(#c1body)"/>
+            <!-- 前脸 -->
+            <rect x="288" y="88" width="20" height="36" rx="2" fill="#1A1A1A"/>
+            <!-- 格栅 -->
+            <rect x="290" y="95" width="16" height="24" rx="1" fill="#0A0A0A"/>
+            <g stroke="#303030" stroke-width="1">
+              <line x1="290" y1="100" x2="306" y2="100"/>
+              <line x1="290" y1="107" x2="306" y2="107"/>
+              <line x1="290" y1="114" x2="306" y2="114"/>
+            </g>
+            <!-- 前灯 -->
+            <rect x="278" y="72" width="28" height="14" rx="2" fill="#FFF0A0" opacity=".9"/>
+            <!-- 侧窗 -->
+            <rect x="85" y="54" width="55" height="34" rx="2" fill="#1A2A3A" opacity=".85"/>
+            <rect x="148" y="54" width="55" height="34" rx="2" fill="#1A2A3A" opacity=".85"/>
+            <rect x="211" y="57" width="50" height="30" rx="2" fill="#1A2A3A" opacity=".8"/>
+            <!-- 车顶线 -->
+            <path d="M80,50 Q75,38 90,34 L230,34 Q258,34 240,50" fill="#B0B0A8"/>
+            <!-- 轮毂 -->
+            <circle cx="85" cy="152" r="26" fill="#111"/><circle cx="85" cy="152" r="18" fill="#222"/><circle cx="85" cy="152" r="8" fill="#333"/>
+            <g stroke="#333" stroke-width="2"><line x1="85" y1="134" x2="85" y2="170"/><line x1="67" y1="152" x2="103" y2="152"/><line x1="73" y1="140" x2="97" y2="164"/><line x1="97" y1="140" x2="73" y2="164"/></g>
+            <circle cx="235" cy="152" r="26" fill="#111"/><circle cx="235" cy="152" r="18" fill="#222"/><circle cx="235" cy="152" r="8" fill="#333"/>
+            <g stroke="#333" stroke-width="2"><line x1="235" y1="134" x2="235" y2="170"/><line x1="217" y1="152" x2="253" y2="152"/><line x1="223" y1="140" x2="247" y2="164"/><line x1="247" y1="140" x2="223" y2="164"/></g>
+            <text x="160" y="188" text-anchor="middle" font-family="Noto Sans SC" font-size="9" fill="#606058" opacity=".7">替换为车辆实拍照片</text>
+          </svg>
+          <div class="car-badge hot">热门</div>
+        </div>
+        <div class="car-body">
+          <div class="car-name">Toyota ALPHARD 3.5</div>
+          <div class="car-spec">2021年 · 3.5L · 自动 · 白色 · 行驶 28,000km</div>
+          <div class="car-tags">
+            <span class="car-tag red">车检至2026.8</span>
+            <span class="car-tag">无事故</span>
+            <span class="car-tag">原车主1位</span>
+          </div>
+          <div class="car-footer">
+            <div>
+              <div class="car-price">¥6,800,000 <small>含税</small></div>
+              <div style="font-size:.7rem;color:var(--muted);margin-top:.1rem">可协商 · 可融资</div>
+            </div>
+            <a href="#cta" class="car-ask">询价</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 车2 -->
+      <div class="car-card">
+        <div class="car-img">
+          <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+            <rect width="320" height="200" fill="#141820"/>
+            <defs>
+              <linearGradient id="c2body" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#2A3848"/><stop offset="100%" stop-color="#182030"/>
+              </linearGradient>
+            </defs>
+            <rect x="0" y="150" width="320" height="50" fill="#0E1218"/>
+            <ellipse cx="160" cy="162" rx="140" ry="10" fill="#1A2030" opacity=".7"/>
+            <!-- SUV车身 -->
+            <path d="M15,150 L15,85 Q18,60 75,52 L245,52 Q298,54 305,78 L308,150Z" fill="url(#c2body)"/>
+            <path d="M75,52 L95,30 L240,30 L258,52Z" fill="#202838"/>
+            <rect x="100" y="33" width="150" height="18" rx="1" fill="#141C28" opacity=".8"/>
+            <rect x="100" y="33" width="150" height="18" rx="1" fill="#1A2840" opacity=".6"/>
+            <!-- 灯 -->
+            <path d="M290,68 L308,68 L308,90 L290,84Z" fill="#FFF0A0" opacity=".8"/>
+            <!-- 轮 -->
+            <circle cx="88" cy="152" r="26" fill="#0A0A10"/><circle cx="88" cy="152" r="18" fill="#14181E"/><circle cx="88" cy="152" r="7" fill="#2A3040"/>
+            <g stroke="#2A3040" stroke-width="1.5"><line x1="88" y1="134" x2="88" y2="170"/><line x1="70" y1="152" x2="106" y2="152"/><line x1="76" y1="140" x2="100" y2="164"/><line x1="100" y1="140" x2="76" y2="164"/></g>
+            <circle cx="232" cy="152" r="26" fill="#0A0A10"/><circle cx="232" cy="152" r="18" fill="#14181E"/><circle cx="232" cy="152" r="7" fill="#2A3040"/>
+            <g stroke="#2A3040" stroke-width="1.5"><line x1="232" y1="134" x2="232" y2="170"/><line x1="214" y1="152" x2="250" y2="152"/><line x1="220" y1="140" x2="244" y2="164"/><line x1="244" y1="140" x2="220" y2="164"/></g>
+            <text x="160" y="188" text-anchor="middle" font-family="Noto Sans SC" font-size="9" fill="#405060" opacity=".7">替换为车辆实拍照片</text>
+          </svg>
+          <div class="car-badge new">新入库</div>
+        </div>
+        <div class="car-body">
+          <div class="car-name">Lexus RX 500h F Sport</div>
+          <div class="car-spec">2023年 · 2.4T混动 · 自动 · 深蓝 · 行驶 12,000km</div>
+          <div class="car-tags">
+            <span class="car-tag red">车检至2027.3</span>
+            <span class="car-tag">无事故</span>
+            <span class="car-tag">全程记录</span>
+          </div>
+          <div class="car-footer">
+            <div>
+              <div class="car-price">¥9,200,000 <small>含税</small></div>
+              <div style="font-size:.7rem;color:var(--muted);margin-top:.1rem">可融资 · 可分期</div>
+            </div>
+            <a href="#cta" class="car-ask">询价</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 车3 -->
+      <div class="car-card">
+        <div class="car-img">
+          <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+            <rect width="320" height="200" fill="#141010"/>
+            <defs>
+              <linearGradient id="c3body" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#404040"/><stop offset="100%" stop-color="#1A1A1A"/>
+              </linearGradient>
+            </defs>
+            <rect x="0" y="150" width="320" height="50" fill="#0E0A0A"/>
+            <ellipse cx="160" cy="162" rx="135" ry="10" fill="#1A1010" opacity=".7"/>
+            <!-- 轿跑车身 -->
+            <path d="M20,150 L20,95 Q22,75 70,65 L250,65 Q300,68 305,88 L305,150Z" fill="url(#c3body)"/>
+            <path d="M70,65 L100,38 L220,38 L250,65Z" fill="#303030"/>
+            <rect x="105" y="40" width="110" height="22" rx="1" fill="#181818" opacity=".8"/>
+            <!-- 侧面腰线 -->
+            <path d="M25,110 L295,110" stroke="#505050" stroke-width=".8" opacity=".5"/>
+            <!-- 灯 -->
+            <path d="M290,78 L305,80 L305,98 L290,94Z" fill="#C82020" opacity=".9"/>
+            <!-- 轮 -->
+            <circle cx="88" cy="152" r="26" fill="#0A0808"/><circle cx="88" cy="152" r="20" fill="#1A1010"/><circle cx="88" cy="152" r="9" fill="#C82020" opacity=".6"/>
+            <g stroke="#282020" stroke-width="1.5"><line x1="88" y1="132" x2="88" y2="172"/><line x1="68" y1="152" x2="108" y2="152"/><line x1="74" y1="138" x2="102" y2="166"/><line x1="102" y1="138" x2="74" y2="166"/></g>
+            <circle cx="234" cy="152" r="26" fill="#0A0808"/><circle cx="234" cy="152" r="20" fill="#1A1010"/><circle cx="234" cy="152" r="9" fill="#C82020" opacity=".6"/>
+            <g stroke="#282020" stroke-width="1.5"><line x1="234" y1="132" x2="234" y2="172"/><line x1="214" y1="152" x2="254" y2="152"/><line x1="220" y1="138" x2="248" y2="166"/><line x1="248" y1="138" x2="220" y2="166"/></g>
+            <text x="160" y="188" text-anchor="middle" font-family="Noto Sans SC" font-size="9" fill="#504040" opacity=".7">替换为车辆实拍照片</text>
+          </svg>
+          <div class="car-badge hot">热门</div>
+        </div>
+        <div class="car-body">
+          <div class="car-name">BMW 3 Series 330i</div>
+          <div class="car-spec">2022年 · 2.0T · 自动 · 黑色 · 行驶 35,000km</div>
+          <div class="car-tags">
+            <span class="car-tag red">车检至2026.5</span>
+            <span class="car-tag">无重大事故</span>
+            <span class="car-tag">正规进口</span>
+          </div>
+          <div class="car-footer">
+            <div>
+              <div class="car-price">¥4,500,000 <small>含税</small></div>
+              <div style="font-size:.7rem;color:var(--muted);margin-top:.1rem">可融资 · 可代办手续</div>
+            </div>
+            <a href="#cta" class="car-ask">询价</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <p style="font-size:.8rem;color:var(--muted);margin-top:1.5rem;text-align:center">车辆库存每周更新 · 有意向车型可联系代找 · 以上价格含消费税，不含过户手续费</p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="sec-tag">Services · 服务项目</div>
+    <h2 class="sec-title">我们能做什么</h2>
+    <p class="sec-desc">不只是卖车，从选车到上路，全程护航。</p>
+    <div class="svc-grid">
+      <div class="svc-card">
+        <div class="svc-num">01</div>
+        <div class="svc-name">选车咨询</div>
+        <p class="svc-desc">根据预算、用途、家庭需求，提供专业选车建议。日语看车陪同，帮你避开常见坑。</p>
+      </div>
+      <div class="svc-card">
+        <div class="svc-num">02</div>
+        <div class="svc-name">验车服务</div>
+        <p class="svc-desc">事故经历查询（Carfax/JAAI报告）、现场试驾陪同、机械状态评估，买得放心。</p>
+      </div>
+      <div class="svc-card">
+        <div class="svc-num">03</div>
+        <div class="svc-name">过户手续代办</div>
+        <p class="svc-desc">全程代办名义变更、車検继承、纳税手续，无需懂日语，我们帮你搞定所有文件。</p>
+      </div>
+      <div class="svc-card">
+        <div class="svc-num">04</div>
+        <div class="svc-name">保险办理</div>
+        <p class="svc-desc">中文对比多家保险方案，自賠責+任意保险一起办，找到最适合你的覆盖范围和价格。</p>
+      </div>
+      <div class="svc-card">
+        <div class="svc-num">05</div>
+        <div class="svc-name">融资贷款协助</div>
+        <p class="svc-desc">在日华人买车融资流程复杂，我们熟悉各银行要求，帮你提高审批通过率，利率更优。</p>
+      </div>
+      <div class="svc-card">
+        <div class="svc-num">06</div>
+        <div class="svc-name">售后/卖车服务</div>
+        <p class="svc-desc">车辆保养、定期检查、卖车回收，持续为你的爱车保驾护航，不是买完就不管。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why">
+  <div class="container">
+    <div class="sec-tag">Why Us · 为什么选我们</div>
+    <h2 class="sec-title">买车这件事<br>别一个人扛</h2>
+    <div class="why-layout">
+      <div class="why-visual">
+        <svg viewBox="0 0 440 400" xmlns="http://www.w3.org/2000/svg">
+          <rect width="440" height="400" fill="#141414"/>
+          <defs>
+            <radialGradient id="carGlow" cx="50%" cy="60%" r="55%">
+              <stop offset="0%" stop-color="#C82020" stop-opacity=".1"/>
+              <stop offset="100%" stop-color="transparent"/>
+            </radialGradient>
+          </defs>
+          <rect width="440" height="400" fill="url(#carGlow)"/>
+          <!-- 地面 -->
+          <rect x="0" y="300" width="440" height="100" fill="#111"/>
+          <ellipse cx="220" cy="315" rx="180" ry="18" fill="#1A1A1A"/>
+          <!-- 展厅背景格线 -->
+          <g stroke="#1E1E1E" stroke-width="1" opacity=".8">
+            <line x1="0" y1="50" x2="440" y2="50"/><line x1="0" y1="100" x2="440" y2="100"/>
+            <line x1="0" y1="150" x2="440" y2="150"/><line x1="0" y1="200" x2="440" y2="200"/>
+            <line x1="0" y1="250" x2="440" y2="250"/>
+            <line x1="55" y1="0" x2="55" y2="300"/><line x1="110" y1="0" x2="110" y2="300"/>
+            <line x1="165" y1="0" x2="165" y2="300"/><line x1="220" y1="0" x2="220" y2="300"/>
+            <line x1="275" y1="0" x2="275" y2="300"/><line x1="330" y1="0" x2="330" y2="300"/>
+            <line x1="385" y1="0" x2="385" y2="300"/>
+          </g>
+          <!-- 展厅射灯 -->
+          <path d="M180,0 L80,280 L320,280Z" fill="white" opacity=".015"/>
+          <circle cx="220" cy="5" r="4" fill="white" opacity=".4"/>
+          <!-- 红色SUV主车 -->
+          <g transform="translate(50,170)">
+            <defs>
+              <linearGradient id="redcar" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#C82020"/>
+                <stop offset="50%" stop-color="#A01818"/>
+                <stop offset="100%" stop-color="#601010"/>
+              </linearGradient>
+            </defs>
+            <path d="M10,130 L10,55 Q12,32 65,22 L250,22 Q308,24 315,48 L320,130Z" fill="url(#redcar)"/>
+            <path d="M65,22 L92,0 L238,0 L258,22Z" fill="#901818"/>
+            <rect x="98" y="2" width="132" height="18" rx="1" fill="#181818" opacity=".8"/>
+            <path d="M20,80 L305,80" stroke="#E04040" stroke-width=".6" opacity=".4"/>
+            <rect x="302" y="36" width="22" height="18" rx="2" fill="#FFF0A0" opacity=".9"/>
+            <rect x="8" y="90" width="18" height="12" rx="2" fill="#C82020" opacity=".8"/>
+            <circle cx="72" cy="132" r="26" fill="#0A0A0A"/><circle cx="72" cy="132" r="18" fill="#1A1A1A"/><circle cx="72" cy="132" r="8" fill="#C82020" opacity=".6"/>
+            <g stroke="#282828" stroke-width="1.5"><line x1="72" y1="114" x2="72" y2="150"/><line x1="54" y1="132" x2="90" y2="132"/><line x1="60" y1="120" x2="84" y2="144"/><line x1="84" y1="120" x2="60" y2="144"/></g>
+            <circle cx="255" cy="132" r="26" fill="#0A0A0A"/><circle cx="255" cy="132" r="18" fill="#1A1A1A"/><circle cx="255" cy="132" r="8" fill="#C82020" opacity=".6"/>
+            <g stroke="#282828" stroke-width="1.5"><line x1="255" y1="114" x2="255" y2="150"/><line x1="237" y1="132" x2="273" y2="132"/><line x1="243" y1="120" x2="267" y2="144"/><line x1="267" y1="120" x2="243" y2="144"/></g>
+          </g>
+          <!-- 底部地面反光 -->
+          <rect x="40" y="294" width="360" height="4" fill="rgba(200,32,32,.2)" rx="2"/>
+          <!-- 提示文字 -->
+          <text x="220" y="370" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="#C82020" opacity=".6">↑ 替换为展厅或真实车辆照片</text>
+        </svg>
+      </div>
+      <div class="why-points">
+        <div class="wp">
+          <div class="wp-icon">🇨🇳</div>
+          <div>
+            <div class="wp-title">全程中文，零语言障碍</div>
+            <p class="wp-desc">日本买车手续繁琐，文件全是日语。我们帮你翻译、解释、填写，不让语言成为障碍。</p>
+          </div>
+        </div>
+        <div class="wp">
+          <div class="wp-icon">🔍</div>
+          <div>
+            <div class="wp-title">专业验车，帮你避坑</div>
+            <p class="wp-desc">事故查询、机械检查、试驾陪同。很多"便宜车"背后有坑，我们帮你看清楚。</p>
+          </div>
+        </div>
+        <div class="wp">
+          <div class="wp-icon">💰</div>
+          <div>
+            <div class="wp-title">透明收费，不赚信息差</div>
+            <p class="wp-desc">服务费提前告知，不在车价里藏利润。帮你砍价，为你省的每一分都是你的。</p>
+          </div>
+        </div>
+        <div class="wp">
+          <div class="wp-icon">📋</div>
+          <div>
+            <div class="wp-title">手续全包，上路无忧</div>
+            <p class="wp-desc">过户、車検、保险、融资——每一步都有人带，买完直接开走，不用二次折腾。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="container">
+    <div class="sec-tag">Flow · 购车流程</div>
+    <h2 class="sec-title">5步买到好车</h2>
+    <p class="sec-desc">全程中文跟进，每一步都不让你蒙在鼓里。</p>
+    <div class="proc-steps">
+      <div class="pstep">
+        <div class="pstep-dot">1</div>
+        <div class="pstep-title">需求沟通</div>
+        <p class="pstep-desc">告诉我们预算、车型偏好、家庭人数，我们帮你锁定目标。</p>
+      </div>
+      <div class="pstep">
+        <div class="pstep-dot">2</div>
+        <div class="pstep-title">选车看车</div>
+        <p class="pstep-desc">推荐候选车型，陪同去车行看车、验车、试驾。</p>
+      </div>
+      <div class="pstep">
+        <div class="pstep-dot">3</div>
+        <div class="pstep-title">谈价签约</div>
+        <p class="pstep-desc">协助中文谈价、解释合同条款，确认无误后签约。</p>
+      </div>
+      <div class="pstep">
+        <div class="pstep-dot">4</div>
+        <div class="pstep-title">手续办理</div>
+        <p class="pstep-desc">过户、車検、保险、融资，全程代办，1–2周内完成。</p>
+      </div>
+      <div class="pstep">
+        <div class="pstep-dot">5</div>
+        <div class="pstep-title">交车上路</div>
+        <p class="pstep-desc">车辆交接，驾驶注意事项说明，售后服务持续跟进。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="container">
+    <div class="sec-tag">Reviews · 客户评价</div>
+    <h2 class="sec-title">他们说</h2>
+    <p class="sec-desc">真实买家评价，未经修改。</p>
+    <div class="rv-grid">
+      <div class="rv-card">
+        <div class="rv-stars">★★★★★</div>
+        <p class="rv-text">在日本买车以为很复杂，找了信驾全程带着走，日语文件完全不用操心，3周就把 Alphard 开回家了。服务费也说清楚，没有任何套路。</p>
+        <div class="rv-line"></div>
+        <div class="rv-author">张先生</div>
+        <div class="rv-detail">Toyota Alphard · 2024.10</div>
+      </div>
+      <div class="rv-card">
+        <div class="rv-stars">★★★★★</div>
+        <p class="rv-text">第一次在日本买车，完全不懂流程，被推荐了一辆"无事故"车其实修过，幸好信驾帮我查了报告，换了一辆更好的选择，省了大钱。</p>
+        <div class="rv-line"></div>
+        <div class="rv-author">李小姐</div>
+        <div class="rv-detail">Honda Vezel · 2024.09</div>
+      </div>
+      <div class="rv-card">
+        <div class="rv-stars">★★★★★</div>
+        <p class="rv-text">保险和融资是最头疼的部分，他们帮我对比了三家保险，融资也协助顺利通过，整个流程非常专业，就像有个懂行的朋友在帮你。</p>
+        <div class="rv-line"></div>
+        <div class="rv-author">王先生</div>
+        <div class="rv-detail">BMW 3 Series · 2024.08</div>
+      </div>
+      <div class="rv-card">
+        <div class="rv-stars">★★★★★</div>
+        <p class="rv-text">卖旧车换新车，代办手续真的省了很多事。旧车给了比我自己卖高出10万的价格，新车手续一起办，一次搞定，效率极高。</p>
+        <div class="rv-line"></div>
+        <div class="rv-author">陈先生</div>
+        <div class="rv-detail">换购 Lexus RX · 2024.11</div>
+      </div>
+      <div class="rv-card">
+        <div class="rv-stars">★★★★☆</div>
+        <p class="rv-text">选车过程很耐心，帮我看了五六辆车才定下来，没有催我赶快买。唯一就是过户时间比预期长了几天，但最后结果没问题。</p>
+        <div class="rv-line"></div>
+        <div class="rv-author">刘女士</div>
+        <div class="rv-detail">Toyota Aqua · 2024.07</div>
+      </div>
+      <div class="rv-card">
+        <div class="rv-stars">★★★★★</div>
+        <p class="rv-text">来日本两年了，一直租车。买了自己的车之后生活方便太多了。信驾全程陪跑，真的是把我这个买车小白手把手带过去的。</p>
+        <div class="rv-line"></div>
+        <div class="rv-author">赵先生</div>
+        <div class="rv-detail">Mazda CX-5 · 2024.12</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="sec-tag">FAQ · 常见问题</div>
+    <h2 class="sec-title">买前先看看</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">在日本没有永住权可以买车吗？<span class="faq-ico">＋</span></div>
+        <div class="faq-a">可以。持有效在留卡（签证）、住民票、驾照（国际驾照或日本驾照）即可购车。融资会比较复杂，我们会根据你的在留资格提供专业建议。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">中国驾照在日本可以开车吗？<span class="faq-ico">＋</span></div>
+        <div class="faq-a">中国驾照不能直接在日本使用。需要在中国做驾照公证+翻译，入境一年内可使用国际驾照或办理日本驾照换证。建议尽早办理日本驾照，我们可以提供流程指引。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">服务费怎么收？有没有隐藏费用？<span class="faq-ico">＋</span></div>
+        <div class="faq-a">咨询选车免费，代购服务费根据服务内容提前约定，价格明确后才开始服务。过户手续、保险、融资等第三方费用会详细列明，绝无隐藏。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">买二手车有哪些风险？如何规避？<span class="faq-ico">＋</span></div>
+        <div class="faq-a">主要风险：事故车（修复痕迹被掩盖）、水泡车、行驶里程造假。我们通过查询JAAI/CARWIS报告、现场机械检查、验车师陪同多重手段规避。不满足标准的车坚决不推荐。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">整个流程需要多久？<span class="faq-ico">＋</span></div>
+        <div class="faq-a">选车1–2周，签约到过户完成约1–2周，含保险办理约3–4周可完成全流程。融资审批可能延长1–2周，具体视各家银行情况。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">可以帮我卖掉旧车吗？<span class="faq-ico">＋</span></div>
+        <div class="faq-a">可以。我们提供旧车估价、找买家、手续代办服务，通常比直接去收购店能拿到更好的价格。买新卖旧可以一起安排，节省时间。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="container">
+    <div class="cta-inner">
+      <h2 class="cta-title">想买什么车，<em>说来聊</em></h2>
+      <p class="cta-sub">不用想清楚了再来，什么预算、什么车型、什么疑问，直接发过来。<br>咨询完全免费，帮你理清思路再决定要不要做。</p>
+      <div class="cta-btns">
+        <a href="https://line.me/ti/p/XXXXXXXX" class="cta-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          LINE 免费咨询
+        </a>
+        <a href="tel:+81-XXXXXXXXXX" class="cta-btn dark">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.11 12 19.79 19.79 0 0 1 1.09 3.38 2 2 0 0 1 3.08 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21 16.92z"/></svg>
+          直接打电话
+        </a>
+        <a href="weixin://dl/business" class="cta-btn dark">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="12" r="1"/><circle cx="15" cy="12" r="1"/><path d="M12 2C6.48 2 2 6.02 2 11c0 2.76 1.28 5.23 3.3 6.94L4 22l4.36-1.59A10.66 10.66 0 0 0 12 21c5.52 0 10-4.02 10-9S17.52 2 12 2z"/></svg>
+          微信：XINJA_TOKYO
+        </a>
+      </div>
+      <p class="cta-note">周一至周日 9:00–20:00 · 通常 1 小时内回复 · 咨询完全免费</p>
+    </div>
+  </div>
+</section>
+
+<!-- 建站Banner -->
+<div style="background:#1A1A1A;border-top:1px solid #2A2A2A;border-bottom:1px solid #2A2A2A;padding:1.1rem 2rem;display:flex;align-items:center;justify-content:center;gap:1.5rem;flex-wrap:wrap;">
+  <p style="font-size:0.84rem;color:#888;margin:0;">🏗️ <strong style="color:#E8632A;">这个页面由墨金建站团队制作</strong> ——「帮东京华人小商家整理线上门面，当天上线，手机端优先」</p>
+  <a href="https://abm-mj.pages.dev" target="_blank" style="background:#E8632A;color:white;padding:0.45rem 1.2rem;border-radius:3px;font-size:0.82rem;font-weight:700;text-decoration:none;white-space:nowrap;flex-shrink:0;">了解建站服务 →</a>
+</div>
+<footer>
+  <p><strong>信驾 Tokyo · XINJA</strong> — 东京华人二手车专业服务</p>
+  <p style="margin-top:.4rem">© 2025 信驾Tokyo · 东京华人买车咨询 · 验车代购过户全程中文 · <a href="https://abm-mj.pages.dev" target="_blank">网站：墨金建站</a></p>
+</footer>
+
+<script>
+document.querySelectorAll('.faq-item').forEach(item=>{
+  item.addEventListener('click',()=>{
+    const isOpen=item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+    if(!isOpen)item.classList.add('open');
+  });
+});
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.style.opacity='1';e.target.style.transform='translateY(0)'}});
+},{threshold:.08});
+document.querySelectorAll('.car-card,.svc-card,.wp,.rv-card,.pstep').forEach(el=>{
+  el.style.cssText+='opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease';
+  obs.observe(el);
+});
+</script>
+</body>
+</html>

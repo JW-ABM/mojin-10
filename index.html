@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>墨金建站 · 东京华人小商家线上门面样板 | 10大行业</title>
+<meta name="description" content="墨金建站为东京华人小商家打造的轻展示页样板，覆盖搬家、清洁、美甲、理发、民宿、二手车、代购、补习、私厨、按摩SPA十大行业。当天上线，手机端优先。">
+<meta name="keywords" content="东京华人建站,日本华人网站,东京小商家网站,墨金建站,华人线上门面">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0C0C0C;--card:#161616;--card-h:#1C1C1C;--border:#242424;
+  --gold:#C8A030;--gold-l:#E8C050;--accent:#E8632A;
+  --white:#F8F8F6;--muted:#6A6A68;--muted-l:#888886;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Noto Sans SC',sans-serif;background:var(--bg);color:var(--white);line-height:1.7;min-height:100vh}
+
+/* ── HERO ── */
+.hero{
+  min-height:100vh;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;
+  text-align:center;padding:5rem 1.5rem 4rem;
+  position:relative;overflow:hidden;
+}
+.hero::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse at 50% 65%,rgba(200,160,48,.07),transparent 68%);
+  pointer-events:none;
+}
+.hero-kana{
+  font-size:.7rem;letter-spacing:.28em;color:var(--gold);
+  text-transform:uppercase;margin-bottom:1.5rem;
+  display:flex;align-items:center;justify-content:center;gap:.8rem;
+}
+.hero-kana::before,.hero-kana::after{content:'';width:28px;height:1px;background:var(--gold);opacity:.6}
+h1{font-family:'DM Serif Display',serif;font-size:clamp(2rem,5vw,4rem);line-height:1.15;margin-bottom:1rem;color:var(--white)}
+h1 em{color:var(--gold);font-style:italic}
+.hero-sub{font-size:.95rem;color:var(--muted);max-width:580px;margin:0 auto 1.5rem;line-height:1.9}
+.hero-quote{
+  display:inline-block;
+  background:rgba(200,160,48,.08);border:1px solid rgba(200,160,48,.2);
+  border-radius:4px;padding:.7rem 1.5rem;
+  font-size:.88rem;color:rgba(255,255,255,.7);
+  margin-bottom:2.5rem;font-style:italic;
+  max-width:520px;line-height:1.75;
+}
+.hero-btns{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;margin-bottom:3rem}
+.btn-accent{background:var(--accent);color:white;padding:.82rem 2rem;border-radius:3px;font-size:.88rem;font-weight:700;text-decoration:none;transition:all .2s;display:inline-flex;align-items:center;gap:.4rem}
+.btn-accent:hover{background:#d4521e;transform:translateY(-2px)}
+.btn-gold{background:transparent;border:1px solid rgba(200,160,48,.4);color:var(--gold);padding:.82rem 2rem;border-radius:3px;font-size:.88rem;text-decoration:none;transition:all .2s}
+.btn-gold:hover{background:rgba(200,160,48,.08);border-color:var(--gold)}
+/* 数据栏 */
+.hero-stats{display:flex;gap:2.5rem;justify-content:center;flex-wrap:wrap}
+.hs{text-align:center}
+.hs-num{font-family:'DM Serif Display',serif;font-size:1.8rem;color:var(--white);line-height:1}
+.hs-label{font-size:.7rem;color:var(--muted);letter-spacing:.08em;margin-top:.3rem}
+
+/* ── 跑马灯 ── */
+.ticker{background:var(--gold);padding:.5rem 0;overflow:hidden;white-space:nowrap}
+.ticker-inner{display:inline-block;animation:ticker 25s linear infinite}
+.ticker-inner span{font-family:'DM Serif Display',serif;font-size:.88rem;letter-spacing:.1em;color:#0C0C0C;padding:0 1.8rem}
+@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ── DEMOS ── */
+.demos{padding:4rem 1.5rem 2rem;max-width:1280px;margin:0 auto}
+.demos-header{text-align:center;margin-bottom:3rem}
+.demos-header h2{font-family:'DM Serif Display',serif;font-size:clamp(1.4rem,3vw,2.2rem);color:var(--white);margin-bottom:.5rem}
+.demos-header p{font-size:.85rem;color:var(--muted);max-width:520px;margin:0 auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1px;background:var(--border)}
+.demo-card{
+  background:var(--card);overflow:hidden;
+  display:flex;flex-direction:column;
+  transition:background .2s;
+}
+.demo-card:hover{background:var(--card-h)}
+.demo-preview{height:200px;overflow:hidden;position:relative;background:#111;flex-shrink:0}
+.demo-preview svg{width:100%;height:100%;display:block;transition:transform .6s ease}
+.demo-card:hover .demo-preview svg{transform:scale(1.04)}
+.demo-num{position:absolute;top:10px;left:12px;font-family:'DM Serif Display',serif;font-size:.9rem;color:rgba(255,255,255,.15);letter-spacing:.04em}
+.demo-industry-badge{position:absolute;top:10px;right:10px;font-size:.65rem;letter-spacing:.1em;color:var(--gold);background:rgba(200,160,48,.12);border:1px solid rgba(200,160,48,.25);padding:.18rem .6rem;border-radius:2px}
+.demo-body{padding:1.4rem;flex:1;display:flex;flex-direction:column}
+.demo-name{font-size:1rem;font-weight:700;color:var(--white);margin-bottom:.4rem}
+.demo-desc{font-size:.8rem;color:var(--muted);line-height:1.75;flex:1;margin-bottom:1.1rem}
+.demo-tags{display:flex;gap:.35rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.demo-tag{font-size:.65rem;border:1px solid var(--border);color:var(--muted-l);padding:.12rem .48rem;border-radius:1px}
+.demo-link{
+  display:block;text-align:center;
+  background:var(--gold);color:var(--bg);
+  padding:.55rem;font-size:.82rem;font-weight:700;
+  letter-spacing:.05em;text-decoration:none;
+  transition:background .2s;
+}
+.demo-link:hover{background:var(--gold-l)}
+
+/* ── ABOUT ── */
+.about{max-width:900px;margin:0 auto;padding:4rem 1.5rem 5rem;text-align:center}
+.about h2{font-family:'DM Serif Display',serif;font-size:clamp(1.3rem,2.5vw,1.8rem);color:var(--white);margin-bottom:1.4rem}
+.about-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1px;background:var(--border);margin-bottom:2rem}
+.as{background:var(--card);padding:1.4rem;text-align:center}
+.as-num{font-family:'DM Serif Display',serif;font-size:1.6rem;color:var(--gold);margin-bottom:.3rem}
+.as-label{font-size:.72rem;color:var(--muted);line-height:1.6}
+.about-taglines{display:flex;flex-direction:column;gap:.8rem;margin-bottom:2rem;text-align:left}
+.tagline{
+  background:var(--card);border:1px solid var(--border);
+  border-left:3px solid var(--gold);
+  padding:1rem 1.3rem;font-size:.88rem;color:var(--muted-l);line-height:1.8;
+}
+.tagline strong{color:var(--white)}
+.about-cta{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--accent);color:white;
+  padding:.85rem 2.2rem;border-radius:3px;
+  font-size:.9rem;font-weight:700;text-decoration:none;
+  transition:all .2s;
+}
+.about-cta:hover{background:#d4521e;transform:translateY(-2px)}
+
+/* ── FOOTER ── */
+footer{background:#080808;border-top:1px solid var(--border);text-align:center;padding:2rem 1.5rem;font-size:.78rem;color:var(--muted)}
+footer strong{color:var(--muted-l)}
+footer a{color:var(--gold);text-decoration:none;transition:color .2s}
+footer a:hover{color:var(--gold-l)}
+
+@media(max-width:640px){
+  .grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.5rem}
+  .about-stats{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-kana">墨金建站 · ABM-MJ · Tokyo</div>
+  <h1>帮华人小商家<br>整理<em>线上门面</em></h1>
+  <p class="hero-sub">不是做网站——是让客户搜得到、敢联系、愿意下单。<br>Google商家 + 轻展示页 + LINE/微信入口，当天上线，手机端优先。</p>
+  <div class="hero-quote">
+    「很多人搜得到你，但点进去不敢联系——因为页面像失联状态。<br>
+    我们做的事情只有一件：让客户至少敢发消息过来。」
+  </div>
+  <div class="hero-btns">
+    <a href="#demos" class="btn-accent">查看 10 个行业样板 ↓</a>
+    <a href="https://abm-mj.pages.dev" target="_blank" class="btn-gold">访问官网</a>
+  </div>
+  <div class="hero-stats">
+    <div class="hs"><div class="hs-num">10</div><div class="hs-label">行业样板</div></div>
+    <div class="hs"><div class="hs-num">当天</div><div class="hs-label">最快上线</div></div>
+    <div class="hs"><div class="hs-num">¥0</div><div class="hs-label">初期制作费</div></div>
+    <div class="hs"><div class="hs-num">¥3–5万</div><div class="hs-label">年费维护</div></div>
+  </div>
+</div>
+
+<!-- 跑马灯 -->
+<div class="ticker">
+  <div class="ticker-inner">
+    <span>搬家物流</span><span>·</span><span>华人清洁</span><span>·</span>
+    <span>美甲工作室</span><span>·</span><span>理发Barber</span><span>·</span>
+    <span>民宿日租</span><span>·</span><span>二手车</span><span>·</span>
+    <span>代购转运</span><span>·</span><span>补习教育</span><span>·</span>
+    <span>私厨餐饮</span><span>·</span><span>按摩SPA</span><span>·</span>
+    <span>搬家物流</span><span>·</span><span>华人清洁</span><span>·</span>
+    <span>美甲工作室</span><span>·</span><span>理发Barber</span><span>·</span>
+    <span>民宿日租</span><span>·</span><span>二手车</span><span>·</span>
+    <span>代购转运</span><span>·</span><span>补习教育</span><span>·</span>
+    <span>私厨餐饮</span><span>·</span><span>按摩SPA</span><span>·</span>
+  </div>
+</div>
+
+<!-- DEMOS -->
+<div class="demos" id="demos">
+  <div class="demos-header">
+    <h2>10 个行业完整样板</h2>
+    <p>每个样板包含完整SEO结构、手机端适配、SVG场景图、FAQ、联系入口与建站Banner，可直接上线使用</p>
+  </div>
+  <div class="grid">
+
+    <!-- 01 搬家 -->
+    <div class="demo-card">
+      <div class="demo-preview">
+        <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+          <rect width="320" height="200" fill="#1A1210"/>
+          <rect x="0" y="148" width="320" height="52" fill="#120E0A"/>
+          <rect x="28" y="88" width="182" height="72" rx="5" fill="#C8682A" opacity=".9"/>
+          <rect x="32" y="93" width="118" height="62" rx="3" fill="#A04820"/>
+          <rect x="150" y="98" width="60" height="57" rx="4" fill="#C8682A"/>
+          <rect x="158" y="104" width="40" height="28" rx="2" fill="#1A3A5A" opacity=".7"/>
+          <circle cx="72" cy="163" r="22" fill="#0E0E0E"/><circle cx="72" cy="163" r="14" fill="#1E1E1E"/><circle cx="72" cy="163" r="6" fill="#2E2E2E"/>
+          <circle cx="188" cy="163" r="22" fill="#0E0E0E"/><circle cx="188" cy="163" r="14" fill="#1E1E1E"/><circle cx="188" cy="163" r="6" fill="#2E2E2E"/>
+          <rect x="222" y="113" width="34" height="30" rx="2" fill="#C4A870"/>
+          <rect x="258" y="118" width="30" height="25" rx="2" fill="#D4B880"/>
+          <text x="160" y="50" text-anchor="middle" font-family="Noto Sans SC" font-size="14" font-weight="700" fill="#E8682A">墨金物流</text>
+          <text x="160" y="68" text-anchor="middle" font-family="Noto Sans SC" font-size="9" fill="#A08060">东京华人搬家 · 23区覆盖</text>
+        </svg>
+        <div class="demo-num">01</div>
+        <div class="demo-industry-badge">搬家 / 物流</div>
+      </div>
+      <div class="demo-body">
+        <div class="demo-name">墨金物流</div>
+        <p class="demo-desc">橙色温暖专业风格。服务区域SVG地图、6项服务、收费说明、4步流程、客户评价、FAQ，信任感建立为核心。</p>
+        <div class="demo-tags"><span class="demo-tag">SVG地图</span><span class="demo-tag">收费说明</span><span class="demo-tag">服务流程</span><span class="demo-tag">FAQ</span><span class="demo-tag">建站Banner</span></div>
+        <a href="mojin-logistics.html" target="_blank" class="demo-link">查看完整样板 →</a>
+      </div>
+    </div>
+
+    <!-- 02 清洁 -->
+    <div class="demo-card">
+      <div class="demo-preview">
+        <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+          <rect width="320" height="200" fill="#0E1A18"/>
+          <rect x="0" y="0" width="158" height="200" fill="#1A1A14"/>
+          <rect x="162" y="0" width="158" height="200" fill="#0E1E18"/>
+          <line x1="160" y1="0" x2="160" y2="200" stroke="#4CAF82" stroke-width="2"/>
+          <circle cx="160" cy="100" r="14" fill="#0E1A18" stroke="#4CAF82" stroke-width="1.5"/>
+          <text x="160" y="104" text-anchor="middle" font-size="10" fill="#4CAF82">↔</text>
+          <ellipse cx="80" cy="110" rx="42" ry="32" fill="#403A28" opacity=".5"/>
+          <rect x="22" y="142" width="58" height="18" rx="3" fill="#504030" opacity=".6"/>
+          <text x="80" y="90" text-anchor="middle" font-size="9" font-family="Noto Sans SC" fill="#504830">清洁前</text>
+          <ellipse cx="240" cy="108" rx="42" ry="30" fill="#1A3A28" opacity=".5"/>
+          <circle cx="254" cy="96" r="10" fill="#4CAF82" opacity=".7"/>
+          <polyline points="249,96 253,101 260,91" stroke="white" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+          <text x="240" y="90" text-anchor="middle" font-size="9" font-family="Noto Sans SC" fill="#4CAF82">清洁后</text>
+          <text x="160" y="30" text-anchor="middle" font-family="Noto Sans SC" font-size="13" font-weight="700" fill="#4CAF82">净洁生活</text>
+          <text x="160" y="48" text-anchor="middle" font-family="Noto Sans SC" font-size="9" fill="#3A7050">东京华人专业保洁</text>
+        </svg>
+        <div class="demo-num">02</div>
+        <div class="demo-industry-badge">家庭清洁</div>
+      </div>
+      <div class="demo-body">
+        <div class="demo-name">净洁生活</div>
+        <p class="demo-desc">清爽蓝绿配色，退租清扫为核心卖点。Before/After前后对比图、6项服务、退押金说明、7条FAQ。</p>
+        <div class="demo-tags"><span class="demo-tag">前后对比</span><span class="demo-tag">退押金</span><span class="demo-tag">6项服务</span><span class="demo-tag">FAQ</span><span class="demo-tag">建站Banner</span></div>
+        <a href="cleaning-studio.html" target="_blank" class="demo-link">查看完整样板 →</a>
+      </div>
+    </div>
+
+    <!-- 03 美甲 -->
+    <div class="demo-card">
+      <div class="demo-preview">
+        <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+          <rect width="320" height="200" fill="#1E1218"/>
+          <defs><radialGradient id="ng" cx="50%" cy="40%" r="55%"><stop offset="0%" stop-color="#F2C4CE" stop-opacity=".15"/><stop offset="100%" stop-color="transparent"/></radialGradient></defs>
+          <rect width="320" height="200" fill="url(#ng)"/>
+          <g transform="translate(60,68)" opacity=".65">
+            <ellipse cx="0" cy="-18" rx="7" ry="14" fill="#F2C4CE" transform="rotate(0 0 0)"/>
+            <ellipse cx="0" cy="-18" rx="7" ry="14" fill="#F2C4CE" transform="rotate(60 0 0)"/>
+            <ellipse cx="0" cy="-18" rx="7" ry="14" fill="#F2C4CE" transform="rotate(120 0 0)"/>
+            <ellipse cx="0" cy="-18" rx="7" ry="14" fill="#F2C4CE" transform="rotate(180 0 0)"/>
+            <ellipse cx="0" cy="-18" rx="7" ry="14" fill="#F2C4CE" transform="rotate(240 0 0)"/>
+            <ellipse cx="0" cy="-18" rx="7" ry="14" fill="#F2C4CE" transform="rotate(300 0 0)"/>
+            <circle r="7" fill="#FDF0F3"/>
+          </g>
+          <g transform="translate(135,55)">
+            <ellipse cx="38" cy="98" rx="28" ry="66" fill="#2A1820" stroke="#F2C4CE" stroke-width=".7" opacity=".6"/>
+            <ellipse cx="76" cy="93" rx="24" ry="62" fill="#2A1820" stroke="#F2C4CE" stroke-width=".7" opacity=".6"/>
+            <ellipse cx="110" cy="96" rx="22" ry="58" fill="#2A1820" stroke="#F2C4CE" stroke-width=".7" opacity=".6"/>
+            <ellipse cx="38" cy="33" rx="17" ry="11" fill="#D9889A"/>
+            <ellipse cx="76" cy="30" rx="15" ry="10" fill="#C4E0D6"/>
+            <ellipse cx="110" cy="31" rx="14" ry="9" fill="#F2C4CE"/>
+          </g>
+          <text x="72" y="185" text-anchor="middle" font-family="serif" font-size="14" fill="#D9889A" opacity=".8">Hana Nail</text>
+          <text x="72" y="198" text-anchor="middle" font-family="Noto Sans SC" font-size="8" fill="#9A6070">日系美甲工作室</text>
+        </svg>
+        <div class="demo-num">03</div>
+        <div class="demo-industry-badge">美甲 / 美容</div>
+      </div>
+      <div class="demo-body">
+        <div class="demo-name">Hana Nail Studio</div>
+        <p class="demo-desc">日系小清新浅粉薄荷配色。作品图片墙+筛选、6项服务价格、4步流程、8条FAQ折叠、樱花粒子动效。</p>
+        <div class="demo-tags"><span class="demo-tag">作品图墙</span><span class="demo-tag">价格透明</span><span class="demo-tag">樱花动效</span><span class="demo-tag">FAQ</span><span class="demo-tag">建站Banner</span></div>
+        <a href="nail-studio.html" target="_blank" class="demo-link">查看完整样板 →</a>
+      </div>
+    </div>
+
+    <!-- 04 理发 -->
+    <div class="demo-card">
+      <div class="demo-preview">
+        <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+          <rect width="320" height="200" fill="#0A0A0A"/>
+          <rect x="0" y="182" width="320" height="18" fill="#C8A84B"/>
+          <text x="160" y="196" text-anchor="middle" font-family="Noto Sans SC" font-size="7" font-weight="700" fill="#0A0A0A" letter-spacing="5">KIRU · BARBER · 東京</text>
+          <ellipse cx="160" cy="88" rx="44" ry="54" fill="#1A1A1A"/>
+          <path d="M116,65 Q119,18 160,14 Q201,18 204,65" fill="#141414"/>
+          <ellipse cx="160" cy="42" rx="47" ry="29" fill="#1C1C1C"/>
+          <path d="M122,132 Q160,146 198,132" stroke="#C8A84B" stroke-width="1" fill="none" opacity=".4"/>
+          <g transform="translate(238,78) rotate(-20)" opacity=".7">
+            <line x1="0" y1="0" x2="38" y2="0" stroke="#C8A84B" stroke-width="1.5"/>
+            <line x1="0" y1="8" x2="38" y2="8" stroke="#C8A84B" stroke-width="1.5"/>
+            <circle cx="0" cy="4" r="6" fill="none" stroke="#C8A84B" stroke-width="1.2"/>
+          </g>
+          <text x="160" y="172" text-anchor="middle" font-family="sans-serif" font-size="20" fill="white" letter-spacing="2">KIRU BARBER</text>
+        </svg>
+        <div class="demo-num">04</div>
+        <div class="demo-industry-badge">理发 / Barber</div>
+      </div>
+      <div class="demo-body">
+        <div class="demo-name">KIRU Barber</div>
+        <p class="demo-desc">炭黑金色潮流暗黑风。发型案例图墙、6项服务价格、理发师介绍、购物流程、跑马灯动效，视觉冲击力强。</p>
+        <div class="demo-tags"><span class="demo-tag">暗黑风格</span><span class="demo-tag">发型案例</span><span class="demo-tag">跑马灯</span><span class="demo-tag">滚动入场</span><span class="demo-tag">建站Banner</span></div>
+        <a href="barber-studio.html" target="_blank" class="demo-link">查看完整样板 →</a>
+      </div>
+    </div>
+
+    <!-- 05 民宿 -->
+    <div class="demo-card">
+      <div class="demo-preview">
+        <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+          <rect width="320" height="200" fill="#1A1510"/>
+          <rect x="0" y="148" width="320" height="52" fill="#C4A870" opacity=".45"/>
+          <g stroke="#B09858" stroke-width=".6" opacity=".3">
+            <line x1="0" y1="162" x2="320" y2="162"/><line x1="80" y1="148" x2="80" y2="200"/><line x1="160" y1="148" x2="160" y2="200"/><line x1="240" y1="148" x2="240" y2="200"/>
+          </g>
+          <rect x="0" y="0" width="128" height="148" fill="#2A2218" opacity=".9"/>
+          <g stroke="#3A3020" stroke-width=".8" opacity=".6">
+            <line x1="0" y1="37" x2="128" y2="37"/><line x1="0" y1="74" x2="128" y2="74"/><line x1="0" y1="111" x2="128" y2="111"/>
+            <line x1="42" y1="0" x2="42" y2="148"/><line x1="84" y1="0" x2="84" y2="148"/>
+          </g>
+          <rect x="128" y="0" width="192" height="148" fill="#1A2030"/>
+          <polygon points="128,120 198,52 268,120" fill="#303848" opacity=".7"/>
+          <polygon points="172,120 198,60 224,120" fill="#404858" opacity=".8"/>
+          <polygon points="186,62 198,52 210,62 198,66Z" fill="white" opacity=".7"/>
+          <rect x="28" y="108" width="128" height="42" rx="3" fill="#E8E0D0" opacity=".65"/>
+          <rect x="32" y="112" width="120" height="15" fill="#D8D0C0" opacity=".7"/>
+          <text x="160" y="185" text-anchor="middle" font-family="Noto Sans SC" font-size="13" font-weight="700" fill="#C4A870">和宿 Tokyo</text>
+          <text x="160" y="198" text-anchor="middle" font-family="Noto Sans SC" font-size="8" fill="#8A7050">华人民宿 · 中文预订</text>
+        </svg>
+        <div class="demo-num">05</div>
+        <div class="demo-industry-badge">民宿 / 日租</div>
+      </div>
+      <div class="demo-body">
+        <div class="demo-name">和宿 Tokyo</div>
+        <p class="demo-desc">和风沙色系，日式榻榻米场景SVG。三款房型卡片、照片图库、交通地图、直订省钱核心卖点、7条FAQ。</p>
+        <div class="demo-tags"><span class="demo-tag">和风设计</span><span class="demo-tag">3种房型</span><span class="demo-tag">交通地图</span><span class="demo-tag">微信直订</span><span class="demo-tag">建站Banner</span></div>
+        <a href="minshuku-studio.html" target="_blank" class="demo-link">查看完整样板 →</a>
+      </div>
+    </div>
+
+    <!-- 06 二手车 -->
+    <div class="demo-card">
+      <div class="demo-preview">
+        <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+          <rect width="320" height="200" fill="#0A0808"/>
+          <rect x="0" y="158" width="320" height="42" fill="#0E0A0A"/>
+          <defs><linearGradient id="rc" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#C82020"/><stop offset="60%" stop-color="#901818"/><stop offset="100%" stop-color="#501010"/></linearGradient></defs>
+          <path d="M28,160 L28,96 Q30,78 76,67 L244,67 Q290,69 294,88 L296,160Z" fill="url(#rc)"/>
+          <path d="M76,67 L104,42 L222,42 L246,67Z" fill="#801818"/>
+          <rect x="110" y="45" width="106" height="19" rx="1" fill="#141414" opacity=".8"/>
+          <rect x="280" y="80" width="18" height="14" rx="2" fill="#FFF0A0" opacity=".9"/>
+          <circle cx="86" cy="162" r="23" fill="#0A0808"/><circle cx="86" cy="162" r="16" fill="#141010"/><circle cx="86" cy="162" r="7" fill="#C82020" opacity=".5"/>
+          <circle cx="234" cy="162" r="23" fill="#0A0808"/><circle cx="234" cy="162" r="16" fill="#141010"/><circle cx="234" cy="162" r="7" fill="#C82020" opacity=".5"/>
+          <ellipse cx="160" cy="168" rx="140" ry="8" fill="rgba(200,32,32,.07)"/>
+          <text x="160" y="38" text-anchor="middle" font-family="Noto Sans SC" font-size="13" font-weight="700" fill="#C82020">信驾 Tokyo</text>
+          <text x="160" y="55" text-anchor="middle" font-family="Noto Sans SC" font-size="8" fill="#604040">华人二手车专业服务</text>
+        </svg>
+        <div class="demo-num">06</div>
+        <div class="demo-industry-badge">二手车</div>
+      </div>
+      <div class="demo-body">
+        <div class="demo-name">信驾 Tokyo</div>
+        <p class="demo-desc">暗黑红色高端感。3款在售车型展示、6项服务、专业验车卖点、5步购车流程、6条客户评价、6条FAQ。</p>
+        <div class="demo-tags"><span class="demo-tag">暗黑红色</span><span class="demo-tag">在售车型</span><span class="demo-tag">5步流程</span><span class="demo-tag">FAQ</span><span class="demo-tag">建站Banner</span></div>
+        <a href="usedcar-studio.html" target="_blank" class="demo-link">查看完整样板 →</a>
+      </div>
+    </div>
+
+    <!-- 07 代购 -->
+    <div class="demo-card">
+      <div class="demo-preview">
+        <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+          <rect width="320" height="200" fill="#180808"/>
+          <defs><radialGradient id="dgg" cx="50%" cy="50%" r="55%"><stop offset="0%" stop-color="#E02020" stop-opacity=".1"/><stop offset="100%" stop-color="transparent"/></radialGradient><linearGradient id="dgbox" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E8C870"/><stop offset="100%" stop-color="#C4A040"/></linearGradient></defs>
+          <rect width="320" height="200" fill="url(#dgg)"/>
+          <rect x="70" y="70" width="140" height="110" rx="6" fill="url(#dgbox)"/>
+          <rect x="70" y="70" width="140" height="110" rx="6" fill="none" stroke="#B89030" stroke-width="1"/>
+          <rect x="70" y="118" width="140" height="14" fill="#E8A020" opacity=".7"/>
+          <rect x="138" y="70" width="20" height="110" fill="#E8A020" opacity=".65"/>
+          <rect x="84" y="92" width="62" height="34" rx="3" fill="white" opacity=".85"/>
+          <text x="115" y="106" text-anchor="middle" font-family="Noto Sans SC" font-size="8" font-weight="700" fill="#E02020">JAPAN</text>
+          <text x="115" y="118" text-anchor="middle" font-family="Noto Sans SC" font-size="7" fill="#888">→ CHINA</text>
+          <rect x="224" y="100" width="72" height="58" rx="4" fill="#C4955A" opacity=".8"/>
+          <rect x="224" y="126" width="72" height="8" fill="#A07840" opacity=".6"/>
+          <rect x="254" y="100" width="12" height="58" fill="#A07840" opacity=".55"/>
+          <text x="160" y="40" text-anchor="middle" font-family="Noto Sans SC" font-size="13" font-weight="700" fill="#E02020">速递日本</text>
+          <text x="160" y="56" text-anchor="middle" font-family="Noto Sans SC" font-size="8" fill="#804040">东京代购转运</text>
+        </svg>
+        <div class="demo-num">07</div>
+        <div class="demo-industry-badge">代购 / 转运</div>
+      </div>
+      <div class="demo-body">
+        <div class="demo-name">速递日本</div>
+        <p class="demo-desc">深红暗色风格。8大品类展示、6种服务+收费标准、5步下单流程、6条评价、5条FAQ，转化核心是信任。</p>
+        <div class="demo-tags"><span class="demo-tag">8大品类</span><span class="demo-tag">收费透明</span><span class="demo-tag">5步流程</span><span class="demo-tag">FAQ</span><span class="demo-tag">建站Banner</span></div>
+        <a href="daigou-studio.html" target="_blank" class="demo-link">查看完整样板 →</a>
+      </div>
+    </div>
+
+    <!-- 08 补习 -->
+    <div class="demo-card">
+      <div class="demo-preview">
+        <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+          <rect width="320" height="200" fill="#0A1428"/>
+          <rect x="30" y="38" width="260" height="140" rx="6" fill="#1A3A1A"/>
+          <rect x="30" y="38" width="260" height="140" rx="6" fill="none" stroke="#2A4A2A" stroke-width="1.5"/>
+          <rect x="40" y="48" width="240" height="122" rx="4" fill="#1E3E1E"/>
+          <text x="70" y="90" font-family="serif" font-size="13" fill="rgba(255,255,255,.8)" font-weight="bold">日本語能力試験</text>
+          <text x="70" y="108" font-family="serif" font-size="11" fill="rgba(255,255,255,.5)">N1 · N2 · N3</text>
+          <line x1="55" y1="118" x2="275" y2="118" stroke="rgba(255,255,255,.1)" stroke-width="1"/>
+          <text x="70" y="136" font-family="sans-serif" font-size="10" fill="rgba(255,255,255,.6)">y = ax² + bx + c</text>
+          <text x="70" y="152" font-family="sans-serif" font-size="10" fill="rgba(255,255,255,.45)">TOEFL · IELTS</text>
+          <rect x="30" y="175" width="260" height="10" rx="0 0 4 4" fill="#1A1A1A"/>
+          <text x="160" y="22" text-anchor="middle" font-family="Noto Sans SC" font-size="13" font-weight="700" fill="#3A80E8">学桥 Tokyo</text>
+        </svg>
+        <div class="demo-num">08</div>
+        <div class="demo-industry-badge">补习 / 教育</div>
+      </div>
+      <div class="demo-body">
+        <div class="demo-name">学桥 Tokyo</div>
+        <p class="demo-desc">深蓝专业学术风。6科目展示、3档课程套餐、3位老师介绍、4步报名流程、4条评价、4条FAQ，免费试课入口。</p>
+        <div class="demo-tags"><span class="demo-tag">6大科目</span><span class="demo-tag">课程套餐</span><span class="demo-tag">免费试课</span><span class="demo-tag">FAQ</span><span class="demo-tag">建站Banner</span></div>
+        <a href="tutoring-studio.html" target="_blank" class="demo-link">查看完整样板 →</a>
+      </div>
+    </div>
+
+    <!-- 09 私厨 -->
+    <div class="demo-card">
+      <div class="demo-preview">
+        <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+          <rect width="320" height="200" fill="#1A0808"/>
+          <defs><radialGradient id="foodg" cx="50%" cy="55%" r="50%"><stop offset="0%" stop-color="#C83020" stop-opacity=".1"/><stop offset="100%" stop-color="transparent"/></radialGradient></defs>
+          <rect width="320" height="200" fill="url(#foodg)"/>
+          <rect x="0" y="148" width="320" height="52" fill="#3A2010" opacity=".8"/>
+          <g stroke="#302010" stroke-width=".8" opacity=".3">
+            <line x1="0" y1="162" x2="320" y2="162"/><line x1="80" y1="148" x2="80" y2="200"/><line x1="160" y1="148" x2="160" y2="200"/><line x1="240" y1="148" x2="240" y2="200"/>
+          </g>
+          <ellipse cx="160" cy="115" rx="100" ry="32" fill="#2A1008"/>
+          <ellipse cx="160" cy="106" rx="96" ry="27" fill="#8B2810"/>
+          <rect x="102" y="84" width="40" height="32" rx="5" fill="#A03018"/>
+          <rect x="150" y="81" width="44" height="35" rx="5" fill="#8B2010"/>
+          <rect x="202" y="85" width="38" height="28" rx="5" fill="#A03018"/>
+          <ellipse cx="122" cy="84" rx="4" ry="2.5" fill="#5A8A30" opacity=".8"/>
+          <ellipse cx="172" cy="81" rx="4" ry="2.5" fill="#5A8A30" opacity=".8"/>
+          <path d="M148,106 Q148,88 150,82" stroke="rgba(255,255,255,.1)" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <path d="M168,104 Q170,86 172,80" stroke="rgba(255,255,255,.08)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+          <text x="160" y="38" text-anchor="middle" font-family="Noto Serif SC,serif" font-size="14" font-weight="700" fill="#C83020">味家 Tokyo</text>
+          <text x="160" y="55" text-anchor="middle" font-family="Noto Sans SC" font-size="8" fill="#8A5040">东京华人私厨</text>
+        </svg>
+        <div class="demo-num">09</div>
+        <div class="demo-industry-badge">私厨 / 餐饮</div>
+      </div>
+      <div class="demo-body">
+        <div class="demo-name">味家 Tokyo</div>
+        <p class="demo-desc">中国红暖色调，中式质感排版。菜品展示（SVG菜品图）、4种服务模式、4步预约、4条评价、5条FAQ。</p>
+        <div class="demo-tags"><span class="demo-tag">菜品展示</span><span class="demo-tag">服务模式</span><span class="demo-tag">家宴订制</span><span class="demo-tag">FAQ</span><span class="demo-tag">建站Banner</span></div>
+        <a href="restaurant-studio.html" target="_blank" class="demo-link">查看完整样板 →</a>
+      </div>
+    </div>
+
+    <!-- 10 SPA -->
+    <div class="demo-card">
+      <div class="demo-preview">
+        <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+          <rect width="320" height="200" fill="#120E0A"/>
+          <defs><radialGradient id="spag2" cx="50%" cy="50%" r="55%"><stop offset="0%" stop-color="#6B8C6E" stop-opacity=".1"/><stop offset="100%" stop-color="transparent"/></radialGradient></defs>
+          <rect width="320" height="200" fill="url(#spag2)"/>
+          <g opacity=".1" stroke="#6B8C6E" stroke-width="5" fill="none">
+            <line x1="50" y1="0" x2="50" y2="200"/><line x1="80" y1="0" x2="80" y2="200"/>
+            <line x1="240" y1="0" x2="240" y2="200"/><line x1="270" y1="0" x2="270" y2="200"/>
+          </g>
+          <rect x="60" y="105" width="200" height="75" rx="6" fill="#2A2018"/>
+          <rect x="65" y="110" width="190" height="65" rx="4" fill="#3A3028" opacity=".8"/>
+          <ellipse cx="148" cy="128" rx="26" ry="12" fill="#C4A070" opacity=".5"/>
+          <ellipse cx="188" cy="124" rx="22" ry="10" fill="#C4A070" opacity=".4"/>
+          <rect x="60" y="100" width="14" height="16" rx="2" fill="#1A1410"/>
+          <rect x="246" y="100" width="14" height="16" rx="2" fill="#1A1410"/>
+          <rect x="86" y="78" width="14" height="28" rx="2" fill="#F5E8C0" opacity=".5"/>
+          <path d="M93,78 Q94,68 93,62" stroke="#F8C040" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+          <ellipse cx="93" cy="62" rx="3" ry="4" fill="#FFD840" opacity=".6"/>
+          <ellipse cx="93" cy="64" rx="12" ry="14" fill="#FFD840" opacity=".05"/>
+          <g opacity=".25"><ellipse cx="200" cy="92" rx="7" ry="11" fill="#E8C0B8" transform="rotate(-15 200 92)"/><ellipse cx="210" cy="88" rx="6" ry="10" fill="#E8C0B8" transform="rotate(15 210 88)"/><circle cx="207" cy="94" r="4" fill="#F5D0C8"/></g>
+          <text x="160" y="38" text-anchor="middle" font-family="Noto Serif SC,serif" font-size="13" font-weight="700" fill="#6B8C6E">悦舒 Tokyo</text>
+          <text x="160" y="55" text-anchor="middle" font-family="Noto Sans SC" font-size="8" fill="#5A7A5A">东京华人按摩SPA</text>
+        </svg>
+        <div class="demo-num">10</div>
+        <div class="demo-industry-badge">按摩 / SPA</div>
+      </div>
+      <div class="demo-body">
+        <div class="demo-name">悦舒 Tokyo</div>
+        <p class="demo-desc">自然绿竹禅意风格。6项服务、3位技师介绍、5格环境图库、6项优势、4步流程、6条评价、5条FAQ。</p>
+        <div class="demo-tags"><span class="demo-tag">禅意设计</span><span class="demo-tag">6项服务</span><span class="demo-tag">技师介绍</span><span class="demo-tag">图库</span><span class="demo-tag">建站Banner</span></div>
+        <a href="spa-studio.html" target="_blank" class="demo-link">查看完整样板 →</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ABOUT -->
+<div class="about">
+  <h2>墨金建站做什么</h2>
+  <div class="about-stats">
+    <div class="as"><div class="as-num">10</div><div class="as-label">行业样板<br>开箱即用</div></div>
+    <div class="as"><div class="as-num">当天</div><div class="as-label">最快上线<br>不拖不等</div></div>
+    <div class="as"><div class="as-num">¥0</div><div class="as-label">初期制作<br>换案例期</div></div>
+    <div class="as"><div class="as-num">¥3–5万</div><div class="as-label">年费维护<br>含域名托管</div></div>
+    <div class="as"><div class="as-num">100%</div><div class="as-label">手机端<br>优先适配</div></div>
+  </div>
+  <div class="about-taglines">
+    <div class="tagline"><strong>「不是做网站，是帮商家整理线上门面。」</strong><br>很多华人小商家有手艺、有口碑，但线上没有一个像样的入口，客户搜到了不敢联系。我们做的事很简单：让你的页面看起来靠谱，让客户愿意发消息过来。</div>
+    <div class="tagline"><strong>技术结构：轻量但够用</strong><br>Studio.design 单页 · Cloudflare Pages 免费托管 · 手机端优先 · Google Maps → 展示页 → LINE/微信 闭环 · 完整SEO标签结构</div>
+    <div class="tagline"><strong>三个服务阶段：</strong><br>① <strong>Google商家整理</strong>——照片/封面/简介/联系方式优化<br>② <strong>轻展示页</strong>——手机端/联系入口/服务介绍/图片展示<br>③ <strong>年费维护</strong>——域名管理/内容更新/联系方式随时改</div>
+  </div>
+  <a href="https://abm-mj.pages.dev" target="_blank" class="about-cta">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+    访问官网 abm-mj.pages.dev →
+  </a>
+</div>
+
+<footer>
+  <p>© 2025 <strong>墨金建站 ABM-MJ</strong> · 东京华人小商家线上门面服务</p>
+  <p style="margin-top:.5rem"><a href="https://abm-mj.pages.dev" target="_blank">abm-mj.pages.dev</a> · LINE / 微信咨询见官网 · 10大行业样板开放预览</p>
+</footer>
+
+<script>
+const obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting){x.target.style.opacity='1';x.target.style.transform='translateY(0)'}})},{threshold:.06});
+document.querySelectorAll('.demo-card,.as').forEach(el=>{
+  el.style.cssText+='opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease';
+  obs.observe(el);
+});
+</script>
+</body>
+</html>

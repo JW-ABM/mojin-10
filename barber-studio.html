@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>东京华人理发 | 新宿·涩谷·池袋 男士剪发染发 | KIRU Barber</title>
+<meta name="description" content="东京华人专业理发师，覆盖新宿、涩谷、池袋等区域。男士剪发、染发、烫发、造型设计。中文沟通，华人师傅，LINE预约当天可约。发型案例真实展示。">
+<meta name="keywords" content="东京理发,日本华人理发,东京剪发,新宿理发,涩谷理发,男士理发东京,东京barber,华人发型师">
+
+<meta property="og:title" content="东京华人理发 | KIRU Barber">
+<meta property="og:description" content="东京华人专业理发，男士剪发染发烫发造型。中文沟通，发图预约，LINE当天可约。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "name": "KIRU Barber",
+  "description": "东京华人专业理发，男士剪发染发造型",
+  "areaServed": {"@type": "City", "name": "Tokyo", "addressCountry": "JP"},
+  "availableLanguage": ["Chinese", "Japanese"],
+  "priceRange": "¥¥",
+  "serviceType": ["剪发","染发","烫发","造型设计","头皮护理"],
+  "contactPoint": {"@type": "ContactPoint", "contactType": "customer service", "availableLanguage": "Chinese"}
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+SC:wght@300;400;500;700&family=DM+Serif+Display:ital@1&display=swap" rel="stylesheet">
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  --black:   #0E0E0E;
+  --charcoal:#1A1A1A;
+  --dark:    #242424;
+  --mid:     #3A3A3A;
+  --gold:    #C8A84B;
+  --gold-l:  #E8C86A;
+  --gold-d:  #A88830;
+  --cream:   #F5F0E8;
+  --white:   #FAFAF8;
+  --muted:   #7A7A70;
+  --border:  #2E2E2E;
+  --red:     #C84040;
+}
+
+html{scroll-behavior:smooth}
+
+body{
+  font-family:'Noto Sans SC',sans-serif;
+  background:var(--black);
+  color:var(--white);
+  line-height:1.7;
+  font-size:15px;
+  cursor:default;
+}
+
+/* ── 噪点纹理 ── */
+body::before{
+  content:'';
+  position:fixed;top:0;left:0;width:100%;height:100%;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  opacity:0.03;
+  pointer-events:none;
+  z-index:999;
+}
+
+/* ── NAV ── */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  background:rgba(14,14,14,0.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--border);
+  padding:0 2rem;
+  display:flex;align-items:center;justify-content:space-between;
+  height:56px;
+}
+.logo{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:1.6rem;letter-spacing:0.1em;color:var(--gold);
+}
+.logo-sub{
+  font-family:'Noto Sans SC',sans-serif;
+  font-size:0.6rem;letter-spacing:0.2em;color:var(--muted);
+  display:block;margin-top:-6px;
+}
+.nav-links{display:flex;gap:2rem;list-style:none}
+.nav-links a{
+  font-size:0.78rem;letter-spacing:0.1em;
+  color:var(--muted);text-decoration:none;
+  text-transform:uppercase;transition:color 0.2s;
+}
+.nav-links a:hover{color:var(--gold)}
+.nav-book{
+  background:var(--gold);color:var(--black);
+  padding:0.4rem 1.3rem;border-radius:0;
+  font-size:0.78rem;font-weight:700;
+  letter-spacing:0.1em;text-transform:uppercase;
+  text-decoration:none;transition:all 0.2s;
+}
+.nav-book:hover{background:var(--gold-l)}
+
+/* ── HERO ── */
+.hero{
+  min-height:100vh;
+  display:grid;grid-template-columns:1fr 1fr;
+  position:relative;overflow:hidden;
+  padding-top:56px;
+}
+/* 左侧文字区 */
+.hero-left{
+  display:flex;flex-direction:column;justify-content:center;
+  padding:4rem 3rem 4rem 2rem;
+  position:relative;z-index:1;
+}
+.hero-eyebrow{
+  font-size:0.72rem;letter-spacing:0.25em;color:var(--gold);
+  text-transform:uppercase;margin-bottom:1.5rem;
+  display:flex;align-items:center;gap:0.8rem;
+}
+.hero-eyebrow::before{content:'';width:32px;height:1px;background:var(--gold)}
+h1.hero-h1{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:clamp(4rem,8vw,7rem);
+  line-height:0.92;
+  letter-spacing:0.03em;
+  color:var(--white);
+  margin-bottom:1.5rem;
+}
+h1.hero-h1 em{color:var(--gold);font-style:normal}
+.hero-desc{
+  font-size:0.9rem;color:var(--muted);
+  max-width:380px;line-height:1.85;
+  margin-bottom:2.5rem;
+  border-left:2px solid var(--gold);
+  padding-left:1rem;
+}
+.hero-btns{display:flex;gap:0.8rem;flex-wrap:wrap}
+.btn-gold{
+  background:var(--gold);color:var(--black);
+  padding:0.85rem 2rem;
+  font-size:0.85rem;font-weight:700;
+  letter-spacing:0.08em;text-transform:uppercase;
+  text-decoration:none;transition:all 0.2s;
+  display:inline-flex;align-items:center;gap:0.5rem;
+}
+.btn-gold:hover{background:var(--gold-l);transform:translateY(-2px)}
+.btn-ghost{
+  border:1px solid var(--border);color:var(--muted);
+  padding:0.85rem 2rem;
+  font-size:0.85rem;letter-spacing:0.08em;text-transform:uppercase;
+  text-decoration:none;transition:all 0.2s;
+  display:inline-flex;align-items:center;gap:0.5rem;
+  background:transparent;
+}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+/* 右侧大图 */
+.hero-right{
+  position:relative;overflow:hidden;
+  background:var(--charcoal);
+}
+.hero-right svg{width:100%;height:100%;display:block}
+.hero-scroll{
+  position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);
+  font-size:0.7rem;letter-spacing:0.2em;color:var(--muted);
+  text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:0.5rem;
+}
+.hero-scroll::after{
+  content:'';width:1px;height:40px;background:var(--gold);
+  animation:scrollDown 1.5s ease infinite;
+}
+@keyframes scrollDown{0%,100%{opacity:0;transform:scaleY(0);transform-origin:top}50%{opacity:1;transform:scaleY(1)}}
+
+/* ── 跑马灯 ── */
+.ticker{
+  background:var(--gold);
+  padding:0.55rem 0;
+  overflow:hidden;white-space:nowrap;
+}
+.ticker-inner{
+  display:inline-block;
+  animation:ticker 20s linear infinite;
+}
+.ticker-inner span{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:0.95rem;letter-spacing:0.15em;
+  color:var(--black);
+  padding:0 2rem;
+}
+@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ── SECTION 公共 ── */
+section{padding:5rem 2rem;position:relative}
+.container{max-width:1100px;margin:0 auto}
+.sec-label{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:0.85rem;letter-spacing:0.25em;
+  color:var(--gold);text-transform:uppercase;
+  margin-bottom:0.5rem;display:flex;align-items:center;gap:0.8rem;
+}
+.sec-label::after{content:'';flex:1;height:1px;background:var(--border)}
+.sec-title{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:clamp(2.2rem,5vw,3.5rem);
+  letter-spacing:0.04em;color:var(--white);
+  margin-bottom:0.6rem;line-height:1;
+}
+.sec-desc{font-size:0.88rem;color:var(--muted);max-width:500px;margin-bottom:3rem;line-height:1.85}
+
+/* ── GALLERY ── */
+#gallery{background:var(--charcoal)}
+.gallery-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  grid-auto-rows:220px;
+  gap:3px;
+  margin-top:2rem;
+}
+.g-item{
+  position:relative;overflow:hidden;cursor:pointer;
+  background:var(--dark);
+}
+.g-item.tall{grid-row:span 2}
+.g-item.wide{grid-column:span 2}
+.g-item svg{width:100%;height:100%;display:block;transition:transform 0.5s ease}
+.g-item:hover svg{transform:scale(1.04)}
+.g-overlay{
+  position:absolute;inset:0;
+  background:linear-gradient(transparent 40%,rgba(14,14,14,0.85));
+  opacity:0;transition:opacity 0.3s;
+}
+.g-item:hover .g-overlay{opacity:1}
+.g-info{
+  position:absolute;bottom:0;left:0;right:0;
+  padding:1rem;transform:translateY(8px);
+  opacity:0;transition:all 0.3s;
+}
+.g-item:hover .g-info{opacity:1;transform:translateY(0)}
+.g-style{font-size:0.85rem;font-weight:700;color:var(--white);margin-bottom:0.2rem}
+.g-tag{
+  font-size:0.7rem;color:var(--gold);
+  letter-spacing:0.08em;text-transform:uppercase;
+}
+.g-more{
+  display:flex;align-items:center;justify-content:center;
+  background:var(--dark);border:1px solid var(--border);
+  color:var(--muted);font-size:0.8rem;letter-spacing:0.1em;
+  text-transform:uppercase;text-decoration:none;
+  transition:all 0.2s;
+}
+.g-more:hover{border-color:var(--gold);color:var(--gold)}
+
+/* ── SERVICES ── */
+#services{background:var(--black)}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--border)}
+.svc-card{
+  background:var(--charcoal);
+  padding:2rem 1.5rem;
+  transition:background 0.25s;
+  position:relative;overflow:hidden;
+}
+.svc-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:2px;
+  background:var(--gold);transform:scaleX(0);transform-origin:left;
+  transition:transform 0.3s;
+}
+.svc-card:hover{background:var(--dark)}
+.svc-card:hover::before{transform:scaleX(1)}
+.svc-num{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:2.5rem;color:var(--border);
+  line-height:1;margin-bottom:0.8rem;
+  transition:color 0.25s;
+}
+.svc-card:hover .svc-num{color:var(--gold)}
+.svc-name{font-size:0.95rem;font-weight:700;color:var(--white);margin-bottom:0.4rem}
+.svc-desc{font-size:0.8rem;color:var(--muted);line-height:1.75;margin-bottom:1rem}
+.svc-price{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:1.5rem;color:var(--gold);
+  display:flex;align-items:baseline;gap:0.3rem;
+}
+.svc-price small{font-family:'Noto Sans SC',sans-serif;font-size:0.72rem;color:var(--muted);font-weight:400}
+.svc-time{font-size:0.72rem;color:var(--muted);margin-top:0.2rem;letter-spacing:0.05em}
+
+/* ── BARBER INTRO ── */
+#about{background:var(--charcoal)}
+.about-layout{display:grid;grid-template-columns:400px 1fr;gap:4rem;align-items:center}
+.about-portrait{
+  position:relative;
+}
+.portrait-frame{
+  border:1px solid var(--gold);
+  border-radius:0;
+  overflow:hidden;
+  height:520px;
+}
+.portrait-frame svg{width:100%;height:100%;display:block}
+.portrait-label{
+  position:absolute;bottom:-1rem;right:-1rem;
+  background:var(--gold);color:var(--black);
+  padding:0.6rem 1rem;
+  font-family:'Bebas Neue',sans-serif;
+  font-size:0.85rem;letter-spacing:0.1em;
+}
+.about-content{}
+.about-tags{display:flex;gap:0.5rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.atag{
+  border:1px solid var(--border);color:var(--muted);
+  font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;
+  padding:0.25rem 0.8rem;
+}
+.atag.gold{border-color:var(--gold);color:var(--gold)}
+.about-text{font-size:0.9rem;color:var(--muted);line-height:1.9;margin-bottom:1.5rem}
+.about-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  border:1px solid var(--border);
+}
+.astat{
+  padding:1.2rem;text-align:center;
+  border-right:1px solid var(--border);
+}
+.astat:last-child{border-right:none}
+.astat-num{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:2rem;color:var(--gold);
+}
+.astat-label{font-size:0.72rem;color:var(--muted);letter-spacing:0.08em;text-transform:uppercase}
+
+/* ── PROCESS ── */
+#process{background:var(--black)}
+.proc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+.proc-grid::before{
+  content:'';position:absolute;
+  top:36px;left:calc(12.5% + 18px);right:calc(12.5% + 18px);
+  height:1px;background:var(--gold);opacity:0.4;
+}
+.pstep{padding:0 1rem;text-align:center}
+.pstep-num{
+  width:72px;height:72px;border-radius:50%;
+  border:1px solid var(--gold);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Bebas Neue',sans-serif;
+  font-size:1.8rem;color:var(--gold);
+  margin:0 auto 1.2rem;
+  position:relative;z-index:1;
+  background:var(--black);
+}
+.pstep-title{font-size:0.88rem;font-weight:700;color:var(--white);margin-bottom:0.4rem;letter-spacing:0.05em}
+.pstep-desc{font-size:0.78rem;color:var(--muted);line-height:1.75}
+
+/* ── REVIEWS ── */
+#reviews{background:var(--charcoal)}
+.rv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1px;background:var(--border)}
+.rv-card{
+  background:var(--dark);padding:1.8rem;
+}
+.rv-stars{color:var(--gold);font-size:0.88rem;letter-spacing:0.1em;margin-bottom:1rem}
+.rv-text{font-size:0.87rem;color:var(--muted);line-height:1.85;margin-bottom:1.2rem}
+.rv-divider{width:24px;height:1px;background:var(--gold);margin-bottom:0.8rem}
+.rv-author{font-size:0.8rem;font-weight:700;color:var(--white);letter-spacing:0.05em}
+.rv-detail{font-size:0.72rem;color:var(--muted);margin-top:0.2rem}
+
+/* ── AREA ── */
+#area{background:var(--black)}
+.area-layout{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
+.area-map{
+  border:1px solid var(--border);
+  overflow:hidden;
+}
+.area-map svg{width:100%;display:block}
+.area-list{display:flex;flex-direction:column;gap:0.6rem}
+.area-item{
+  display:flex;justify-content:space-between;align-items:center;
+  border:1px solid var(--border);padding:0.8rem 1rem;
+  font-size:0.85rem;transition:border-color 0.2s;
+}
+.area-item:hover{border-color:var(--gold)}
+.area-item-name{color:var(--white);font-weight:500}
+.area-item-note{font-size:0.72rem;color:var(--gold);letter-spacing:0.06em}
+.area-note{
+  margin-top:1rem;
+  border:1px solid var(--border);
+  border-left:3px solid var(--gold);
+  padding:1rem 1.2rem;
+  font-size:0.82rem;color:var(--muted);line-height:1.8;
+}
+
+/* ── FAQ ── */
+#faq{background:var(--charcoal)}
+.faq-list{max-width:720px;display:flex;flex-direction:column;gap:1px;background:var(--border)}
+.faq-item{background:var(--dark);cursor:pointer;transition:background 0.2s}
+.faq-item:hover,.faq-item.open{background:var(--mid)}
+.faq-q{
+  padding:1.1rem 1.2rem;
+  font-size:0.9rem;font-weight:700;color:var(--white);
+  display:flex;justify-content:space-between;align-items:center;gap:0.5rem;
+  user-select:none;letter-spacing:0.02em;
+}
+.faq-ico{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:1.2rem;color:var(--gold);flex-shrink:0;
+  transition:transform 0.25s;
+}
+.faq-item.open .faq-ico{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem 1rem;font-size:0.83rem;color:var(--muted);line-height:1.82;display:none}
+.faq-item.open .faq-a{display:block}
+
+/* ── CTA ── */
+#cta{
+  background:var(--charcoal);
+  border-top:1px solid var(--border);
+  position:relative;overflow:hidden;
+}
+#cta::before{
+  content:'BOOK';
+  font-family:'Bebas Neue',sans-serif;
+  font-size:20rem;letter-spacing:-0.05em;
+  color:rgba(255,255,255,0.02);
+  position:absolute;top:50%;left:50%;
+  transform:translate(-50%,-50%);
+  white-space:nowrap;pointer-events:none;
+}
+.cta-inner{max-width:700px;margin:0 auto;text-align:center;position:relative;z-index:1}
+.cta-title{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:clamp(2rem,5vw,4rem);
+  color:var(--white);letter-spacing:0.05em;margin-bottom:0.4rem;
+}
+.cta-title em{color:var(--gold);font-style:normal}
+.cta-sub{color:var(--muted);font-size:0.88rem;margin-bottom:2.5rem;line-height:1.8}
+.cta-btns{display:flex;justify-content:center;gap:0.8rem;flex-wrap:wrap;margin-bottom:1rem}
+.cta-btn{
+  background:var(--gold);color:var(--black);
+  padding:0.9rem 2rem;
+  font-size:0.88rem;font-weight:700;
+  letter-spacing:0.1em;text-transform:uppercase;
+  text-decoration:none;
+  display:inline-flex;align-items:center;gap:0.5rem;
+  transition:all 0.2s;
+}
+.cta-btn:hover{background:var(--gold-l);transform:translateY(-2px)}
+.cta-btn.dark{background:transparent;color:var(--white);border:1px solid var(--border)}
+.cta-btn.dark:hover{border-color:var(--gold);color:var(--gold)}
+.cta-note{font-size:0.76rem;color:var(--muted);letter-spacing:0.05em}
+
+/* ── FOOTER ── */
+footer{
+  background:var(--black);
+  border-top:1px solid var(--border);
+  padding:2rem;text-align:center;
+  font-size:0.78rem;color:var(--muted);
+}
+footer strong{color:var(--gold)}
+
+/* ── 入场动画 ── */
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+.hero-left>*{animation:fadeUp 0.8s ease both}
+.hero-left>*:nth-child(1){animation-delay:0.1s}
+.hero-left>*:nth-child(2){animation-delay:0.25s}
+.hero-left>*:nth-child(3){animation-delay:0.4s}
+.hero-left>*:nth-child(4){animation-delay:0.55s}
+
+/* ── RESPONSIVE ── */
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr;min-height:auto}
+  .hero-right{height:320px}
+  .hero-left{padding:3rem 1.5rem 2rem}
+  .about-layout{grid-template-columns:1fr}
+  .portrait-frame{height:320px}
+  .proc-grid{grid-template-columns:1fr 1fr}
+  .proc-grid::before{display:none}
+  .area-layout{grid-template-columns:1fr}
+  .nav-links{display:none}
+  section{padding:3.5rem 1.5rem}
+  .gallery-grid{grid-template-columns:1fr 1fr;grid-auto-rows:180px}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div>
+    <div class="logo">KIRU Barber</div>
+    <span class="logo-sub">東京 · 華人理髮師</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#gallery">发型案例</a></li>
+    <li><a href="#services">服务价格</a></li>
+    <li><a href="#about">理发师</a></li>
+    <li><a href="#reviews">评价</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <a href="#cta" class="nav-book">预约 →</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-left">
+    <div class="hero-eyebrow">东京华人理发 · 中文沟通</div>
+    <h1 class="hero-h1">
+      一刀<br>
+      <em>剪出</em><br>
+      自信
+    </h1>
+    <p class="hero-desc">华人理发师，懂你要什么风格。剪发、染发、烫发、造型设计——发图来谈，当天可约。</p>
+    <div class="hero-btns">
+      <a href="#cta" class="btn-gold">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        LINE 立即预约
+      </a>
+      <a href="#gallery" class="btn-ghost">查看发型案例</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <!-- 理发师/发型大图占位 -->
+    <svg viewBox="0 0 560 760" xmlns="http://www.w3.org/2000/svg">
+      <rect width="560" height="760" fill="#1A1A1A"/>
+      <!-- 渐变光 -->
+      <defs>
+        <radialGradient id="hlight" cx="40%" cy="30%" r="60%">
+          <stop offset="0%" stop-color="#C8A84B" stop-opacity="0.12"/>
+          <stop offset="100%" stop-color="transparent"/>
+        </radialGradient>
+        <linearGradient id="hfade" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="60%" stop-color="transparent"/>
+          <stop offset="100%" stop-color="#0E0E0E"/>
+        </linearGradient>
+      </defs>
+      <rect width="560" height="760" fill="url(#hlight)"/>
+      <!-- 简约人物轮廓 -->
+      <!-- 头部 -->
+      <ellipse cx="280" cy="200" rx="90" ry="105" fill="#2A2A2A"/>
+      <!-- 发型：两侧渐变 -->
+      <ellipse cx="280" cy="140" rx="95" ry="75" fill="#1E1E1E"/>
+      <!-- 顶部发型轮廓 -->
+      <path d="M185,160 Q190,80 280,75 Q370,80 375,160" fill="#2A2A2A"/>
+      <!-- 侧边渐淡 -->
+      <rect x="185" y="160" width="30" height="100" rx="4" fill="#242424"/>
+      <rect x="345" y="160" width="30" height="100" rx="4" fill="#242424"/>
+      <!-- 脸部简约 -->
+      <ellipse cx="258" cy="210" rx="8" ry="5" fill="#3A3A3A" opacity="0.6"/>
+      <ellipse cx="302" cy="210" rx="8" ry="5" fill="#3A3A3A" opacity="0.6"/>
+      <path d="M265,240 Q280,252 295,240" stroke="#3A3A3A" stroke-width="2" fill="none" opacity="0.6"/>
+      <!-- 身体 -->
+      <path d="M210,290 Q240,310 280,310 Q320,310 350,290 L370,480 L190,480Z" fill="#242424"/>
+      <!-- 围布 -->
+      <path d="M195,300 Q280,330 365,300 L390,520 L170,520Z" fill="#1E1E1E" opacity="0.8"/>
+      <path d="M195,300 Q280,330 365,300" stroke="#C8A84B" stroke-width="1" fill="none" opacity="0.4"/>
+      <!-- 剪刀装饰 -->
+      <g transform="translate(390,350) rotate(-30)">
+        <line x1="0" y1="0" x2="60" y2="0" stroke="#C8A84B" stroke-width="2" opacity="0.6"/>
+        <line x1="0" y1="12" x2="60" y2="12" stroke="#C8A84B" stroke-width="2" opacity="0.6"/>
+        <circle cx="0" cy="6" r="8" fill="none" stroke="#C8A84B" stroke-width="1.5" opacity="0.5"/>
+        <circle cx="60" cy="0" r="5" fill="none" stroke="#C8A84B" stroke-width="1.5" opacity="0.5"/>
+        <circle cx="60" cy="12" r="5" fill="none" stroke="#C8A84B" stroke-width="1.5" opacity="0.5"/>
+      </g>
+      <!-- 金线装饰 -->
+      <line x1="0" y1="680" x2="560" y2="680" stroke="#C8A84B" stroke-width="0.5" opacity="0.3"/>
+      <!-- 文字提示 -->
+      <text x="280" y="640" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="12" fill="#C8A84B" opacity="0.7">↑ 替换为理发师/发型真实照片</text>
+      <text x="280" y="660" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="10" fill="#5A5A50">推荐尺寸 560×760px · 深色背景最佳</text>
+      <!-- 渐变遮罩底部 -->
+      <rect width="560" height="760" fill="url(#hfade)"/>
+    </svg>
+    <div class="hero-scroll">scroll</div>
+  </div>
+</div>
+
+<!-- 跑马灯 -->
+<div class="ticker">
+  <div class="ticker-inner">
+    <span>剪发 HAIRCUT</span><span>·</span>
+    <span>染发 COLOR</span><span>·</span>
+    <span>烫发 PERM</span><span>·</span>
+    <span>造型 STYLING</span><span>·</span>
+    <span>头皮护理 SCALP CARE</span><span>·</span>
+    <span>中文沟通 CHINESE FRIENDLY</span><span>·</span>
+    <span>当天预约 SAME DAY BOOKING</span><span>·</span>
+    <span>剪发 HAIRCUT</span><span>·</span>
+    <span>染发 COLOR</span><span>·</span>
+    <span>烫发 PERM</span><span>·</span>
+    <span>造型 STYLING</span><span>·</span>
+    <span>头皮护理 SCALP CARE</span><span>·</span>
+    <span>中文沟通 CHINESE FRIENDLY</span><span>·</span>
+    <span>当天预约 SAME DAY BOOKING</span><span>·</span>
+  </div>
+</div>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="container">
+    <div class="sec-label">Works · 发型案例</div>
+    <h2 class="sec-title">最新作品</h2>
+    <p class="sec-desc">以下为真实客户发型，带参考图来预约可完美还原。更多案例见 LINE / 小红书。</p>
+    <div class="gallery-grid">
+
+      <div class="g-item tall">
+        <svg viewBox="0 0 240 440" xmlns="http://www.w3.org/2000/svg">
+          <rect width="240" height="440" fill="#1E1E1E"/>
+          <defs><radialGradient id="g1" cx="50%" cy="35%" r="55%"><stop offset="0%" stop-color="#C8A84B" stop-opacity="0.1"/><stop offset="100%" stop-color="transparent"/></radialGradient></defs>
+          <rect width="240" height="440" fill="url(#g1)"/>
+          <!-- 人物轮廓 -->
+          <ellipse cx="120" cy="130" rx="60" ry="70" fill="#2A2820"/>
+          <path d="M60,100 Q65,40 120,35 Q175,40 180,100" fill="#1E1C18"/>
+          <!-- 两侧渐淡发型 -->
+          <rect x="60" y="105" width="18" height="70" rx="3" fill="#1A1816"/>
+          <rect x="162" y="105" width="18" height="70" rx="3" fill="#1A1816"/>
+          <ellipse cx="120" cy="70" rx="65" ry="42" fill="#2A2820"/>
+          <!-- 身体 -->
+          <path d="M75,188 Q120,205 165,188 L178,380 L62,380Z" fill="#242220"/>
+          <!-- 围布 -->
+          <path d="M65,200 Q120,222 175,200 L188,400 L52,400Z" fill="#1C1C1C"/>
+          <!-- 金色腰带细节 -->
+          <path d="M65,200 Q120,222 175,200" stroke="#C8A84B" stroke-width="1" fill="none" opacity="0.5"/>
+          <text x="120" y="420" text-anchor="middle" font-family="Noto Sans SC" font-size="10" fill="#C8A84B" opacity="0.6">发型照片</text>
+        </svg>
+        <div class="g-overlay"></div>
+        <div class="g-info">
+          <div class="g-style">经典两侧渐淡</div>
+          <div class="g-tag">Fade Cut · 男士</div>
+        </div>
+      </div>
+
+      <div class="g-item">
+        <svg viewBox="0 0 240 220" xmlns="http://www.w3.org/2000/svg">
+          <rect width="240" height="220" fill="#242018"/>
+          <defs><radialGradient id="g2" cx="50%" cy="40%" r="50%"><stop offset="0%" stop-color="#8B6B30" stop-opacity="0.2"/><stop offset="100%" stop-color="transparent"/></radialGradient></defs>
+          <rect width="240" height="220" fill="url(#g2)"/>
+          <ellipse cx="120" cy="100" rx="55" ry="65" fill="#2E2A22"/>
+          <path d="M65,75 Q70,25 120,20 Q170,25 175,75" fill="#201E18"/>
+          <ellipse cx="120" cy="50" rx="58" ry="35" fill="#2E2A22"/>
+          <path d="M80,200 Q120,215 160,200 L168,220 L72,220Z" fill="#242018"/>
+          <text x="120" y="210" text-anchor="middle" font-family="Noto Sans SC" font-size="9" fill="#8B6B30" opacity="0.6">发型照片</text>
+        </svg>
+        <div class="g-overlay"></div>
+        <div class="g-info">
+          <div class="g-style">棕色系挑染</div>
+          <div class="g-tag">Highlight Color</div>
+        </div>
+      </div>
+
+      <div class="g-item">
+        <svg viewBox="0 0 240 220" xmlns="http://www.w3.org/2000/svg">
+          <rect width="240" height="220" fill="#1A1A22"/>
+          <defs><radialGradient id="g3" cx="50%" cy="40%" r="50%"><stop offset="0%" stop-color="#6070C8" stop-opacity="0.12"/><stop offset="100%" stop-color="transparent"/></radialGradient></defs>
+          <rect width="240" height="220" fill="url(#g3)"/>
+          <ellipse cx="120" cy="100" rx="55" ry="65" fill="#22222A"/>
+          <path d="M65,75 Q68,20 120,18 Q172,20 175,75" fill="#1A1A22"/>
+          <!-- 蓬松烫发 -->
+          <ellipse cx="120" cy="45" rx="62" ry="38" fill="#2A2A34"/>
+          <circle cx="90" cy="40" r="16" fill="#2A2A34" opacity="0.8"/>
+          <circle cx="108" cy="28" r="14" fill="#2A2A34" opacity="0.8"/>
+          <circle cx="132" cy="28" r="14" fill="#2A2A34" opacity="0.8"/>
+          <circle cx="150" cy="40" r="16" fill="#2A2A34" opacity="0.8"/>
+          <path d="M80,200 Q120,215 160,200 L165,220 L75,220Z" fill="#1A1A22"/>
+          <text x="120" y="210" text-anchor="middle" font-family="Noto Sans SC" font-size="9" fill="#6070C8" opacity="0.5">发型照片</text>
+        </svg>
+        <div class="g-overlay"></div>
+        <div class="g-info">
+          <div class="g-style">韩系蓬松烫</div>
+          <div class="g-tag">Perm · 男士</div>
+        </div>
+      </div>
+
+      <div class="g-item wide">
+        <svg viewBox="0 0 480 220" xmlns="http://www.w3.org/2000/svg">
+          <rect width="480" height="220" fill="#181818"/>
+          <defs><radialGradient id="g4" cx="50%" cy="50%" r="60%"><stop offset="0%" stop-color="#C8A84B" stop-opacity="0.08"/><stop offset="100%" stop-color="transparent"/></radialGradient></defs>
+          <rect width="480" height="220" fill="url(#g4)"/>
+          <!-- 两人对比 -->
+          <ellipse cx="160" cy="100" rx="50" ry="60" fill="#222222"/>
+          <path d="M110,75 Q113,25 160,22 Q207,25 210,75" fill="#181818"/>
+          <ellipse cx="160" cy="50" rx="53" ry="34" fill="#222222"/>
+          <path d="M118,185 Q160,198 202,185 L210,220 L110,220Z" fill="#181818"/>
+
+          <line x1="240" y1="20" x2="240" y2="200" stroke="#C8A84B" stroke-width="0.5" opacity="0.3"/>
+
+          <ellipse cx="320" cy="100" rx="50" ry="60" fill="#2A2820"/>
+          <path d="M270,75 Q273,22 320,18 Q367,22 370,75" fill="#201E18"/>
+          <ellipse cx="320" cy="48" rx="55" ry="36" fill="#2E2C24"/>
+          <circle cx="296" cy="43" r="13" fill="#2E2C24" opacity="0.9"/>
+          <circle cx="314" cy="32" r="11" fill="#2E2C24" opacity="0.9"/>
+          <circle cx="334" cy="32" r="11" fill="#2E2C24" opacity="0.9"/>
+          <circle cx="348" cy="43" r="13" fill="#2E2C24" opacity="0.9"/>
+          <path d="M278,185 Q320,198 362,185 L368,220 L272,220Z" fill="#201E18"/>
+
+          <text x="160" y="210" text-anchor="middle" font-family="Noto Sans SC" font-size="9" fill="#5A5A50">Before</text>
+          <text x="320" y="210" text-anchor="middle" font-family="Noto Sans SC" font-size="9" fill="#C8A84B">After</text>
+        </svg>
+        <div class="g-overlay"></div>
+        <div class="g-info">
+          <div class="g-style">造型前后对比</div>
+          <div class="g-tag">Before & After</div>
+        </div>
+      </div>
+
+      <div class="g-item">
+        <svg viewBox="0 0 240 220" xmlns="http://www.w3.org/2000/svg">
+          <rect width="240" height="220" fill="#1E1A14"/>
+          <defs><radialGradient id="g5" cx="50%" cy="40%" r="50%"><stop offset="0%" stop-color="#D4A030" stop-opacity="0.15"/><stop offset="100%" stop-color="transparent"/></radialGradient></defs>
+          <rect width="240" height="220" fill="url(#g5)"/>
+          <ellipse cx="120" cy="100" rx="55" ry="65" fill="#28241C"/>
+          <path d="M65,72 Q70,18 120,15 Q170,18 175,72" fill="#1E1A14"/>
+          <!-- 层次感发型 -->
+          <path d="M65,72 Q80,40 120,35 Q160,40 175,72" fill="#302C22"/>
+          <path d="M68,82 Q85,55 120,50 Q155,55 172,82" fill="#2A2620" opacity="0.8"/>
+          <path d="M80,200 Q120,215 160,200 L166,220 L74,220Z" fill="#1E1A14"/>
+          <text x="120" y="210" text-anchor="middle" font-family="Noto Sans SC" font-size="9" fill="#D4A030" opacity="0.6">发型照片</text>
+        </svg>
+        <div class="g-overlay"></div>
+        <div class="g-info">
+          <div class="g-style">层次感剪裁</div>
+          <div class="g-tag">Texture Cut</div>
+        </div>
+      </div>
+
+      <a href="#cta" class="g-item g-more">
+        <span>+ 更多案例<br>LINE 查看</span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="sec-label">Services & Price · 服务价格</div>
+    <h2 class="sec-title">收费一览</h2>
+    <p class="sec-desc">价格透明，无隐藏收费。复杂造型提前发图，确认报价后再预约。</p>
+    <div class="svc-grid">
+      <div class="svc-card">
+        <div class="svc-num">01</div>
+        <div class="svc-name">男士剪发</div>
+        <p class="svc-desc">两侧渐淡、层次剪裁、经典商务、韩系/日系造型，带参考图完美还原。</p>
+        <div class="svc-price">¥3,500 <small>起</small></div>
+        <div class="svc-time">约 45–60 分钟</div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-num">02</div>
+        <div class="svc-name">女士剪发</div>
+        <p class="svc-desc">短发、波波头、长发修剪、刘海造型，日系、韩系、欧美风格均可。</p>
+        <div class="svc-price">¥4,500 <small>起</small></div>
+        <div class="svc-time">约 60–80 分钟</div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-num">03</div>
+        <div class="svc-name">染发</div>
+        <p class="svc-desc">全头染、挑染、渐变色、补色。使用温和染料，保护发质。</p>
+        <div class="svc-price">¥8,000 <small>起</small></div>
+        <div class="svc-time">约 90–150 分钟</div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-num">04</div>
+        <div class="svc-name">烫发</div>
+        <p class="svc-desc">韩系蓬松烫、数码烫、直发烫、离子烫。烫前评估发质，安全操作。</p>
+        <div class="svc-price">¥15,000 <small>起</small></div>
+        <div class="svc-time">约 120–180 分钟</div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-num">05</div>
+        <div class="svc-name">造型 + 剪发套餐</div>
+        <p class="svc-desc">剪发 + 洗发 + 吹造型一条龙，适合拍照、活动、重要场合。</p>
+        <div class="svc-price">¥5,500 <small>起</small></div>
+        <div class="svc-time">约 75–90 分钟</div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-num">06</div>
+        <div class="svc-name">头皮护理</div>
+        <p class="svc-desc">深层清洁头皮、去头屑、舒缓按摩，搭配护发精华，改善头皮状态。</p>
+        <div class="svc-price">¥4,000 <small>起</small></div>
+        <div class="svc-time">约 45 分钟</div>
+      </div>
+    </div>
+    <div style="border:1px solid var(--border);border-left:2px solid var(--gold);padding:1rem 1.2rem;margin-top:1px;font-size:0.82rem;color:var(--muted)">
+      ※ 以上为参考价格，实际根据发量、发长、设计复杂度而定。建议发图确认后再下单，没有惊喜收费。
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-layout">
+      <div class="about-portrait">
+        <div class="portrait-frame">
+          <svg viewBox="0 0 400 520" xmlns="http://www.w3.org/2000/svg">
+            <rect width="400" height="520" fill="#1A1A1A"/>
+            <defs>
+              <radialGradient id="plight" cx="40%" cy="25%" r="65%">
+                <stop offset="0%" stop-color="#C8A84B" stop-opacity="0.18"/>
+                <stop offset="100%" stop-color="transparent"/>
+              </radialGradient>
+              <linearGradient id="pfade" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="65%" stop-color="transparent"/>
+                <stop offset="100%" stop-color="#1A1A1A"/>
+              </linearGradient>
+            </defs>
+            <rect width="400" height="520" fill="url(#plight)"/>
+            <!-- 理发师轮廓 -->
+            <ellipse cx="200" cy="155" rx="80" ry="95" fill="#222222"/>
+            <path d="M120,120 Q125,45 200,40 Q275,45 280,120" fill="#1A1A1A"/>
+            <ellipse cx="200" cy="80" rx="84" ry="52" fill="#1E1E1E"/>
+            <!-- 专业发型 -->
+            <path d="M120,125 Q140,75 200,70 Q260,75 280,125" fill="#252525"/>
+            <rect x="120" y="128" width="22" height="90" rx="4" fill="#1A1A1A"/>
+            <rect x="258" y="128" width="22" height="90" rx="4" fill="#1A1A1A"/>
+            <!-- 脸 -->
+            <ellipse cx="178" cy="170" rx="9" ry="6" fill="#2E2E2E" opacity="0.7"/>
+            <ellipse cx="222" cy="170" rx="9" ry="6" fill="#2E2E2E" opacity="0.7"/>
+            <path d="M186,200 Q200,212 214,200" stroke="#2E2E2E" stroke-width="2" fill="none" opacity="0.7"/>
+            <!-- 身体 -->
+            <path d="M140,235 Q200,258 260,235 L278,480 L122,480Z" fill="#1E1E1E"/>
+            <!-- 围裙 -->
+            <path d="M128,245 Q200,270 272,245 L288,500 L112,500Z" fill="#181818"/>
+            <path d="M128,245 Q200,270 272,245" stroke="#C8A84B" stroke-width="1" fill="none" opacity="0.4"/>
+            <!-- 工具腰包 -->
+            <rect x="168" y="340" width="64" height="40" rx="4" fill="#2A2A2A" stroke="#C8A84B" stroke-width="0.8" opacity="0.6"/>
+            <!-- 剪刀 -->
+            <g transform="translate(308,280) rotate(25)" opacity="0.7">
+              <line x1="0" y1="0" x2="48" y2="0" stroke="#C8A84B" stroke-width="1.5"/>
+              <line x1="0" y1="10" x2="48" y2="10" stroke="#C8A84B" stroke-width="1.5"/>
+              <circle cx="0" cy="5" r="7" fill="none" stroke="#C8A84B" stroke-width="1.2"/>
+              <circle cx="48" cy="0" r="4" fill="none" stroke="#C8A84B" stroke-width="1"/>
+              <circle cx="48" cy="10" r="4" fill="none" stroke="#C8A84B" stroke-width="1"/>
+            </g>
+            <rect width="400" height="520" fill="url(#pfade)"/>
+            <text x="200" y="495" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="#C8A84B" opacity="0.6">↑ 替换为理发师真实照片</text>
+          </svg>
+        </div>
+        <div class="portrait-label">华人理发师 · Ken</div>
+      </div>
+      <div class="about-content">
+        <div class="sec-label">About · 关于理发师</div>
+        <h2 class="sec-title">做头发<br>先聊清楚</h2>
+        <div class="about-tags">
+          <span class="atag gold">5年+ 经验</span>
+          <span class="atag gold">日本美容师资格</span>
+          <span class="atag">中文沟通</span>
+          <span class="atag">男女均可</span>
+          <span class="atag">染发专业</span>
+        </div>
+        <p class="about-text">
+          我是 Ken，在日本学习并取得美容师资格，专注男女发型设计超过 5 年。深知很多华人在日本理发的痛点——说不清楚想要什么，出来不是自己想要的那款。
+        </p>
+        <p class="about-text">
+          所以我的方式很简单：预约前先发参考图，聊清楚了再开始剪。不满意我们就继续调整，直到你满意为止。发型不是凑合的事。
+        </p>
+        <div class="about-stats">
+          <div class="astat">
+            <div class="astat-num">800+</div>
+            <div class="astat-label">服务客户</div>
+          </div>
+          <div class="astat">
+            <div class="astat-num">5年+</div>
+            <div class="astat-label">专业经验</div>
+          </div>
+          <div class="astat">
+            <div class="astat-num">4.9★</div>
+            <div class="astat-label">综合评分</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="container">
+    <div class="sec-label">Flow · 预约流程</div>
+    <h2 class="sec-title">4 步搞定</h2>
+    <p class="sec-desc">全程中文，从预约到出门，不让你为难。</p>
+    <div class="proc-grid">
+      <div class="pstep">
+        <div class="pstep-num">1</div>
+        <div class="pstep-title">发图沟通</div>
+        <p class="pstep-desc">LINE 或微信发参考图，说明想要的风格和当前发型状态。</p>
+      </div>
+      <div class="pstep">
+        <div class="pstep-num">2</div>
+        <div class="pstep-title">确认报价+时间</div>
+        <p class="pstep-desc">根据发型确认价格和预计时长，约定上门或到店时间。</p>
+      </div>
+      <div class="pstep">
+        <div class="pstep-num">3</div>
+        <div class="pstep-title">专业剪发</div>
+        <p class="pstep-desc">正式开始前再次确认细节。全程中文沟通，随时调整。</p>
+      </div>
+      <div class="pstep">
+        <div class="pstep-num">4</div>
+        <div class="pstep-title">满意付款</div>
+        <p class="pstep-desc">看镜子确认满意后付款。支持现金、PayPay、转账。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="container">
+    <div class="sec-label">Reviews · 客户评价</div>
+    <h2 class="sec-title">他们说</h2>
+    <p class="sec-desc">真实客户留言，没有修改。</p>
+    <div class="rv-grid">
+      <div class="rv-card">
+        <div class="rv-stars">★★★★★</div>
+        <p class="rv-text">在日本找华人理发师找了好久，终于不用在理发椅上玩比划了。发图过去就知道我要什么，剪出来比参考图还好看。</p>
+        <div class="rv-divider"></div>
+        <div class="rv-author">小杰 · 新宿区</div>
+        <div class="rv-detail">两侧渐淡 · 2024.11</div>
+      </div>
+      <div class="rv-card">
+        <div class="rv-stars">★★★★★</div>
+        <p class="rv-text">染了棕色挑染，颜色很自然，不像之前在别的地方染的那么假。而且头发没有受损感，摸起来还是软的。</p>
+        <div class="rv-divider"></div>
+        <div class="rv-author">Coco · 涩谷区</div>
+        <div class="rv-detail">挑染 · 2024.10</div>
+      </div>
+      <div class="rv-card">
+        <div class="rv-stars">★★★★★</div>
+        <p class="rv-text">烫了韩系蓬松烫，Ken 先看了我头发说有点细不适合某款，帮我换了另一个方案，出来效果真的很好，同事都说变帅了。</p>
+        <div class="rv-divider"></div>
+        <div class="rv-author">阿迪 · 池袋</div>
+        <div class="rv-detail">蓬松烫 · 2024.09</div>
+      </div>
+      <div class="rv-card">
+        <div class="rv-stars">★★★★★</div>
+        <p class="rv-text">价格比日本理发店便宜，服务比很多大店还好。预约超方便，LINE 发消息就行。已经是固定客，每次来都满意。</p>
+        <div class="rv-divider"></div>
+        <div class="rv-author">小磊 · 文京区</div>
+        <div class="rv-detail">男士剪发 · 2024.12</div>
+      </div>
+      <div class="rv-card">
+        <div class="rv-stars">★★★★☆</div>
+        <p class="rv-text">女生剪了波波头，刘海的弧度剪得很好看，不是那种死板的直线。就是旺季档期要提前约，不然等比较久。</p>
+        <div class="rv-divider"></div>
+        <div class="rv-author">玲玲 · 世田谷</div>
+        <div class="rv-detail">波波头 · 2024.11</div>
+      </div>
+      <div class="rv-card">
+        <div class="rv-stars">★★★★★</div>
+        <p class="rv-text">头皮一直出油，做了头皮护理之后明显改善了很多，而且按摩的过程很舒服。Ken 还给了一些日常护理建议。超推荐！</p>
+        <div class="rv-divider"></div>
+        <div class="rv-author">Mike · 港区</div>
+        <div class="rv-detail">头皮护理 · 2024.12</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AREA -->
+<section id="area">
+  <div class="container">
+    <div class="sec-label">Coverage · 服务区域</div>
+    <h2 class="sec-title">哪里都可以来</h2>
+    <p class="sec-desc">提供上门服务或指定地点，东京 23 区均可安排。</p>
+    <div class="area-layout">
+      <div class="area-map">
+        <svg viewBox="0 0 420 360" xmlns="http://www.w3.org/2000/svg">
+          <rect width="420" height="360" fill="#1A1A1A"/>
+          <!-- 河流 -->
+          <path d="M260,10 Q268,70 264,130 Q260,190 268,250 Q276,310 272,360" stroke="#2A3A48" stroke-width="8" fill="none" stroke-linecap="round"/>
+          <!-- 重点区块 -->
+          <rect x="105" y="125" width="82" height="58" rx="6" fill="#2A2418" stroke="#C8A84B" stroke-width="1.5"/>
+          <text x="146" y="151" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="12" font-weight="700" fill="#C8A84B">新宿区</text>
+          <text x="146" y="168" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="9" fill="#8B6B30">★ 常驻</text>
+
+          <rect x="140" y="195" width="58" height="50" rx="6" fill="#242018" stroke="#C8A84B" stroke-width="1.5"/>
+          <text x="169" y="218" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="12" font-weight="700" fill="#C8A84B">渋谷区</text>
+          <text x="169" y="234" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="9" fill="#8B6B30">★ 常驻</text>
+
+          <rect x="196" y="45" width="58" height="48" rx="6" fill="#242018" stroke="#C8A84B" stroke-width="1.5"/>
+          <text x="225" y="68" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="12" font-weight="700" fill="#C8A84B">池袋</text>
+          <text x="225" y="83" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="9" fill="#8B6B30">豊島区</text>
+
+          <!-- 普通区 -->
+          <rect x="48" y="128" width="68" height="48" rx="5" fill="#1E1E1E" stroke="#3A3A3A" stroke-width="1"/>
+          <text x="82" y="152" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="#6A6A5A">杉并区</text>
+          <text x="82" y="166" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="9" fill="#4A4A42">方南/荻窪</text>
+
+          <rect x="48" y="192" width="82" height="50" rx="5" fill="#1E1E1E" stroke="#3A3A3A" stroke-width="1"/>
+          <text x="89" y="215" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="#6A6A5A">世田谷区</text>
+          <text x="89" y="229" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="9" fill="#4A4A42">下北沢</text>
+
+          <rect x="185" y="195" width="64" height="50" rx="5" fill="#1E1E1E" stroke="#3A3A3A" stroke-width="1"/>
+          <text x="217" y="218" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="#6A6A5A">港区</text>
+          <text x="217" y="232" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="9" fill="#4A4A42">六本木</text>
+
+          <rect x="196" y="100" width="64" height="46" rx="5" fill="#1E1E1E" stroke="#3A3A3A" stroke-width="1"/>
+          <text x="228" y="122" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="#6A6A5A">文京区</text>
+          <text x="228" y="136" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="9" fill="#4A4A42">本郷</text>
+
+          <rect x="48" y="84" width="64" height="44" rx="5" fill="#1E1E1E" stroke="#3A3A3A" stroke-width="1"/>
+          <text x="80" y="105" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="#6A6A5A">中野区</text>
+
+          <!-- 指北 -->
+          <g transform="translate(390,22)">
+            <circle r="15" fill="#1E1E1E" stroke="#3A3A3A" stroke-width="1"/>
+            <text x="0" y="-2" text-anchor="middle" font-size="8" font-weight="700" fill="#C8A84B">N</text>
+            <polygon points="0,-12 2,-3 0,1 -2,-3" fill="#C8A84B"/>
+            <polygon points="0,12 2,3 0,-1 -2,3" fill="#3A3A3A"/>
+          </g>
+          <!-- 标题 -->
+          <rect x="8" y="8" width="116" height="24" rx="0" fill="#C8A84B"/>
+          <text x="66" y="24" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" font-weight="700" fill="#0E0E0E">东京 23 区服务范围</text>
+          <!-- 图例 -->
+          <rect x="8" y="320" width="10" height="10" rx="1" fill="#2A2418" stroke="#C8A84B" stroke-width="1.5"/>
+          <text x="23" y="330" font-family="Noto Sans SC,sans-serif" font-size="9" fill="#8B6B30">常驻区域</text>
+          <rect x="95" y="320" width="10" height="10" rx="1" fill="#1E1E1E" stroke="#3A3A3A" stroke-width="1"/>
+          <text x="110" y="330" font-family="Noto Sans SC,sans-serif" font-size="9" fill="#5A5A50">可上门区域</text>
+        </svg>
+      </div>
+      <div>
+        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.2rem;color:var(--gold);letter-spacing:0.1em;margin-bottom:1rem">常驻 / 重点区域</h3>
+        <div class="area-list">
+          <div class="area-item"><span class="area-item-name">新宿区</span><span class="area-item-note">★ 常驻 · 华人最多</span></div>
+          <div class="area-item"><span class="area-item-name">渋谷区 / 代代木</span><span class="area-item-note">★ 常驻</span></div>
+          <div class="area-item"><span class="area-item-name">池袋 (豊島区)</span><span class="area-item-note">★ 常驻</span></div>
+          <div class="area-item"><span class="area-item-name">中野区 / 杉并区</span><span class="area-item-note">可上门</span></div>
+          <div class="area-item"><span class="area-item-name">世田谷区 / 目黒区</span><span class="area-item-note">可上门</span></div>
+          <div class="area-item"><span class="area-item-name">港区 / 文京区</span><span class="area-item-note">可上门</span></div>
+          <div class="area-item"><span class="area-item-name">其他 23 区</span><span class="area-item-note">联系确认</span></div>
+        </div>
+        <div class="area-note">
+          🚃 提供上门服务，也可约定附近咖啡馆或客户指定地点。<br>
+          23 区外（神奈川、埼玉）可安排，交通费另议。
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="sec-label">FAQ · 常见问题</div>
+    <h2 class="sec-title">预约前看看</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">可以带参考图吗？效果能还原吗？<span class="faq-ico">＋</span></div>
+        <div class="faq-a">强烈建议带参考图！预约前发图沟通，我会告诉你哪些可以完美还原，哪些需要根据你的发质调整，让你对结果有预期。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">我头发很细/很硬/卷，能烫/染吗？<span class="faq-ico">＋</span></div>
+        <div class="faq-a">不同发质适合的方案不一样。建议提前发照片，烫染前会评估发质和头皮状态，给出最适合你的方案，不会为了做而做。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">提供上门服务吗？在哪里剪？<span class="faq-ico">＋</span></div>
+        <div class="faq-a">可以上门服务（需要有空间和镜子），也可以约客户方便的地点。具体地点预约时一起确认。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">染发会伤头发吗？用什么产品？<span class="faq-ico">＋</span></div>
+        <div class="faq-a">使用日本正规品牌染料，操作前会做敏感测试。染后会进行护发处理，最大程度保护发质。发质状态不好时会建议先护理再染色。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">剪完不满意怎么办？<span class="faq-ico">＋</span></div>
+        <div class="faq-a">剪完先看镜子，有任何不满意当场调整。剪发类问题会当场解决，染烫有特殊情况联系后再协商处理方案。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">当天能预约吗？<span class="faq-ico">＋</span></div>
+        <div class="faq-a">档期有空时可以，建议提前 1–2 天联系。旺季（节假日/周末）建议提前 3–5 天预约。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="container">
+    <div class="cta-inner">
+      <h2 class="cta-title">发图来，<em>聊聊</em></h2>
+      <p class="cta-sub">预约不复杂，LINE 或微信发图说说你想要什么，确认后再约时间。<br>没想好也可以先来聊，我帮你出主意。</p>
+      <div class="cta-btns">
+        <a href="https://line.me/ti/p/XXXXXXXX" class="cta-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          LINE 预约
+        </a>
+        <a href="tel:+81-XXXXXXXXXX" class="cta-btn dark">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.11 12 19.79 19.79 0 0 1 1.09 3.38 2 2 0 0 1 3.08 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21 16.92z"/></svg>
+          直接打电话
+        </a>
+        <a href="weixin://dl/business" class="cta-btn dark">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="12" r="1"/><circle cx="15" cy="12" r="1"/><path d="M12 2C6.48 2 2 6.02 2 11c0 2.76 1.28 5.23 3.3 6.94L4 22l4.36-1.59A10.66 10.66 0 0 0 12 21c5.52 0 10-4.02 10-9S17.52 2 12 2z"/></svg>
+          微信：KIRU_TOKYO
+        </a>
+      </div>
+      <p class="cta-note">营业时间：周二–周日 10:00–20:00 · 周一定休 · 通常 1 小时内回复</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- 建站Banner -->
+<div style="background:#1A1A1A;border-top:1px solid #2A2A2A;border-bottom:1px solid #2A2A2A;padding:1.1rem 2rem;display:flex;align-items:center;justify-content:center;gap:1.5rem;flex-wrap:wrap;">
+  <p style="font-size:0.84rem;color:#888;margin:0;">🏗️ <strong style="color:#E8632A;">这个页面由墨金建站团队制作</strong> ——「帮东京华人小商家整理线上门面，当天上线，手机端优先」</p>
+  <a href="https://abm-mj.pages.dev" target="_blank" style="background:#E8632A;color:white;padding:0.45rem 1.2rem;border-radius:3px;font-size:0.82rem;font-weight:700;text-decoration:none;white-space:nowrap;flex-shrink:0;">了解建站服务 →</a>
+</div>
+<footer>
+  <p><strong>KIRU Barber · 東京華人理髮</strong></p>
+  <p style="margin-top:0.4rem">© 2025 KIRU Barber · 东京男女发型设计 · 华人理发师 · 中文预约</p>
+
+<p style="margin-top:0.4rem;font-size:0.76rem;">网站建设：<a href="https://abm-mj.pages.dev" target="_blank" style="color:rgba(255,255,255,0.5);text-decoration:none;">墨金建站 abm-mj.pages.dev</a></p>
+</footer>
+
+<script>
+// FAQ
+document.querySelectorAll('.faq-item').forEach(item => {
+  item.addEventListener('click', () => {
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  });
+});
+
+// 滚动入场
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.style.opacity = '1';
+      e.target.style.transform = 'translateY(0)';
+    }
+  });
+}, { threshold: 0.08 });
+
+document.querySelectorAll('.svc-card,.rv-card,.pstep,.area-item,.g-item').forEach(el => {
+  el.style.cssText += 'opacity:0;transform:translateY(18px);transition:opacity 0.55s ease,transform 0.55s ease';
+  obs.observe(el);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>东京代购转运 | 日本直邮回国 | 速递日本</title>
+<meta name="description" content="东京华人专业代购转运，日本全品类代购、集运打包、直邮回国。微信/LINE下单，中文沟通，价格透明，正品保证。药妆/家电/奢侈品均可代购。">
+<meta name="keywords" content="东京代购,日本代购,日本转运,日本直邮,药妆代购,日本海淘,东京集运,日本代购转运">
+<meta property="og:title" content="东京代购转运 · 速递日本 | 正品直邮">
+<meta property="og:description" content="日本全品类代购+集运转运，微信下单，中文服务，7日达国内。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org","@type":"ShoppingService",
+  "name":"速递日本","description":"东京华人代购转运服务",
+  "areaServed":{"@type":"City","name":"Tokyo","addressCountry":"JP"},
+  "availableLanguage":["Chinese","Japanese"],
+  "serviceType":["代购","转运","集运","直邮"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --red:#E02020;--red-l:#FF3A3A;--red-d:#B01818;
+  --bg:#FAFAF8;--white:#FFFFFF;--ink:#1A1A1A;
+  --muted:#7A7A78;--border:#E8E8E4;--card:#F5F5F2;
+  --dark:#141414;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Noto Sans SC',sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;font-size:15px}
+
+nav{position:sticky;top:0;z-index:100;background:rgba(250,250,248,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{display:flex;align-items:center;gap:.6rem}
+.logo-icon{width:34px;height:34px;background:var(--red);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:1.1rem}
+.logo-text{font-weight:700;font-size:1.05rem;color:var(--ink)}
+.logo-sub{font-size:.6rem;color:var(--muted);display:block;letter-spacing:.12em}
+.nav-links{display:flex;gap:1.8rem;list-style:none}
+.nav-links a{font-size:.8rem;color:var(--muted);text-decoration:none;transition:color .2s}
+.nav-links a:hover{color:var(--red)}
+.nav-cta{background:var(--red);color:white;padding:.4rem 1.2rem;border-radius:20px;font-size:.8rem;font-weight:700;text-decoration:none;transition:background .2s}
+.nav-cta:hover{background:var(--red-d)}
+
+/* HERO */
+.hero{background:linear-gradient(135deg,#1A0808 0%,#2A1010 50%,#1A0808 100%);min-height:90vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:5rem 2rem 4rem;gap:3rem;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-100px;right:-100px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(224,32,32,.15),transparent);pointer-events:none}
+.hero-eyebrow{font-size:.72rem;letter-spacing:.2em;color:var(--red-l);text-transform:uppercase;margin-bottom:1.2rem;display:flex;align-items:center;gap:.6rem}
+.hero-eyebrow::before{content:'';width:24px;height:1px;background:var(--red)}
+h1.hero-h1{font-family:'DM Serif Display',serif;font-size:clamp(2rem,4.5vw,3.5rem);line-height:1.15;color:white;margin-bottom:1rem}
+h1.hero-h1 em{color:var(--red-l);font-style:italic}
+.hero-desc{font-size:.92rem;color:rgba(255,255,255,.6);max-width:420px;line-height:1.85;margin-bottom:2rem}
+.hero-btns{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:2.5rem}
+.btn-red{background:var(--red);color:white;padding:.82rem 1.8rem;border-radius:4px;font-size:.88rem;font-weight:700;text-decoration:none;transition:all .2s;display:inline-flex;align-items:center;gap:.4rem}
+.btn-red:hover{background:var(--red-l);transform:translateY(-2px)}
+.btn-wt{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:white;padding:.82rem 1.8rem;border-radius:4px;font-size:.88rem;text-decoration:none;transition:all .2s;display:inline-flex;align-items:center;gap:.4rem}
+.btn-wt:hover{background:rgba(255,255,255,.18)}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.hstat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:8px;padding:1rem;text-align:center}
+.hstat-num{font-family:'DM Serif Display',serif;font-size:1.6rem;color:white;line-height:1}
+.hstat-label{font-size:.7rem;color:rgba(255,255,255,.5);margin-top:.3rem}
+/* 右侧包裹图 */
+.hero-right{position:relative}
+.hero-right svg{width:100%;display:block}
+
+/* SECTION */
+section{padding:5rem 2rem}
+.container{max-width:1100px;margin:0 auto}
+.sec-label{font-size:.7rem;letter-spacing:.2em;color:var(--red);text-transform:uppercase;margin-bottom:.4rem;display:flex;align-items:center;gap:.6rem}
+.sec-label::after{content:'';flex:1;height:1px;background:var(--border)}
+.sec-title{font-family:'DM Serif Display',serif;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--ink);margin-bottom:.6rem}
+.sec-desc{font-size:.88rem;color:var(--muted);max-width:520px;margin-bottom:2.5rem;line-height:1.85}
+
+/* CATEGORIES */
+#cats{background:var(--white)}
+.cats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem}
+.cat-card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:1.4rem 1rem;text-align:center;transition:all .25s;cursor:default}
+.cat-card:hover{border-color:var(--red);transform:translateY(-3px);box-shadow:0 8px 24px rgba(224,32,32,.08)}
+.cat-icon{font-size:2rem;margin-bottom:.7rem}
+.cat-name{font-size:.88rem;font-weight:700;color:var(--ink);margin-bottom:.3rem}
+.cat-note{font-size:.74rem;color:var(--muted)}
+
+/* SERVICES */
+#services{background:var(--bg)}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.svc-card{background:var(--white);border:1px solid var(--border);border-radius:10px;padding:1.6rem;transition:all .25s;position:relative;overflow:hidden}
+.svc-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.svc-card:hover{box-shadow:0 8px 24px rgba(0,0,0,.06);transform:translateY(-3px)}
+.svc-card:hover::before{transform:scaleX(1)}
+.svc-ico{width:44px;height:44px;background:#FFF0F0;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;margin-bottom:1rem}
+.svc-name{font-size:.95rem;font-weight:700;color:var(--ink);margin-bottom:.3rem}
+.svc-desc{font-size:.82rem;color:var(--muted);line-height:1.75;margin-bottom:.8rem}
+.svc-price{font-family:'DM Serif Display',serif;font-size:1.2rem;color:var(--red)}
+.svc-price small{font-family:'Noto Sans SC',sans-serif;font-size:.72rem;color:var(--muted);font-weight:400}
+
+/* PROCESS */
+#process{background:var(--white)}
+.proc-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative}
+.proc-grid::before{content:'';position:absolute;top:28px;left:10%;right:10%;height:1px;background:var(--border)}
+.pstep{text-align:center;padding:0 .8rem}
+.pstep-dot{width:56px;height:56px;border-radius:50%;border:2px solid var(--red);background:white;display:flex;align-items:center;justify-content:center;font-family:'DM Serif Display',serif;font-size:1.3rem;color:var(--red);margin:0 auto 1rem;position:relative;z-index:1}
+.pstep-title{font-size:.85rem;font-weight:700;color:var(--ink);margin-bottom:.3rem}
+.pstep-desc{font-size:.76rem;color:var(--muted);line-height:1.7}
+
+/* REVIEWS */
+#reviews{background:var(--bg)}
+.rv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.rv-card{background:var(--white);border:1px solid var(--border);border-radius:10px;padding:1.5rem}
+.rv-stars{color:#E8A020;font-size:.88rem;letter-spacing:.08em;margin-bottom:.7rem}
+.rv-text{font-size:.86rem;color:var(--ink);line-height:1.82;margin-bottom:1rem}
+.rv-author{font-size:.78rem;font-weight:700;color:var(--red)}
+.rv-detail{font-size:.72rem;color:var(--muted)}
+
+/* FAQ */
+#faq{background:var(--white)}
+.faq-list{max-width:760px;display:flex;flex-direction:column;gap:.8rem}
+.faq-item{border:1px solid var(--border);border-radius:8px;cursor:pointer;background:white;transition:border-color .2s}
+.faq-item:hover,.faq-item.open{border-color:var(--red)}
+.faq-q{padding:1rem 1.2rem;font-size:.9rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:.5rem;user-select:none}
+.faq-ico{width:22px;height:22px;border-radius:50%;background:#FFF0F0;color:var(--red);display:flex;align-items:center;justify-content:center;font-size:.9rem;flex-shrink:0;transition:all .25s}
+.faq-item.open .faq-ico{background:var(--red);color:white;transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem 1rem;font-size:.83rem;color:var(--muted);line-height:1.82;display:none}
+.faq-item.open .faq-a{display:block}
+
+/* CTA */
+#cta{background:var(--red);position:relative;overflow:hidden}
+#cta::before{content:'';position:absolute;top:-80px;right:-80px;width:300px;height:300px;border-radius:50%;background:rgba(255,255,255,.08)}
+.cta-inner{max-width:680px;margin:0 auto;text-align:center;position:relative;z-index:1}
+.cta-title{font-family:'DM Serif Display',serif;font-size:clamp(1.6rem,3.5vw,2.5rem);color:white;margin-bottom:.6rem}
+.cta-sub{color:rgba(255,255,255,.8);font-size:.9rem;margin-bottom:2.5rem;line-height:1.8}
+.cta-btns{display:flex;justify-content:center;gap:.8rem;flex-wrap:wrap;margin-bottom:1rem}
+.cta-btn{background:white;color:var(--red);padding:.9rem 2rem;border-radius:4px;font-size:.9rem;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:.45rem;transition:all .2s}
+.cta-btn:hover{background:#FFE8E8;transform:translateY(-2px)}
+.cta-btn.outline{background:transparent;color:white;border:1.5px solid rgba(255,255,255,.5)}
+.cta-btn.outline:hover{background:rgba(255,255,255,.1);border-color:white}
+.cta-note{font-size:.76rem;color:rgba(255,255,255,.6)}
+
+footer{background:var(--dark);color:rgba(255,255,255,.45);text-align:center;padding:2rem;font-size:.8rem}
+footer strong{color:rgba(255,255,255,.75)}
+footer a{color:rgba(255,255,255,.45);text-decoration:none}
+footer a:hover{color:var(--red-l)}
+
+@media(max-width:768px){
+  .hero{grid-template-columns:1fr;min-height:auto;padding:4rem 1.5rem 3rem}
+  .hero-right{display:none}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .proc-grid{grid-template-columns:1fr 1fr}
+  .proc-grid::before{display:none}
+  .nav-links{display:none}
+  section{padding:3.5rem 1.5rem}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">
+    <div class="logo-icon">📦</div>
+    <div>
+      <div class="logo-text">速递日本</div>
+      <span class="logo-sub">SODATSU · 东京代购转运</span>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#cats">代购品类</a></li>
+    <li><a href="#services">服务价格</a></li>
+    <li><a href="#process">下单流程</a></li>
+    <li><a href="#reviews">评价</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <a href="#cta" class="nav-cta">立即下单</a>
+</nav>
+
+<div class="hero">
+  <div>
+    <div class="hero-eyebrow">东京日本 · 直邮回国</div>
+    <h1 class="hero-h1">
+      日本好物<br>
+      <em>帮你买</em>回家
+    </h1>
+    <p class="hero-desc">在东京的华人帮你买，价格比代购平台低，正品保证，微信下单，7–14天送达国内。药妆、家电、奢品、食品全品类。</p>
+    <div class="hero-btns">
+      <a href="#cta" class="btn-red">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        微信下单
+      </a>
+      <a href="#services" class="btn-wt">查看收费标准</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hstat"><div class="hstat-num">5000+</div><div class="hstat-label">累计订单</div></div>
+      <div class="hstat"><div class="hstat-num">4.9★</div><div class="hstat-label">好评率</div></div>
+      <div class="hstat"><div class="hstat-num">7天</div><div class="hstat-label">最快到达</div></div>
+      <div class="hstat"><div class="hstat-num">0</div><div class="hstat-label">假货记录</div></div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <svg viewBox="0 0 480 520" xmlns="http://www.w3.org/2000/svg">
+      <rect width="480" height="520" fill="transparent"/>
+      <defs>
+        <linearGradient id="box1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E8C870"/><stop offset="100%" stop-color="#C4A040"/></linearGradient>
+        <linearGradient id="box2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#D4B058"/><stop offset="100%" stop-color="#A88030"/></linearGradient>
+      </defs>
+      <!-- 大包裹 -->
+      <rect x="80" y="180" width="240" height="200" rx="8" fill="url(#box1)"/>
+      <rect x="80" y="180" width="240" height="200" rx="8" fill="none" stroke="#B89030" stroke-width="1.5"/>
+      <!-- 封箱胶带 -->
+      <rect x="80" y="265" width="240" height="20" fill="#E8A020" opacity=".7"/>
+      <rect x="185" y="180" width="30" height="200" fill="#E8A020" opacity=".7"/>
+      <!-- JAPAN标签 -->
+      <rect x="120" y="220" width="90" height="50" rx="4" fill="white" opacity=".9"/>
+      <text x="165" y="242" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="10" font-weight="700" fill="#E02020">JAPAN</text>
+      <text x="165" y="258" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="8" fill="#888">→ CHINA</text>
+      <!-- 小包裹堆叠 -->
+      <rect x="270" y="250" width="120" height="90" rx="6" fill="url(#box2)"/>
+      <rect x="270" y="250" width="120" height="90" rx="6" fill="none" stroke="#A08030" stroke-width="1"/>
+      <rect x="270" y="288" width="120" height="12" fill="#C08820" opacity=".6"/>
+      <rect x="323" y="250" width="16" height="90" fill="#C08820" opacity=".6"/>
+      <!-- 小包裹2 -->
+      <rect x="60" y="300" width="100" height="75" rx="5" fill="#C4955A"/>
+      <rect x="60" y="333" width="100" height="10" fill="#A87840" opacity=".7"/>
+      <rect x="105" y="300" width="14" height="75" fill="#A87840" opacity=".6"/>
+      <!-- 药妆品 -->
+      <rect x="100" y="130" width="35" height="55" rx="4" fill="#E8F0F8"/>
+      <rect x="102" y="135" width="31" height="30" rx="2" fill="#4A8AB8" opacity=".7"/>
+      <rect x="106" y="168" width="23" height="12" rx="2" fill="#E8F0F8"/>
+      <!-- 化妆品 -->
+      <ellipse cx="180" cy="145" rx="18" ry="28" fill="#F8E8F0"/>
+      <ellipse cx="180" cy="120" rx="8" ry="5" fill="#D4A0C0"/>
+      <rect x="172" y="138" width="16" height="15" rx="1" fill="#E8C0D8"/>
+      <!-- 电器 -->
+      <rect x="310" y="140" width="70" height="50" rx="5" fill="#2A2A2A"/>
+      <rect x="318" y="148" width="54" height="32" rx="2" fill="#1A3A5A"/>
+      <rect x="342" y="152" width="20" height="20" rx="10" fill="#3A6A9A" opacity=".8"/>
+      <!-- 飞机 -->
+      <g transform="translate(380,60) rotate(30)" opacity=".4">
+        <path d="M0,0 L30,-8 L35,0 L30,8 L0,0Z" fill="white"/>
+        <path d="M8,-3 L-5,-15 L-2,-15 L12,-3Z" fill="white" opacity=".7"/>
+        <path d="M8,3 L-5,15 L-2,15 L12,3Z" fill="white" opacity=".7"/>
+      </g>
+      <!-- 虚线路径 -->
+      <path d="M380,80 Q420,200 350,350" stroke="rgba(255,255,255,.15)" stroke-width="1.5" stroke-dasharray="6,4" fill="none"/>
+      <!-- 标注 -->
+      <text x="240" y="430" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="rgba(255,255,255,.4)">替换为真实包裹/商品照片</text>
+    </svg>
+  </div>
+</div>
+
+<!-- 品类 -->
+<section id="cats">
+  <div class="container">
+    <div class="sec-label">Categories · 代购品类</div>
+    <h2 class="sec-title">什么都能买</h2>
+    <p class="sec-desc">日本全品类均可代购，以下为热门类目，没有列出的直接问我们。</p>
+    <div class="cats-grid">
+      <div class="cat-card"><div class="cat-icon">💊</div><div class="cat-name">药妆护肤</div><div class="cat-note">松本清/唐吉诃德</div></div>
+      <div class="cat-card"><div class="cat-icon">👜</div><div class="cat-name">奢侈品牌</div><div class="cat-note">LV/Chanel/Gucci</div></div>
+      <div class="cat-card"><div class="cat-icon">📱</div><div class="cat-name">数码家电</div><div class="cat-note">Sony/Panasonic</div></div>
+      <div class="cat-card"><div class="cat-icon">👗</div><div class="cat-name">服装鞋包</div><div class="cat-note">ユニクロ/GU等</div></div>
+      <div class="cat-card"><div class="cat-icon">🍜</div><div class="cat-name">食品零食</div><div class="cat-note">限定款/伴手礼</div></div>
+      <div class="cat-card"><div class="cat-icon">🧸</div><div class="cat-name">玩具杂货</div><div class="cat-note">迪士尼/限定扭蛋</div></div>
+      <div class="cat-card"><div class="cat-icon">🏠</div><div class="cat-name">生活好物</div><div class="cat-note">无印/コクヨ</div></div>
+      <div class="cat-card"><div class="cat-icon">📦</div><div class="cat-name">其他品类</div><div class="cat-note">只要日本有，都能买</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 服务 -->
+<section id="services">
+  <div class="container">
+    <div class="sec-label">Services · 服务与收费</div>
+    <h2 class="sec-title">收费透明，没有套路</h2>
+    <p class="sec-desc">代购费按商品价格比例收取，转运按重量计费，所有费用下单前明确告知。</p>
+    <div class="svc-grid">
+      <div class="svc-card">
+        <div class="svc-ico">🛍️</div>
+        <div class="svc-name">全程代购</div>
+        <p class="svc-desc">您提供链接或商品名，我们去门店/网站购买，拍照确认后发货。适合不在日本的客户。</p>
+        <div class="svc-price">商品价 × 8% <small>服务费起</small></div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-ico">📬</div>
+        <div class="svc-name">自购转运</div>
+        <p class="svc-desc">您在日本购物网站自己下单，寄到我们仓库，我们帮您打包、清关、直邮国内。</p>
+        <div class="svc-price">¥800 <small>起/kg（EMS）</small></div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-ico">📦</div>
+        <div class="svc-name">集运拼包</div>
+        <p class="svc-desc">多个订单集中打包，省运费。满5kg打包费减半，适合大量采购的客户。</p>
+        <div class="svc-price">¥600 <small>起/kg（集运）</small></div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-ico">🏪</div>
+        <div class="svc-name">门店代购</div>
+        <p class="svc-desc">松本清、唐吉诃德、BIC CAMERA等门店限定商品，线下排队代购，免运费到仓库。</p>
+        <div class="svc-price">商品价 × 10% <small>含排队费</small></div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-ico">💎</div>
+        <div class="svc-name">奢侈品代购</div>
+        <p class="svc-desc">LV/Chanel/Gucci等品牌专柜代购，日本价格比国内便宜20–40%。提前预约，按需购买。</p>
+        <div class="svc-price">商品价 × 5% <small>大件优惠</small></div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-ico">⚡</div>
+        <div class="svc-name">急单加急</div>
+        <p class="svc-desc">当天购买当天发出，DHL/FedEx国际快递，最快3–5天到国内，送礼急件首选。</p>
+        <div class="svc-price">¥1,500 <small>起/kg（急单）</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 流程 -->
+<section id="process">
+  <div class="container">
+    <div class="sec-label">Flow · 下单流程</div>
+    <h2 class="sec-title">5步搞定，放心等收货</h2>
+    <p class="sec-desc">全程微信跟进，有照片有记录，不让你蒙在鼓里。</p>
+    <div class="proc-grid">
+      <div class="pstep"><div class="pstep-dot">1</div><div class="pstep-title">发需求</div><p class="pstep-desc">微信发商品链接或图片，说明数量和要求</p></div>
+      <div class="pstep"><div class="pstep-dot">2</div><div class="pstep-title">确认报价</div><p class="pstep-desc">商品价+服务费+运费一次报清，确认后付款</p></div>
+      <div class="pstep"><div class="pstep-dot">3</div><div class="pstep-title">购买拍照</div><p class="pstep-desc">购买后拍商品照片发给您确认，正品保证</p></div>
+      <div class="pstep"><div class="pstep-dot">4</div><div class="pstep-title">打包发货</div><p class="pstep-desc">专业打包防损，发出后提供单号实时追踪</p></div>
+      <div class="pstep"><div class="pstep-dot">5</div><div class="pstep-title">签收确认</div><p class="pstep-desc">收到确认完好，有问题随时联系，售后保障</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 评价 -->
+<section id="reviews">
+  <div class="container">
+    <div class="sec-label">Reviews · 客户评价</div>
+    <h2 class="sec-title">他们都买到了</h2>
+    <div class="rv-grid">
+      <div class="rv-card"><div class="rv-stars">★★★★★</div><p class="rv-text">松本清的药妆买了好多，比自己去日本旅游还便宜，关键是不用抢不用排队，全程发图确认超放心。</p><div class="rv-author">小雨 · 上海</div><div class="rv-detail">药妆代购 · 2024.11</div></div>
+      <div class="rv-card"><div class="rv-stars">★★★★★</div><p class="rv-text">LV包包在日本买省了快一万，服务费才5%，加起来还是比国内便宜很多。发货包装也很好，完全没有损坏。</p><div class="rv-author">阿美 · 北京</div><div class="rv-detail">奢侈品代购 · 2024.10</div></div>
+      <div class="rv-card"><div class="rv-stars">★★★★★</div><p class="rv-text">自己在乐天下单寄到仓库，集运打包发过来，运费比直邮省了一半多，而且打包特别结实，电器完好无损。</p><div class="rv-author">老王 · 深圳</div><div class="rv-detail">集运转运 · 2024.09</div></div>
+      <div class="rv-card"><div class="rv-stars">★★★★★</div><p class="rv-text">给妈妈买母亲节礼物，急单3天就到了，DHL真的快。东西买得也对，发图确认这个设计真的贴心。</p><div class="rv-author">小磊 · 广州</div><div class="rv-detail">急单代购 · 2024.05</div></div>
+      <div class="rv-card"><div class="rv-stars">★★★★★</div><p class="rv-text">迪士尼限定款很难抢，委托他们代购，当天开园就买到了，快递也快，朋友看了都问是哪里买的。</p><div class="rv-author">小颖 · 杭州</div><div class="rv-detail">限定代购 · 2024.08</div></div>
+      <div class="rv-card"><div class="rv-stars">★★★★☆</div><p class="rv-text">整体很好，价格实惠，东西是正品。唯一就是海关有时候慢一点，不过快递提前告知了这个情况，心里有底。</p><div class="rv-author">晓楠 · 成都</div><div class="rv-detail">电器代购 · 2024.12</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="sec-label">FAQ · 常见问题</div>
+    <h2 class="sec-title">买前看看</h2>
+    <div class="faq-list">
+      <div class="faq-item"><div class="faq-q">正品保证吗？怎么证明？<span class="faq-ico">＋</span></div><div class="faq-a">全部从日本正规渠道（门店/官网/授权平台）购买，购买时拍摄门店环境+商品+小票全程录像，发货前拍详细照片发给您确认。奢侈品附正规购物小票。</div></div>
+      <div class="faq-item"><div class="faq-q">关税怎么算？谁来承担？<span class="faq-ico">＋</span></div><div class="faq-a">个人自用商品入境有免税额度（一般¥5000人民币以内），超出部分按规定缴纳关税。关税由买家承担，我们会协助申报，尽量合规申报降低税率，但不能保证100%免税。</div></div>
+      <div class="faq-item"><div class="faq-q">到货时间多久？<span class="faq-ico">＋</span></div><div class="faq-a">EMS标准：购买后2–3天发货，7–14天到国内。DHL/FedEx急单：当天发货，3–5天到。实际时间受海关和节假日影响，会有±3天波动。</div></div>
+      <div class="faq-item"><div class="faq-q">收到商品损坏怎么办？<span class="faq-ico">＋</span></div><div class="faq-a">收货时请先拍视频再开箱。若有损坏，第一时间联系我们，提供照片，我们协助向快递公司索赔并补发/退款处理。</div></div>
+      <div class="faq-item"><div class="faq-q">可以代购限量/限定款吗？<span class="faq-ico">＋</span></div><div class="faq-a">可以，但需要提前预约排期。热门限定款我们会提前安排人员，建议提前1–2周联系。不保证一定能购到，成功购买后再收费。</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="container">
+    <div class="cta-inner">
+      <h2 class="cta-title">想买什么，发过来</h2>
+      <p class="cta-sub">发商品链接或图片，5分钟报价，确认后我们去买。<br>不确定能不能买？先问，问了不买也没关系。</p>
+      <div class="cta-btns">
+        <a href="weixin://dl/business" class="cta-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="12" r="1"/><circle cx="15" cy="12" r="1"/><path d="M12 2C6.48 2 2 6.02 2 11c0 2.76 1.28 5.23 3.3 6.94L4 22l4.36-1.59A10.66 10.66 0 0 0 12 21c5.52 0 10-4.02 10-9S17.52 2 12 2z"/></svg>
+          微信：SODATSU_JP
+        </a>
+        <a href="https://line.me/ti/p/XXXXXXXX" class="cta-btn outline">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          LINE 咨询
+        </a>
+        <a href="mailto:info@sodatsu-jp.com" class="cta-btn outline">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          发邮件
+        </a>
+      </div>
+      <p class="cta-note">每日 9:00–22:00 · 微信随时可发消息 · 通常1小时内回复</p>
+    </div>
+  </div>
+</section>
+
+<div style="background:#1A1A1A;border-top:1px solid #2A2A2A;border-bottom:1px solid #2A2A2A;padding:1.1rem 2rem;display:flex;align-items:center;justify-content:center;gap:1.5rem;flex-wrap:wrap;">
+  <p style="font-size:0.84rem;color:#888;margin:0;">🏗️ <strong style="color:#E8632A;">这个页面由墨金建站团队制作</strong> ——「帮东京华人小商家整理线上门面，当天上线，手机端优先」</p>
+  <a href="https://abm-mj.pages.dev" target="_blank" style="background:#E8632A;color:white;padding:0.45rem 1.2rem;border-radius:3px;font-size:0.82rem;font-weight:700;text-decoration:none;white-space:nowrap;flex-shrink:0;">了解建站服务 →</a>
+</div>
+
+<footer>
+  <p><strong>速递日本 · SODATSU</strong> — 东京华人代购转运</p>
+  <p style="margin-top:.4rem">© 2025 速递日本 · 东京代购转运 · 全品类正品直邮 · <a href="https://abm-mj.pages.dev" target="_blank">网站：墨金建站</a></p>
+</footer>
+
+<script>
+document.querySelectorAll('.faq-item').forEach(item=>{
+  item.addEventListener('click',()=>{
+    const o=item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+    if(!o)item.classList.add('open');
+  });
+});
+const obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting){x.target.style.opacity='1';x.target.style.transform='translateY(0)'}})},{threshold:.08});
+document.querySelectorAll('.cat-card,.svc-card,.rv-card,.pstep').forEach(el=>{
+  el.style.cssText+='opacity:0;transform:translateY(16px);transition:opacity .5s,transform .5s';
+  obs.observe(el);
+});
+</script>
+</body>
+</html>

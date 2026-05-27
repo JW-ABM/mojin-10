@@ -1,0 +1,1253 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>东京民宿日租 | 新宿·浅草·涩谷 华人民宿 | 和宿Tokyo</title>
+<meta name="description" content="东京华人经营民宿，覆盖新宿、浅草、涩谷等核心区域。独立整租/按间出租，微信/LINE直接联系，中文沟通，价格透明，含交通攻略与周边介绍。">
+<meta name="keywords" content="东京民宿,日本民宿,东京日租,新宿民宿,浅草民宿,东京短租,华人民宿,东京旅游住宿">
+
+<meta property="og:title" content="东京民宿 · 和宿Tokyo | 华人经营 中文预订">
+<meta property="og:description" content="东京核心区华人民宿，中文沟通，微信/LINE直订，价格比平台低。含WiFi/早餐/行李寄存服务。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LodgingBusiness",
+  "name": "和宿Tokyo",
+  "description": "东京华人经营民宿，中文服务",
+  "areaServed": {"@type": "City","name": "Tokyo","addressCountry": "JP"},
+  "availableLanguage": ["Chinese","Japanese","English"],
+  "priceRange": "¥¥",
+  "amenityFeature": ["WiFi","空调","洗衣机","厨房","行李寄存"],
+  "contactPoint": {"@type": "ContactPoint","contactType": "reservations","availableLanguage": "Chinese"}
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  --sand:    #F2EBE0;
+  --sand-d:  #E0D4C4;
+  --sand-l:  #FAF7F2;
+  --matcha:  #6B8C6E;
+  --matcha-l:#EAF0EA;
+  --matcha-d:#4A6A4D;
+  --wood:    #8B6B45;
+  --wood-l:  #F5EDE0;
+  --ink:     #1C1C1C;
+  --ink-m:   #3A3530;
+  --muted:   #8A8070;
+  --border:  #DDD0C0;
+  --white:   #FFFDF9;
+  --red:     #C84040;
+}
+
+html{scroll-behavior:smooth}
+body{
+  font-family:'Noto Sans SC',sans-serif;
+  background:var(--sand-l);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:15px;
+}
+
+/* ── 和纸纹理背景 ── */
+body::before{
+  content:'';position:fixed;inset:0;
+  background-image:
+    repeating-linear-gradient(0deg,transparent,transparent 40px,rgba(0,0,0,0.012) 40px,rgba(0,0,0,0.012) 41px),
+    repeating-linear-gradient(90deg,transparent,transparent 40px,rgba(0,0,0,0.008) 40px,rgba(0,0,0,0.008) 41px);
+  pointer-events:none;z-index:0;
+}
+
+/* ── NAV ── */
+nav{
+  position:sticky;top:0;z-index:100;
+  background:rgba(242,235,224,0.95);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--border);
+  padding:0 2rem;
+  display:flex;align-items:center;justify-content:space-between;
+  height:58px;
+}
+.logo{display:flex;align-items:center;gap:0.7rem}
+.logo-mark{
+  width:36px;height:36px;
+  background:var(--matcha);border-radius:4px;
+  display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;
+}
+.logo-mark svg{width:20px;height:20px}
+.logo-jp{
+  font-family:'Shippori Mincho',serif;
+  font-size:1.2rem;color:var(--ink);letter-spacing:0.06em;
+  line-height:1;
+}
+.logo-en{font-size:0.62rem;color:var(--muted);letter-spacing:0.16em;display:block;margin-top:2px}
+.nav-links{display:flex;gap:1.8rem;list-style:none}
+.nav-links a{font-size:0.8rem;color:var(--muted);text-decoration:none;transition:color 0.2s;letter-spacing:0.04em}
+.nav-links a:hover{color:var(--matcha)}
+.nav-book{
+  background:var(--matcha);color:white;
+  padding:0.42rem 1.3rem;border-radius:3px;
+  font-size:0.8rem;font-weight:700;text-decoration:none;
+  letter-spacing:0.06em;transition:all 0.2s;
+}
+.nav-book:hover{background:var(--matcha-d)}
+
+/* ── HERO ── */
+.hero{
+  position:relative;z-index:1;
+  min-height:94vh;
+  display:grid;grid-template-columns:1.1fr 1fr;
+  overflow:hidden;
+}
+.hero-img-wrap{
+  position:relative;overflow:hidden;
+  background:var(--sand-d);
+}
+/* 主图——日式房间场景 */
+.hero-img-wrap svg{width:100%;height:100%;display:block}
+.hero-content{
+  display:flex;flex-direction:column;justify-content:center;
+  padding:5rem 3rem 4rem 3rem;
+  background:var(--sand-l);
+  position:relative;
+}
+/* 竖排装饰字 */
+.hero-jp-deco{
+  position:absolute;top:50%;right:1.2rem;transform:translateY(-50%);
+  font-family:'Shippori Mincho',serif;
+  font-size:0.72rem;letter-spacing:0.4em;
+  color:var(--border);writing-mode:vertical-rl;
+  user-select:none;
+}
+.hero-chip{
+  display:inline-flex;align-items:center;gap:0.5rem;
+  background:var(--matcha-l);border:1px solid var(--matcha);
+  color:var(--matcha-d);font-size:0.75rem;letter-spacing:0.1em;
+  padding:0.28rem 0.9rem;border-radius:2px;
+  margin-bottom:1.6rem;font-weight:500;
+}
+h1.hero-h1{
+  font-family:'Shippori Mincho',serif;
+  font-size:clamp(1.8rem,3.5vw,2.8rem);
+  font-weight:700;color:var(--ink);
+  line-height:1.4;margin-bottom:1rem;
+  letter-spacing:0.04em;
+}
+h1.hero-h1 em{color:var(--matcha);font-style:italic;font-family:'DM Serif Display',serif}
+.hero-desc{
+  font-size:0.9rem;color:var(--muted);
+  max-width:380px;line-height:1.9;
+  margin-bottom:2rem;
+}
+.hero-perks{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:0.5rem;margin-bottom:2rem;
+}
+.perk{
+  display:flex;align-items:center;gap:0.5rem;
+  font-size:0.8rem;color:var(--ink-m);
+}
+.perk::before{content:'✓';color:var(--matcha);font-weight:700;flex-shrink:0}
+.hero-btns{display:flex;gap:0.7rem;flex-wrap:wrap}
+.btn-matcha{
+  background:var(--matcha);color:white;
+  padding:0.8rem 1.8rem;border-radius:3px;
+  font-size:0.88rem;font-weight:700;text-decoration:none;
+  transition:all 0.2s;display:inline-flex;align-items:center;gap:0.45rem;
+}
+.btn-matcha:hover{background:var(--matcha-d);transform:translateY(-2px)}
+.btn-sand{
+  background:transparent;border:1.5px solid var(--border);
+  color:var(--ink-m);
+  padding:0.8rem 1.8rem;border-radius:3px;
+  font-size:0.88rem;font-weight:500;text-decoration:none;
+  transition:all 0.2s;display:inline-flex;align-items:center;gap:0.45rem;
+}
+.btn-sand:hover{border-color:var(--matcha);color:var(--matcha)}
+
+/* ── SECTION SHARED ── */
+section{padding:5rem 2rem;position:relative;z-index:1}
+.container{max-width:1100px;margin:0 auto}
+.sec-en{font-size:0.7rem;letter-spacing:0.22em;color:var(--matcha);text-transform:uppercase;margin-bottom:0.3rem;display:block}
+.sec-title{
+  font-family:'Shippori Mincho',serif;
+  font-size:clamp(1.5rem,3vw,2rem);
+  color:var(--ink);margin-bottom:0.6rem;font-weight:700;
+}
+.sec-desc{font-size:0.88rem;color:var(--muted);max-width:520px;margin-bottom:2.8rem;line-height:1.9}
+
+/* ── ROOMS ── */
+#rooms{background:var(--white)}
+.rooms-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem}
+.room-card{
+  background:var(--sand-l);border:1px solid var(--border);
+  border-radius:4px;overflow:hidden;
+  transition:all 0.25s;
+}
+.room-card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(107,140,110,0.12)}
+.room-img{height:220px;overflow:hidden;position:relative;background:var(--sand-d)}
+.room-img svg{width:100%;height:100%;display:block;transition:transform 0.5s ease}
+.room-card:hover .room-img svg{transform:scale(1.04)}
+.room-badge{
+  position:absolute;top:12px;left:12px;
+  background:var(--matcha);color:white;
+  font-size:0.7rem;font-weight:700;letter-spacing:0.08em;
+  padding:0.25rem 0.7rem;border-radius:2px;
+}
+.room-body{padding:1.4rem}
+.room-name{font-family:'Shippori Mincho',serif;font-size:1.05rem;font-weight:700;color:var(--ink);margin-bottom:0.4rem}
+.room-desc{font-size:0.82rem;color:var(--muted);line-height:1.75;margin-bottom:1rem}
+.room-amenities{display:flex;gap:0.4rem;flex-wrap:wrap;margin-bottom:1rem}
+.amenity{
+  font-size:0.72rem;color:var(--matcha-d);
+  background:var(--matcha-l);
+  padding:0.18rem 0.55rem;border-radius:2px;
+}
+.room-footer{display:flex;justify-content:space-between;align-items:flex-end;padding-top:1rem;border-top:1px solid var(--border)}
+.room-price{
+  font-family:'Shippori Mincho',serif;
+  font-size:1.5rem;font-weight:700;color:var(--matcha);
+}
+.room-price small{font-family:'Noto Sans SC',sans-serif;font-size:0.74rem;color:var(--muted);font-weight:400}
+.room-book{
+  background:var(--matcha);color:white;
+  padding:0.45rem 1rem;border-radius:3px;
+  font-size:0.78rem;font-weight:700;text-decoration:none;
+  transition:background 0.2s;
+}
+.room-book:hover{background:var(--matcha-d)}
+
+/* ── GALLERY ── */
+#gallery{background:var(--sand)}
+.gallery-mosaic{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  grid-auto-rows:180px;
+  gap:4px;
+}
+.gm-item{overflow:hidden;position:relative;cursor:pointer;background:var(--sand-d)}
+.gm-item.tall{grid-row:span 2}
+.gm-item.wide{grid-column:span 2}
+.gm-item svg{width:100%;height:100%;display:block;transition:transform 0.5s ease}
+.gm-item:hover svg{transform:scale(1.06)}
+.gm-label{
+  position:absolute;bottom:0;left:0;right:0;
+  background:linear-gradient(transparent,rgba(28,28,28,0.6));
+  color:white;font-size:0.75rem;
+  padding:1.5rem 0.8rem 0.6rem;
+  opacity:0;transition:opacity 0.3s;
+}
+.gm-item:hover .gm-label{opacity:1}
+
+/* ── WHY ── */
+#why{background:var(--white)}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem}
+.why-card{
+  padding:1.8rem;border:1px solid var(--border);
+  background:var(--sand-l);border-radius:4px;
+  transition:border-color 0.2s;
+}
+.why-card:hover{border-color:var(--matcha)}
+.why-ico{
+  width:48px;height:48px;background:var(--matcha-l);
+  border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-size:1.4rem;margin-bottom:1rem;
+}
+.why-title{font-family:'Shippori Mincho',serif;font-size:1rem;font-weight:700;color:var(--ink);margin-bottom:0.4rem}
+.why-desc{font-size:0.82rem;color:var(--muted);line-height:1.8}
+
+/* ── TRANSPORT ── */
+#transport{background:var(--matcha-l)}
+.transport-layout{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
+.transport-map{
+  border:1px solid var(--border);background:var(--white);
+  border-radius:4px;overflow:hidden;
+}
+.transport-map svg{width:100%;display:block}
+.route-list{display:flex;flex-direction:column;gap:0.8rem}
+.route-item{
+  background:var(--white);border:1px solid var(--border);
+  border-radius:4px;padding:1rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;
+  transition:border-color 0.2s;
+}
+.route-item:hover{border-color:var(--matcha)}
+.route-icon{
+  width:40px;height:40px;border-radius:50%;
+  background:var(--matcha);color:white;
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.1rem;flex-shrink:0;
+}
+.route-info{}
+.route-name{font-size:0.88rem;font-weight:700;color:var(--ink);margin-bottom:0.15rem}
+.route-detail{font-size:0.76rem;color:var(--muted)}
+.nearby-title{font-family:'Shippori Mincho',serif;font-size:1rem;font-weight:700;color:var(--ink);margin-top:1.5rem;margin-bottom:0.8rem}
+.nearby-tags{display:flex;flex-wrap:wrap;gap:0.5rem}
+.nearby-tag{
+  background:var(--white);border:1px solid var(--border);
+  font-size:0.78rem;color:var(--ink-m);
+  padding:0.28rem 0.8rem;border-radius:2px;
+}
+
+/* ── REVIEWS ── */
+#reviews{background:var(--sand-l)}
+.rv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.rv-card{
+  background:var(--white);border:1px solid var(--border);
+  border-radius:4px;padding:1.6rem;position:relative;
+}
+.rv-card::before{
+  content:'「';
+  font-family:'Shippori Mincho',serif;
+  font-size:4.5rem;line-height:1;
+  color:var(--matcha-l);
+  position:absolute;top:-8px;left:12px;
+}
+.rv-stars{color:#C8903A;font-size:0.88rem;letter-spacing:0.08em;margin-bottom:0.8rem;margin-top:0.6rem}
+.rv-text{font-size:0.87rem;color:var(--ink-m);line-height:1.85;margin-bottom:1rem}
+.rv-author{font-size:0.8rem;font-weight:700;color:var(--matcha-d)}
+.rv-detail{font-size:0.73rem;color:var(--muted)}
+
+/* ── FAQ ── */
+#faq{background:var(--sand)}
+.faq-wrap{max-width:780px;display:flex;flex-direction:column;gap:0.8rem}
+.faq-item{
+  background:var(--white);border:1px solid var(--border);
+  border-radius:4px;cursor:pointer;transition:border-color 0.2s;
+}
+.faq-item:hover,.faq-item.open{border-color:var(--matcha)}
+.faq-q{
+  padding:1rem 1.2rem;font-size:0.9rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:0.5rem;
+  user-select:none;
+}
+.faq-ico{
+  width:24px;height:24px;border-radius:50%;
+  background:var(--matcha-l);color:var(--matcha);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1rem;flex-shrink:0;transition:all 0.25s;
+  line-height:1;
+}
+.faq-item.open .faq-ico{background:var(--matcha);color:white;transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem 1rem;font-size:0.84rem;color:var(--muted);line-height:1.85;display:none}
+.faq-item.open .faq-a{display:block}
+
+/* ── CTA ── */
+#cta{
+  background:var(--ink);position:relative;overflow:hidden;
+}
+#cta::before{
+  content:'';position:absolute;
+  width:600px;height:600px;border-radius:50%;
+  background:radial-gradient(circle,rgba(107,140,110,0.12),transparent);
+  top:-100px;right:-100px;
+}
+.cta-inner{max-width:700px;margin:0 auto;text-align:center;position:relative;z-index:1}
+.cta-title{
+  font-family:'Shippori Mincho',serif;
+  font-size:clamp(1.6rem,3.5vw,2.4rem);
+  font-weight:700;color:white;margin-bottom:0.8rem;
+}
+.cta-sub{color:rgba(255,255,255,0.6);font-size:0.9rem;margin-bottom:2.5rem;line-height:1.85}
+.cta-btns{display:flex;justify-content:center;gap:0.8rem;flex-wrap:wrap;margin-bottom:1rem}
+.cta-btn{
+  background:var(--matcha);color:white;
+  padding:0.9rem 2rem;border-radius:3px;
+  font-size:0.9rem;font-weight:700;text-decoration:none;
+  display:inline-flex;align-items:center;gap:0.5rem;
+  transition:all 0.2s;
+}
+.cta-btn:hover{background:var(--matcha-d);transform:translateY(-2px)}
+.cta-btn.outline{background:transparent;border:1px solid rgba(255,255,255,0.3);color:white}
+.cta-btn.outline:hover{border-color:var(--matcha);background:rgba(107,140,110,0.15)}
+.cta-note{font-size:0.76rem;color:rgba(255,255,255,0.4);margin-top:0.5rem}
+
+/* ── 建站 CTA ── */
+.build-banner{
+  background:var(--wood-l);
+  border-top:1px solid var(--border);
+  border-bottom:1px solid var(--border);
+  padding:1.2rem 2rem;
+  display:flex;align-items:center;justify-content:center;
+  gap:1.5rem;flex-wrap:wrap;
+  position:relative;z-index:1;
+}
+.build-text{font-size:0.85rem;color:var(--ink-m)}
+.build-text strong{color:var(--wood)}
+.build-btn{
+  background:var(--wood);color:white;
+  padding:0.5rem 1.3rem;border-radius:3px;
+  font-size:0.82rem;font-weight:700;text-decoration:none;
+  transition:all 0.2s;white-space:nowrap;
+}
+.build-btn:hover{background:#704;transform:translateY(-1px)}
+
+/* ── FOOTER ── */
+footer{
+  background:var(--ink-m);color:rgba(255,255,255,0.4);
+  text-align:center;padding:2rem 1.5rem;font-size:0.8rem;
+  position:relative;z-index:1;
+}
+footer strong{color:rgba(255,255,255,0.75)}
+footer a{color:rgba(255,255,255,0.5);text-decoration:none}
+footer a:hover{color:var(--matcha)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:768px){
+  .hero{grid-template-columns:1fr}
+  .hero-img-wrap{height:300px}
+  .hero-content{padding:2.5rem 1.5rem}
+  .hero-jp-deco{display:none}
+  .transport-layout{grid-template-columns:1fr}
+  .gallery-mosaic{grid-template-columns:1fr 1fr;grid-auto-rows:150px}
+  .nav-links{display:none}
+  section{padding:3.5rem 1.5rem}
+  .build-banner{flex-direction:column;text-align:center;gap:0.8rem}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">
+    <div class="logo-mark">
+      <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M10 2L2 8v10h6v-5h4v5h6V8L10 2z" fill="white" opacity="0.9"/>
+      </svg>
+    </div>
+    <div>
+      <div class="logo-jp">和宿 Tokyo</div>
+      <span class="logo-en">WASYUKU · 东京华人民宿</span>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#rooms">房型</a></li>
+    <li><a href="#gallery">房间图片</a></li>
+    <li><a href="#why">为什么选我们</a></li>
+    <li><a href="#transport">交通</a></li>
+    <li><a href="#reviews">评价</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <a href="#cta" class="nav-book">直接预订</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <!-- 左侧：日式房间主图 -->
+  <div class="hero-img-wrap">
+    <svg viewBox="0 0 640 800" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="roomLight" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#F5EDD8"/>
+          <stop offset="100%" stop-color="#D4C4A8"/>
+        </linearGradient>
+        <linearGradient id="woodFloor" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#C4955A"/>
+          <stop offset="100%" stop-color="#A87840"/>
+        </linearGradient>
+        <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#C8DFF0"/>
+          <stop offset="100%" stop-color="#E8F4F8"/>
+        </linearGradient>
+        <filter id="softShadow">
+          <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#0008"/>
+        </filter>
+      </defs>
+
+      <!-- 天空/窗外景色 -->
+      <rect width="640" height="800" fill="url(#roomLight)"/>
+
+      <!-- 榻榻米地板 -->
+      <rect x="0" y="560" width="640" height="240" fill="#C4A870"/>
+      <!-- 榻榻米纹理 -->
+      <g stroke="#B09858" stroke-width="1" opacity="0.5">
+        <line x1="0" y1="580" x2="640" y2="580"/>
+        <line x1="0" y1="620" x2="640" y2="620"/>
+        <line x1="0" y1="660" x2="640" y2="660"/>
+        <line x1="0" y1="700" x2="640" y2="700"/>
+        <line x1="0" y1="740" x2="640" y2="740"/>
+        <line x1="160" y1="560" x2="160" y2="800"/>
+        <line x1="320" y1="560" x2="320" y2="800"/>
+        <line x1="480" y1="560" x2="480" y2="800"/>
+      </g>
+
+      <!-- 拉门（障子）背景 -->
+      <rect x="0" y="0" width="640" height="560" fill="#E8E0D0"/>
+
+      <!-- 左侧拉门 -->
+      <rect x="0" y="0" width="210" height="560" fill="#F0E8D8"/>
+      <rect x="0" y="0" width="210" height="560" fill="none" stroke="#C0B090" stroke-width="2"/>
+      <!-- 格子纹 -->
+      <g stroke="#D8CEB8" stroke-width="1" opacity="0.7">
+        <line x1="0" y1="70" x2="210" y2="70"/>
+        <line x1="0" y1="140" x2="210" y2="140"/>
+        <line x1="0" y1="210" x2="210" y2="210"/>
+        <line x1="0" y1="280" x2="210" y2="280"/>
+        <line x1="0" y1="350" x2="210" y2="350"/>
+        <line x1="0" y1="420" x2="210" y2="420"/>
+        <line x1="0" y1="490" x2="210" y2="490"/>
+        <line x1="70" y1="0" x2="70" y2="560"/>
+        <line x1="140" y1="0" x2="140" y2="560"/>
+      </g>
+
+      <!-- 中间窗景 -->
+      <rect x="210" y="0" width="230" height="560" fill="url(#skyGrad)"/>
+      <!-- 富士山轮廓（窗外） -->
+      <polygon points="210,420 295,220 380,420" fill="#D0D8E0" opacity="0.7"/>
+      <polygon points="250,420 295,255 340,420" fill="#E0E8F0" opacity="0.8"/>
+      <!-- 雪帽 -->
+      <polygon points="275,255 295,220 315,255 295,262Z" fill="white" opacity="0.9"/>
+      <!-- 云 -->
+      <ellipse cx="250" cy="120" rx="40" ry="18" fill="white" opacity="0.6"/>
+      <ellipse cx="290" cy="112" rx="28" ry="14" fill="white" opacity="0.5"/>
+      <ellipse cx="340" cy="140" rx="35" ry="16" fill="white" opacity="0.55"/>
+      <!-- 树 -->
+      <rect x="220" y="400" width="6" height="60" fill="#8B7050"/>
+      <ellipse cx="223" cy="390" rx="14" ry="20" fill="#5A7A50" opacity="0.8"/>
+      <rect x="355" y="410" width="5" height="50" fill="#8B7050"/>
+      <ellipse cx="357" cy="402" rx="12" ry="18" fill="#5A7A50" opacity="0.8"/>
+
+      <!-- 右侧拉门 -->
+      <rect x="440" y="0" width="200" height="560" fill="#F0E8D8"/>
+      <rect x="440" y="0" width="200" height="560" fill="none" stroke="#C0B090" stroke-width="2"/>
+      <g stroke="#D8CEB8" stroke-width="1" opacity="0.7">
+        <line x1="440" y1="70" x2="640" y2="70"/>
+        <line x1="440" y1="140" x2="640" y2="140"/>
+        <line x1="440" y1="210" x2="640" y2="210"/>
+        <line x1="440" y1="280" x2="640" y2="280"/>
+        <line x1="440" y1="350" x2="640" y2="350"/>
+        <line x1="440" y1="420" x2="640" y2="420"/>
+        <line x1="440" y1="490" x2="640" y2="490"/>
+        <line x1="510" y1="0" x2="510" y2="560"/>
+        <line x1="580" y1="0" x2="580" y2="560"/>
+      </g>
+
+      <!-- 低床（和式床） -->
+      <rect x="100" y="480" width="340" height="100" rx="4" fill="#F5F0E8" filter="url(#softShadow)"/>
+      <rect x="100" y="480" width="340" height="100" rx="4" fill="#EDE8DE"/>
+      <!-- 床单/被子 -->
+      <rect x="108" y="488" width="324" height="84" rx="3" fill="#FAFAF5"/>
+      <rect x="108" y="488" width="324" height="20" rx="2" fill="#E0D8CC"/>
+      <!-- 枕头 -->
+      <rect x="120" y="492" width="80" height="18" rx="4" fill="#F5F0E8"/>
+      <rect x="240" y="492" width="80" height="18" rx="4" fill="#F5F0E8"/>
+      <!-- 床腿 -->
+      <rect x="105" y="575" width="12" height="10" rx="2" fill="#A08060"/>
+      <rect x="420" y="575" width="12" height="10" rx="2" fill="#A08060"/>
+
+      <!-- 低矮茶几 -->
+      <rect x="480" y="520" width="120" height="55" rx="4" fill="#B8905A" opacity="0.9"/>
+      <rect x="484" y="524" width="112" height="47" rx="3" fill="#C8A068"/>
+      <!-- 茶杯 -->
+      <ellipse cx="510" cy="530" rx="10" ry="6" fill="#4A6A4D" opacity="0.8"/>
+      <ellipse cx="536" cy="530" rx="10" ry="6" fill="#4A6A4D" opacity="0.8"/>
+      <!-- 茶壶 -->
+      <ellipse cx="565" cy="527" rx="16" ry="12" fill="#3A3A3A" opacity="0.7"/>
+      <path d="M565,515 Q572,508 575,515" stroke="#3A3A3A" stroke-width="2" fill="none" opacity="0.7"/>
+
+      <!-- 植物盆栽 -->
+      <rect x="45" y="510" width="28" height="35" rx="3" fill="#8B7050"/>
+      <rect x="38" y="507" width="42" height="8" rx="2" fill="#7A6040"/>
+      <!-- 竹子 -->
+      <rect x="54" y="440" width="5" height="70" fill="#5A8040" opacity="0.8"/>
+      <rect x="62" y="450" width="4" height="60" fill="#4A7030" opacity="0.8"/>
+      <rect x="47" y="445" width="4" height="65" fill="#6A9050" opacity="0.8"/>
+      <ellipse cx="54" cy="440" rx="10" ry="6" fill="#4A7030" opacity="0.5"/>
+
+      <!-- 日式台灯 -->
+      <rect x="78" y="490" width="4" height="30" fill="#C0A870"/>
+      <ellipse cx="80" cy="490" rx="18" ry="22" fill="#F5E8C0" opacity="0.85" stroke="#D4C090" stroke-width="1"/>
+      <!-- 灯光晕 -->
+      <ellipse cx="80" cy="490" rx="28" ry="32" fill="#FFF8D0" opacity="0.15"/>
+
+      <!-- 右上角建站提示 -->
+      <rect x="440" y="10" width="190" height="36" rx="4" fill="rgba(107,140,110,0.85)"/>
+      <text x="535" y="32" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="white">替换为真实房间照片</text>
+
+      <!-- 底部渐变 -->
+      <defs>
+        <linearGradient id="bottomFade" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="transparent"/>
+          <stop offset="100%" stop-color="rgba(210,195,168,0.3)"/>
+        </linearGradient>
+      </defs>
+      <rect width="640" height="800" fill="url(#bottomFade)"/>
+    </svg>
+  </div>
+
+  <!-- 右侧文字 -->
+  <div class="hero-content">
+    <div class="hero-jp-deco">東京和宿・華人民宿・中文預訂</div>
+    <div class="hero-chip">✦ 东京核心区 · 华人经营 · 中文直订</div>
+    <h1 class="hero-h1">
+      住进东京<br>
+      <em>真实的</em>日常
+    </h1>
+    <p class="hero-desc">不是酒店，是家。华人房东，中文沟通，微信/LINE直订比平台更便宜。含WiFi、厨房、洗衣机，像本地人一样生活在东京。</p>
+    <div class="hero-perks">
+      <div class="perk">中文沟通，无语言障碍</div>
+      <div class="perk">比平台价格低10–20%</div>
+      <div class="perk">整租/按间，灵活选择</div>
+      <div class="perk">含WiFi / 厨房 / 洗衣</div>
+      <div class="perk">行李提前寄存</div>
+      <div class="perk">交通攻略免费提供</div>
+    </div>
+    <div class="hero-btns">
+      <a href="#cta" class="btn-matcha">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        微信/LINE 直接预订
+      </a>
+      <a href="#rooms" class="btn-sand">查看房型 →</a>
+    </div>
+  </div>
+</div>
+
+<!-- ROOMS -->
+<section id="rooms">
+  <div class="container">
+    <span class="sec-en">Rooms · 房型介绍</span>
+    <h2 class="sec-title">选一个适合你的</h2>
+    <p class="sec-desc">每个房型都有完整的生活设施，短住长住均欢迎。</p>
+    <div class="rooms-grid">
+
+      <!-- 房型1 -->
+      <div class="room-card">
+        <div class="room-img">
+          <svg viewBox="0 0 340 220" xmlns="http://www.w3.org/2000/svg">
+            <rect width="340" height="220" fill="#E8DFC8"/>
+            <!-- 地板 -->
+            <rect x="0" y="150" width="340" height="70" fill="#C4955A"/>
+            <g stroke="#B08848" stroke-width="0.7" opacity="0.5">
+              <line x1="0" y1="170" x2="340" y2="170"/><line x1="0" y1="190" x2="340" y2="190"/>
+              <line x1="85" y1="150" x2="85" y2="220"/><line x1="170" y1="150" x2="170" y2="220"/><line x1="255" y1="150" x2="255" y2="220"/>
+            </g>
+            <!-- 墙 -->
+            <rect x="0" y="0" width="340" height="150" fill="#F0E8D8"/>
+            <!-- 窗 -->
+            <rect x="220" y="20" width="100" height="80" rx="3" fill="#C8E0F0" opacity="0.8"/>
+            <rect x="220" y="20" width="100" height="80" rx="3" fill="none" stroke="#A8C8E0" stroke-width="1.5"/>
+            <line x1="270" y1="20" x2="270" y2="100" stroke="#A8C8E0" stroke-width="1"/>
+            <line x1="220" y1="60" x2="320" y2="60" stroke="#A8C8E0" stroke-width="1"/>
+            <!-- 光晕 -->
+            <ellipse cx="320" cy="20" rx="60" ry="40" fill="#FFF8D8" opacity="0.2"/>
+            <!-- 床 -->
+            <rect x="20" y="100" width="180" height="65" rx="4" fill="#EDE8DE"/>
+            <rect x="20" y="100" width="180" height="65" rx="4" fill="none" stroke="#D0C8B8" stroke-width="1"/>
+            <rect x="25" y="105" width="170" height="20" fill="#E0D8CC"/>
+            <rect x="28" y="108" width="60" height="14" rx="3" fill="#F5F0E8"/>
+            <rect x="100" y="108" width="60" height="14" rx="3" fill="#F5F0E8"/>
+            <!-- 茶几 -->
+            <rect x="210" y="128" width="70" height="36" rx="3" fill="#B8905A"/>
+            <ellipse cx="230" cy="134" rx="8" ry="5" fill="#4A6A4D" opacity="0.7"/>
+            <ellipse cx="252" cy="134" rx="8" ry="5" fill="#4A6A4D" opacity="0.7"/>
+            <!-- 榻榻米边 -->
+            <rect x="0" y="148" width="340" height="4" fill="#A89858" opacity="0.6"/>
+          </svg>
+          <div class="room-badge">整租推荐</div>
+        </div>
+        <div class="room-body">
+          <div class="room-name">和室 · 榻榻米双人间</div>
+          <p class="room-desc">正宗日式榻榻米卧室，推拉门分隔空间，窗外可见庭院绿意。含完整厨房和卫浴，适合情侣或密友同游。</p>
+          <div class="room-amenities">
+            <span class="amenity">WiFi</span><span class="amenity">厨房</span>
+            <span class="amenity">洗衣机</span><span class="amenity">空调</span><span class="amenity">榻榻米</span>
+          </div>
+          <div class="room-footer">
+            <div>
+              <div class="room-price">¥8,500 <small>/晚</small></div>
+              <div style="font-size:0.72rem;color:var(--muted);margin-top:0.1rem">2人入住 · 最低2晚</div>
+            </div>
+            <a href="#cta" class="room-book">立即询价</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 房型2 -->
+      <div class="room-card">
+        <div class="room-img">
+          <svg viewBox="0 0 340 220" xmlns="http://www.w3.org/2000/svg">
+            <rect width="340" height="220" fill="#E0EAE8"/>
+            <!-- 地板 -->
+            <rect x="0" y="150" width="340" height="70" fill="#8B7A5A"/>
+            <g stroke="#7A6848" stroke-width="0.8" opacity="0.4">
+              <line x1="0" y1="168" x2="340" y2="168"/><line x1="0" y1="188" x2="340" y2="188"/>
+              <line x1="113" y1="150" x2="113" y2="220"/><line x1="226" y1="150" x2="226" y2="220"/>
+            </g>
+            <!-- 墙 -->
+            <rect x="0" y="0" width="340" height="150" fill="#EAF0EE"/>
+            <!-- 大窗 -->
+            <rect x="80" y="10" width="180" height="110" rx="4" fill="#B8D8F0" opacity="0.75"/>
+            <rect x="80" y="10" width="180" height="110" rx="4" fill="none" stroke="#88B8D8" stroke-width="1.5"/>
+            <line x1="170" y1="10" x2="170" y2="120" stroke="#88B8D8" stroke-width="1"/>
+            <line x1="80" y1="65" x2="260" y2="65" stroke="#88B8D8" stroke-width="1"/>
+            <!-- 城市景色 -->
+            <rect x="88" y="68" width="20" height="46" rx="1" fill="#8AAAC0" opacity="0.4"/>
+            <rect x="115" y="55" width="16" height="58" rx="1" fill="#7898B0" opacity="0.4"/>
+            <rect x="138" y="72" width="12" height="42" rx="1" fill="#8AAAC0" opacity="0.35"/>
+            <rect x="176" y="60" width="18" height="54" rx="1" fill="#8AAAC0" opacity="0.4"/>
+            <rect x="202" y="75" width="14" height="39" rx="1" fill="#7898B0" opacity="0.35"/>
+            <rect x="225" y="62" width="22" height="52" rx="1" fill="#8AAAC0" opacity="0.4"/>
+            <!-- 现代床 -->
+            <rect x="15" y="110" width="200" height="55" rx="4" fill="#3A3A3A" opacity="0.8"/>
+            <rect x="15" y="110" width="200" height="55" rx="4" fill="none" stroke="#2A2A2A" stroke-width="1"/>
+            <rect x="18" y="113" width="194" height="30" fill="#4A4A4A" opacity="0.9"/>
+            <rect x="20" y="115" width="80" height="22" rx="3" fill="#F5F5F5" opacity="0.9"/>
+            <rect x="112" y="115" width="80" height="22" rx="3" fill="#F5F5F5" opacity="0.9"/>
+            <!-- 床头柜 -->
+            <rect x="225" y="120" width="50" height="42" rx="3" fill="#4A4A4A"/>
+            <ellipse cx="250" cy="128" rx="10" ry="7" fill="#F5E8C0" opacity="0.7"/>
+            <!-- 绿植 -->
+            <rect x="295" y="110" width="8" height="40" fill="#4A6A4D" opacity="0.8"/>
+            <ellipse cx="299" cy="108" rx="18" ry="14" fill="#5A7A5A" opacity="0.85"/>
+            <ellipse cx="286" cy="114" rx="12" ry="10" fill="#4A6A4D" opacity="0.7"/>
+          </svg>
+          <div class="room-badge">城景房</div>
+        </div>
+        <div class="room-body">
+          <div class="room-name">现代风 · 城景大床间</div>
+          <p class="room-desc">现代简约风格，大落地窗可俯瞰东京城市景观。适合商务出行或独自旅行，安静私密，设施齐全。</p>
+          <div class="room-amenities">
+            <span class="amenity">WiFi</span><span class="amenity">城市景观</span>
+            <span class="amenity">洗衣机</span><span class="amenity">空调</span><span class="amenity">独立卫浴</span>
+          </div>
+          <div class="room-footer">
+            <div>
+              <div class="room-price">¥7,000 <small>/晚</small></div>
+              <div style="font-size:0.72rem;color:var(--muted);margin-top:0.1rem">1–2人入住 · 最低1晚</div>
+            </div>
+            <a href="#cta" class="room-book">立即询价</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 房型3 -->
+      <div class="room-card">
+        <div class="room-img">
+          <svg viewBox="0 0 340 220" xmlns="http://www.w3.org/2000/svg">
+            <rect width="340" height="220" fill="#F0EBE0"/>
+            <!-- 地板 -->
+            <rect x="0" y="155" width="340" height="65" fill="#C4A870"/>
+            <g stroke="#B09858" stroke-width="0.7" opacity="0.5">
+              <line x1="0" y1="172" x2="340" y2="172"/><line x1="0" y1="192" x2="340" y2="192"/>
+              <line x1="85" y1="155" x2="85" y2="220"/><line x1="170" y1="155" x2="170" y2="220"/><line x1="255" y1="155" x2="255" y2="220"/>
+            </g>
+            <!-- 墙 -->
+            <rect x="0" y="0" width="340" height="155" fill="#F8F3EC"/>
+            <!-- 障子 -->
+            <rect x="0" y="0" width="120" height="155" fill="#F0E8D8"/>
+            <g stroke="#D8CEB8" stroke-width="0.8" opacity="0.6">
+              <line x1="0" y1="50" x2="120" y2="50"/><line x1="0" y1="100" x2="120" y2="100"/>
+              <line x1="40" y1="0" x2="40" y2="155"/><line x1="80" y1="0" x2="80" y2="155"/>
+            </g>
+            <!-- 多床位 -->
+            <!-- 上铺 -->
+            <rect x="135" y="20" width="160" height="50" rx="4" fill="#C8A870" opacity="0.9"/>
+            <rect x="138" y="23" width="154" height="18" fill="#F5F0E8"/>
+            <rect x="140" y="25" width="60" height="14" rx="3" fill="#FAFAF5"/>
+            <rect x="215" y="25" width="60" height="14" rx="3" fill="#FAFAF5"/>
+            <!-- 梯子 -->
+            <rect x="130" y="20" width="6" height="140" rx="2" fill="#A08060"/>
+            <line x1="130" y1="50" x2="136" y2="50" stroke="#A08060" stroke-width="3"/>
+            <line x1="130" y1="75" x2="136" y2="75" stroke="#A08060" stroke-width="3"/>
+            <line x1="130" y1="100" x2="136" y2="100" stroke="#A08060" stroke-width="3"/>
+            <!-- 下铺 -->
+            <rect x="135" y="95" width="160" height="55" rx="4" fill="#D8B880" opacity="0.9"/>
+            <rect x="138" y="98" width="154" height="18" fill="#F5F0E8"/>
+            <rect x="140" y="100" width="60" height="14" rx="3" fill="#FAFAF5"/>
+            <rect x="215" y="100" width="60" height="14" rx="3" fill="#FAFAF5"/>
+            <!-- 储物 -->
+            <rect x="300" y="20" width="35" height="130" rx="3" fill="#E8DCC8"/>
+            <rect x="300" y="20" width="35" height="130" rx="3" fill="none" stroke="#C0B090" stroke-width="1"/>
+            <line x1="300" y1="75" x2="335" y2="75" stroke="#C0B090" stroke-width="1"/>
+            <circle cx="336" cy="47" r="3" fill="#A08060"/>
+            <circle cx="336" cy="102" r="3" fill="#A08060"/>
+          </svg>
+          <div class="room-badge">经济实惠</div>
+        </div>
+        <div class="room-body">
+          <div class="room-name">共享房 · 多人间（上下铺）</div>
+          <p class="room-desc">适合背包客或学生，日式装修温馨，每人独立储物格和灯光。共用厨房和浴室，价格实惠，遇到来自各地的朋友。</p>
+          <div class="room-amenities">
+            <span class="amenity">WiFi</span><span class="amenity">共享厨房</span>
+            <span class="amenity">储物格</span><span class="amenity">空调</span><span class="amenity">独立灯</span>
+          </div>
+          <div class="room-footer">
+            <div>
+              <div class="room-price">¥3,500 <small>/人/晚</small></div>
+              <div style="font-size:0.72rem;color:var(--muted);margin-top:0.1rem">单床位 · 最低1晚</div>
+            </div>
+            <a href="#cta" class="room-book">立即询价</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="container">
+    <span class="sec-en">Gallery · 房间实拍</span>
+    <h2 class="sec-title">实拍图片</h2>
+    <p class="sec-desc">所有图片均为真实拍摄，无修图滤镜，预订前可申请更多照片。</p>
+  </div>
+  <div class="gallery-mosaic" style="max-width:1100px;margin:0 auto">
+
+    <div class="gm-item tall wide">
+      <svg viewBox="0 0 360 360" xmlns="http://www.w3.org/2000/svg">
+        <rect width="360" height="360" fill="#D8CEB8"/>
+        <rect x="0" y="240" width="360" height="120" fill="#C4955A"/>
+        <g stroke="#B08848" stroke-width="0.8" opacity="0.45">
+          <line x1="0" y1="260" x2="360" y2="260"/><line x1="0" y1="285" x2="360" y2="285"/><line x1="0" y1="312" x2="360" y2="312"/>
+          <line x1="90" y1="240" x2="90" y2="360"/><line x1="180" y1="240" x2="180" y2="360"/><line x1="270" y1="240" x2="270" y2="360"/>
+        </g>
+        <rect x="0" y="0" width="360" height="240" fill="#F0E8D8"/>
+        <!-- 大障子 -->
+        <rect x="0" y="0" width="160" height="240" fill="#EEE6D8"/>
+        <g stroke="#D8CEB8" stroke-width="1" opacity="0.6">
+          <line x1="0" y1="60" x2="160" y2="60"/><line x1="0" y1="120" x2="160" y2="120"/>
+          <line x1="0" y1="180" x2="160" y2="180"/><line x1="53" y1="0" x2="53" y2="240"/><line x1="106" y1="0" x2="106" y2="240"/>
+        </g>
+        <!-- 光线 -->
+        <path d="M160,0 L200,0 L200,240 L160,240" fill="#FFF8E0" opacity="0.15"/>
+        <!-- 窗景 -->
+        <rect x="200" y="20" width="140" height="100" rx="3" fill="#C8E0F0" opacity="0.8"/>
+        <polygon points="200,90 255,55 310,90" fill="#D0D8E0" opacity="0.6"/>
+        <polygon points="228,90 255,62 282,90" fill="#E0E8F0" opacity="0.7"/>
+        <ellipse cx="340" cy="35" rx="25" ry="12" fill="white" opacity="0.5"/>
+        <!-- 低床 -->
+        <rect x="30" y="155" width="200" height="90" rx="4" fill="#EDE8DE"/>
+        <rect x="35" y="160" width="190" height="28" fill="#E0D8CC"/>
+        <rect x="38" y="163" width="70" height="20" rx="3" fill="#FAFAF5"/>
+        <rect x="130" y="163" width="70" height="20" rx="3" fill="#FAFAF5"/>
+        <!-- 植物 -->
+        <rect x="300" y="195" width="12" height="45" fill="#8B7050"/>
+        <rect x="290" y="190" width="32" height="8" rx="2" fill="#7A6040"/>
+        <ellipse cx="306" cy="180" rx="22" ry="16" fill="#5A7A50" opacity="0.85"/>
+        <!-- 台灯 -->
+        <rect x="42" y="150" width="3" height="18" fill="#C0A870"/>
+        <ellipse cx="43" cy="148" rx="14" ry="18" fill="#F5E8C0" opacity="0.8"/>
+        <text x="180" y="350" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="#8B7050" opacity="0.7">客厅/卧室实拍 · 替换为真实照片</text>
+      </svg>
+      <div class="gm-label">和室全景 · 客厅卧室一体</div>
+    </div>
+
+    <div class="gm-item">
+      <svg viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+        <rect width="180" height="180" fill="#E8F0EE"/>
+        <!-- 厨房 -->
+        <rect x="0" y="100" width="180" height="80" fill="#D4CCC0"/>
+        <rect x="0" y="90" width="180" height="15" fill="#C0B8A8"/>
+        <!-- 台面 -->
+        <rect x="0" y="80" width="180" height="12" fill="#D8D0C0"/>
+        <!-- 灶 -->
+        <rect x="15" y="85" width="60" height="8" rx="2" fill="#B0A898"/>
+        <circle cx="30" cy="89" r="6" fill="#888078"/>
+        <circle cx="55" cy="89" r="6" fill="#888078"/>
+        <!-- 水槽 -->
+        <rect x="90" y="83" width="50" height="10" rx="2" fill="#A8B8C8"/>
+        <rect x="93" y="85" width="44" height="7" rx="1" fill="#88A8C0"/>
+        <!-- 橱柜 -->
+        <rect x="0" y="0" width="180" height="78" fill="#E0D8CC"/>
+        <rect x="5" y="5" width="78" height="68" rx="2" fill="#D8D0C0" stroke="#C0B8A8" stroke-width="1"/>
+        <rect x="98" y="5" width="78" height="68" rx="2" fill="#D8D0C0" stroke="#C0B8A8" stroke-width="1"/>
+        <circle cx="83" cy="39" r="3" fill="#A09080"/>
+        <circle cx="97" cy="39" r="3" fill="#A09080"/>
+        <text x="90" y="170" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="9" fill="#7A7060" opacity="0.8">厨房实拍</text>
+      </svg>
+      <div class="gm-label">完整厨房</div>
+    </div>
+
+    <div class="gm-item">
+      <svg viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+        <rect width="180" height="180" fill="#EAF4F0"/>
+        <!-- 浴室 -->
+        <rect x="0" y="0" width="180" height="180" fill="#E0EEF4"/>
+        <g stroke="#C0DDE8" stroke-width="1" opacity="0.5">
+          <line x1="0" y1="45" x2="180" y2="45"/><line x1="0" y1="90" x2="180" y2="90"/><line x1="0" y1="135" x2="180" y2="135"/>
+          <line x1="45" y1="0" x2="45" y2="180"/><line x1="90" y1="0" x2="90" y2="180"/><line x1="135" y1="0" x2="135" y2="180"/>
+        </g>
+        <!-- 浴缸 -->
+        <rect x="20" y="90" width="140" height="70" rx="8" fill="#B8D8E8"/>
+        <rect x="25" y="95" width="130" height="60" rx="6" fill="#C8E8F8" opacity="0.8"/>
+        <ellipse cx="90" cy="125" rx="50" ry="22" fill="#D8F0FC" opacity="0.7"/>
+        <!-- 水龙头 -->
+        <rect x="84" y="87" width="12" height="8" rx="2" fill="#A0B8C8"/>
+        <!-- 洗面台 -->
+        <rect x="20" y="20" width="70" height="55" rx="4" fill="#B8C8D8"/>
+        <rect x="25" y="28" width="60" height="40" rx="3" fill="#C8D8E8" opacity="0.8"/>
+        <ellipse cx="55" cy="48" rx="22" ry="16" fill="#D8ECF8" opacity="0.9"/>
+        <!-- 镜子 -->
+        <rect x="100" y="10" width="65" height="70" rx="3" fill="#D0E8F4" opacity="0.9"/>
+        <rect x="100" y="10" width="65" height="70" rx="3" fill="none" stroke="#A8C8D8" stroke-width="1.5"/>
+        <text x="90" y="172" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="9" fill="#5A8898" opacity="0.8">浴室实拍</text>
+      </svg>
+      <div class="gm-label">独立浴室</div>
+    </div>
+
+    <div class="gm-item wide">
+      <svg viewBox="0 0 360 180" xmlns="http://www.w3.org/2000/svg">
+        <rect width="360" height="180" fill="#E8F4EC"/>
+        <!-- 庭院/外观 -->
+        <rect x="0" y="100" width="360" height="80" fill="#7A9A60" opacity="0.5"/>
+        <!-- 草地 -->
+        <ellipse cx="60" cy="100" rx="50" ry="8" fill="#6A8A50" opacity="0.6"/>
+        <ellipse cx="200" cy="100" rx="80" ry="6" fill="#6A8A50" opacity="0.5"/>
+        <!-- 建筑外观 -->
+        <rect x="60" y="20" width="240" height="85" rx="4" fill="#F0EBE0"/>
+        <rect x="60" y="20" width="240" height="85" rx="4" fill="none" stroke="#D0C8B8" stroke-width="1.5"/>
+        <!-- 屋顶 -->
+        <polygon points="40,22 180,2 320,22" fill="#4A4A3A"/>
+        <!-- 入口 -->
+        <rect x="150" y="65" width="60" height="40" rx="3" fill="#4A3A28"/>
+        <!-- 窗户 -->
+        <rect x="80" y="35" width="50" height="35" rx="2" fill="#C8E0F0" opacity="0.8"/>
+        <rect x="228" y="35" width="50" height="35" rx="2" fill="#C8E0F0" opacity="0.8"/>
+        <!-- 招牌 -->
+        <rect x="120" y="25" width="120" height="22" rx="2" fill="#4A6A4D"/>
+        <text x="180" y="40" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="10" fill="white" font-weight="700">和宿 Tokyo</text>
+        <!-- 树木 -->
+        <rect x="30" y="60" width="6" height="40" fill="#7A6050"/>
+        <ellipse cx="33" cy="56" rx="18" ry="20" fill="#5A7A50" opacity="0.9"/>
+        <rect x="315" y="55" width="6" height="45" fill="#7A6050"/>
+        <ellipse cx="318" cy="52" rx="16" ry="18" fill="#5A7A50" opacity="0.9"/>
+        <text x="180" y="172" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="9" fill="#5A7A50" opacity="0.8">民宿外观/周边环境实拍</text>
+      </svg>
+      <div class="gm-label">民宿外观 · 周边环境</div>
+    </div>
+
+    <div class="gm-item">
+      <svg viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+        <rect width="180" height="180" fill="#F5EDE0"/>
+        <!-- 公共区 -->
+        <rect x="0" y="120" width="180" height="60" fill="#C4A870" opacity="0.5"/>
+        <rect x="0" y="0" width="180" height="120" fill="#F5EDE0"/>
+        <!-- 沙发 -->
+        <rect x="10" y="70" width="100" height="50" rx="6" fill="#8B7A60"/>
+        <rect x="14" y="74" width="92" height="22" fill="#A09078"/>
+        <rect x="10" y="70" width="18" height="50" rx="4" fill="#9A8870"/>
+        <rect x="92" y="70" width="18" height="50" rx="4" fill="#9A8870"/>
+        <!-- 茶几 -->
+        <rect x="120" y="86" width="50" height="36" rx="3" fill="#C4955A"/>
+        <ellipse cx="145" cy="93" rx="12" ry="8" fill="#4A6A4D" opacity="0.6"/>
+        <!-- 装饰墙 -->
+        <rect x="5" y="10" width="170" height="55" rx="3" fill="#EDE4D4"/>
+        <rect x="5" y="10" width="170" height="55" rx="3" fill="none" stroke="#D8CEB8" stroke-width="1"/>
+        <rect x="20" y="18" width="42" height="38" rx="2" fill="#C8B898" opacity="0.6"/>
+        <rect x="70" y="18" width="42" height="38" rx="2" fill="#C8B898" opacity="0.6"/>
+        <rect x="120" y="18" width="42" height="38" rx="2" fill="#C8B898" opacity="0.6"/>
+        <text x="90" y="172" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="9" fill="#8B7050" opacity="0.8">公共休息区</text>
+      </svg>
+      <div class="gm-label">公共客厅</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why">
+  <div class="container">
+    <span class="sec-en">Why Us · 为什么选我们</span>
+    <h2 class="sec-title">住这里的理由</h2>
+    <p class="sec-desc">不只是便宜，是真正省心。</p>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-ico">💬</div>
+        <div class="why-title">中文全程服务</div>
+        <p class="why-desc">从预订到退房，全程微信/LINE中文沟通。入住问题、周边推荐、出行攻略，随时问随时答。</p>
+      </div>
+      <div class="why-card">
+        <div class="why-ico">💰</div>
+        <div class="why-title">直订价更低</div>
+        <p class="why-desc">跳过 Airbnb / 平台手续费，直接微信/LINE联系，同款房型比平台便宜10–20%，长住更优惠。</p>
+      </div>
+      <div class="why-card">
+        <div class="why-ico">🏡</div>
+        <div class="why-title">完整生活设施</div>
+        <p class="why-desc">高速WiFi、全自动洗衣机、完整厨房、空调，像在家一样生活。不用每天出去吃，省钱又方便。</p>
+      </div>
+      <div class="why-card">
+        <div class="why-ico">🧳</div>
+        <div class="why-title">行李提前寄存</div>
+        <p class="why-desc">飞机早上落地，下午才能入住？没关系，行李提前寄存，轻松出去逛，傍晚回来直接入住。</p>
+      </div>
+      <div class="why-card">
+        <div class="why-ico">🗺️</div>
+        <div class="why-title">免费旅游攻略</div>
+        <p class="why-desc">入住前发送周边美食、景点、交通完整攻略，华人视角推荐，避开踩坑点，让每一天都值得。</p>
+      </div>
+      <div class="why-card">
+        <div class="why-ico">🏮</div>
+        <div class="why-title">真实日式体验</div>
+        <p class="why-desc">住在真实的东京生活区，感受本地人的日常。告别千篇一律的酒店，每次入住都有记忆点。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRANSPORT -->
+<section id="transport">
+  <div class="container">
+    <span class="sec-en">Access · 交通信息</span>
+    <h2 class="sec-title">交通 & 周边</h2>
+    <p class="sec-desc">位于东京核心区，出行极为便利。具体地址预订确认后告知。</p>
+    <div class="transport-layout">
+      <!-- SVG地图 -->
+      <div class="transport-map">
+        <svg viewBox="0 0 400 340" xmlns="http://www.w3.org/2000/svg">
+          <rect width="400" height="340" fill="#F5F0E8"/>
+          <!-- 路网 -->
+          <g stroke="#D8D0C0" stroke-width="8" fill="none" stroke-linecap="round">
+            <path d="M0,170 L400,170"/>
+            <path d="M200,0 L200,340"/>
+            <path d="M0,85 L400,85"/>
+            <path d="M0,255 L400,255"/>
+            <path d="M100,0 L100,340"/>
+            <path d="M300,0 L300,340"/>
+          </g>
+          <!-- 路名 -->
+          <g font-family="Noto Sans SC,sans-serif" font-size="9" fill="#A09080">
+            <text x="205" y="165">新宿通り</text>
+            <text x="205" y="250">甲州街道</text>
+          </g>
+          <!-- 车站 -->
+          <circle cx="200" cy="170" r="18" fill="#6B8C6E" opacity="0.9"/>
+          <circle cx="200" cy="170" r="10" fill="white"/>
+          <text x="200" y="174" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="7" font-weight="700" fill="#4A6A4D">駅</text>
+          <text x="200" y="198" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="10" font-weight="700" fill="#3A3530">○○駅</text>
+          <!-- 民宿位置 -->
+          <circle cx="140" cy="130" r="12" fill="#C84040" opacity="0.9"/>
+          <polygon points="140,108 148,128 132,128" fill="#C84040" opacity="0.9"/>
+          <text x="140" y="155" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="10" font-weight="700" fill="#C84040">和宿 HERE</text>
+          <!-- 步行线 -->
+          <path d="M140,130 L200,170" stroke="#C84040" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.7"/>
+          <text x="158" y="148" font-family="Noto Sans SC,sans-serif" font-size="9" fill="#C84040" opacity="0.8">徒步 5分</text>
+          <!-- 周边标注 -->
+          <rect x="290" y="60" width="55" height="20" rx="3" fill="#6B8C6E" opacity="0.7"/>
+          <text x="317" y="73" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="9" fill="white">コンビニ</text>
+          <rect x="30" y="225" width="55" height="20" rx="3" fill="#8B6B45" opacity="0.7"/>
+          <text x="57" y="238" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="9" fill="white">スーパー</text>
+          <rect x="300" y="225" width="55" height="20" rx="3" fill="#5A7A90" opacity="0.7"/>
+          <text x="327" y="238" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="9" fill="white">病院</text>
+          <!-- 图例 -->
+          <circle cx="15" cy="308" r="7" fill="#C84040"/>
+          <text x="27" y="312" font-family="Noto Sans SC,sans-serif" font-size="9" fill="#5A5040">民宿位置</text>
+          <circle cx="95" cy="308" r="7" fill="#6B8C6E"/>
+          <text x="107" y="312" font-family="Noto Sans SC,sans-serif" font-size="9" fill="#5A5040">车站</text>
+          <!-- 指北 -->
+          <g transform="translate(375,18)">
+            <circle r="14" fill="white" stroke="#D0C8B8" stroke-width="1"/>
+            <text x="0" y="-1" text-anchor="middle" font-size="7" font-weight="700" fill="#6B8C6E">N</text>
+            <polygon points="0,-11 2,-2 0,1 -2,-2" fill="#6B8C6E"/>
+          </g>
+        </svg>
+      </div>
+      <div>
+        <div class="route-list">
+          <div class="route-item">
+            <div class="route-icon">🚆</div>
+            <div class="route-info">
+              <div class="route-name">最近车站 · ○○駅</div>
+              <div class="route-detail">步行约 5 分钟 · 山手线/中央線直达</div>
+            </div>
+          </div>
+          <div class="route-item">
+            <div class="route-icon">✈️</div>
+            <div class="route-info">
+              <div class="route-name">成田机场 → 民宿</div>
+              <div class="route-detail">成田Express + 地铁约 75 分钟</div>
+            </div>
+          </div>
+          <div class="route-item">
+            <div class="route-icon">🛫</div>
+            <div class="route-info">
+              <div class="route-name">羽田机场 → 民宿</div>
+              <div class="route-detail">地铁直达约 40 分钟</div>
+            </div>
+          </div>
+          <div class="route-item">
+            <div class="route-icon">🏪</div>
+            <div class="route-info">
+              <div class="route-name">周边便利</div>
+              <div class="route-detail">便利店 1 分钟 · 超市 5 分钟 · 药妆 8 分钟</div>
+            </div>
+          </div>
+        </div>
+        <div class="nearby-title">周边景点</div>
+        <div class="nearby-tags">
+          <span class="nearby-tag">🏯 浅草寺 20分</span>
+          <span class="nearby-tag">🗼 东京塔 15分</span>
+          <span class="nearby-tag">🛍️ 新宿 直达</span>
+          <span class="nearby-tag">🌸 上野公园 18分</span>
+          <span class="nearby-tag">🎡 台场 25分</span>
+          <span class="nearby-tag">🍜 秋叶原 12分</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="container">
+    <span class="sec-en">Reviews · 住客评价</span>
+    <h2 class="sec-title">他们住过了</h2>
+    <p class="sec-desc">真实住客留言，帮你做决定。</p>
+    <div class="rv-grid">
+      <div class="rv-card">
+        <div class="rv-stars">★★★★★</div>
+        <p class="rv-text">第一次来东京，完全靠房东给的攻略，踩点踩得一个不差，比网上的更实用。中文沟通太舒服了，有什么问题微信问一下马上回。</p>
+        <div class="rv-author">小雨 & 男友</div>
+        <div class="rv-detail">和室双人间 · 5晚 · 2024.10</div>
+      </div>
+      <div class="rv-card">
+        <div class="rv-stars">★★★★★</div>
+        <p class="rv-text">直接微信预订比 Airbnb 便宜了快两千块，房子条件一样，还多了个懂中文的房东随时帮忙。下次还住这里！</p>
+        <div class="rv-author">阿成</div>
+        <div class="rv-detail">城景大床间 · 3晚 · 2024.11</div>
+      </div>
+      <div class="rv-card">
+        <div class="rv-stars">★★★★★</div>
+        <p class="rv-text">早上9点飞机落地，可以先把行李放这里，然后出去玩了一整天，下午4点才入住，完全不耽误。这个服务太贴心了！</p>
+        <div class="rv-author">玲玲</div>
+        <div class="rv-detail">榻榻米间 · 7晚 · 2024.09</div>
+      </div>
+      <div class="rv-card">
+        <div class="rv-stars">★★★★★</div>
+        <p class="rv-text">住了两周，厨房超实用，每天买食材自己做，省了一大笔餐费。洗衣机、WiFi 什么都有，就像住自己家。</p>
+        <div class="rv-author">老李</div>
+        <div class="rv-detail">城景大床间 · 14晚 · 2024.08</div>
+      </div>
+      <div class="rv-card">
+        <div class="rv-stars">★★★★☆</div>
+        <p class="rv-text">多人间性价比很高，遇到了几个来自不同城市的中国留学生，一起吃了顿饭超开心。就是晚上有点吵，耳塞记得带。</p>
+        <div class="rv-author">小颖</div>
+        <div class="rv-detail">多人间 · 4晚 · 2024.12</div>
+      </div>
+      <div class="rv-card">
+        <div class="rv-stars">★★★★★</div>
+        <p class="rv-text">榻榻米的感觉真的很特别，住了才知道东京人是这样睡觉的哈哈。房间干净整洁，被子也很舒服，第二天睡到自然醒。</p>
+        <div class="rv-author">Mia</div>
+        <div class="rv-detail">榻榻米间 · 2晚 · 2024.11</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <span class="sec-en">FAQ · 常见问题</span>
+    <h2 class="sec-title">住前先看看</h2>
+    <p class="sec-desc">还有疑问直接微信/LINE问，不用客气。</p>
+    <div class="faq-wrap">
+      <div class="faq-item">
+        <div class="faq-q">怎么预订？需要在平台上订吗？<span class="faq-ico">＋</span></div>
+        <div class="faq-a">不需要！直接微信或LINE联系我们，报上入住/退房日期和人数，确认有空房后直接订金入账即可。这样比平台更便宜，沟通也更方便。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">可以提前入住或延迟退房吗？<span class="faq-ico">＋</span></div>
+        <div class="faq-a">视当天档期而定，会尽量配合。提前入住可能需要加收半天费用，延迟退房请提前告知。行李寄存服务全程免费。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">需要护照或签证信息吗？<span class="faq-ico">＋</span></div>
+        <div class="faq-a">需要护照信息登记（日本法规要求），请提前准备好扫描件或照片通过微信发送，这是必要手续。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">WiFi速度怎么样？可以视频会议吗？<span class="faq-ico">＋</span></div>
+        <div class="faq-a">使用光纤网络，上下行均超过200Mbps，视频会议、Netflix、在线游戏完全没有问题。每个房间均有独立WiFi覆盖。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">可以做饭吗？厨具齐全吗？<span class="faq-ico">＋</span></div>
+        <div class="faq-a">当然可以！厨房配有电磁炉、电饭锅、微波炉、烤箱、冰箱，以及基本锅具和餐具。附近超市步行5分钟，食材采购非常方便。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">附近有便利店或超市吗？<span class="faq-ico">＋</span></div>
+        <div class="faq-a">楼下1分钟就有便利店，步行5分钟可到超市。周边还有药妆店、咖啡馆、餐厅，日常生活非常便利。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">支持哪些付款方式？<span class="faq-ico">＋</span></div>
+        <div class="faq-a">支持微信支付、支付宝、银行转账（国际电汇/国内转账均可）、PayPay。订金预付，尾款入住时付清。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="container">
+    <div class="cta-inner">
+      <h2 class="cta-title">准备好了，来住吧</h2>
+      <p class="cta-sub">告诉我们入住日期、人数和房型偏好，我们会在 30 分钟内确认是否有空房并给出最优报价。<br>直订比平台便宜，还能享受专属服务。</p>
+      <div class="cta-btns">
+        <a href="weixin://dl/business" class="cta-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="12" r="1"/><circle cx="15" cy="12" r="1"/><path d="M12 2C6.48 2 2 6.02 2 11c0 2.76 1.28 5.23 3.3 6.94L4 22l4.36-1.59A10.66 10.66 0 0 0 12 21c5.52 0 10-4.02 10-9S17.52 2 12 2z"/></svg>
+          微信：WASYUKU_TOKYO
+        </a>
+        <a href="https://line.me/ti/p/XXXXXXXX" class="cta-btn outline">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          LINE 预订
+        </a>
+        <a href="tel:+81-XXXXXXXXXX" class="cta-btn outline">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.11 12 19.79 19.79 0 0 1 1.09 3.38 2 2 0 0 1 3.08 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21 16.92z"/></svg>
+          直接致电
+        </a>
+      </div>
+      <p class="cta-note">营业时间：每日 8:00–22:00 · 中文服务 · 通常 30 分钟内回复</p>
+    </div>
+  </div>
+</section>
+
+<!-- 建站Banner -->
+<div style="background:#1A1A1A;border-top:1px solid #2A2A2A;border-bottom:1px solid #2A2A2A;padding:1.1rem 2rem;display:flex;align-items:center;justify-content:center;gap:1.5rem;flex-wrap:wrap;">
+  <p style="font-size:0.84rem;color:#888;margin:0;">🏗️ <strong style="color:#E8632A;">这个页面由墨金建站团队制作</strong> ——「帮东京华人小商家整理线上门面，当天上线，手机端优先」</p>
+  <a href="https://abm-mj.pages.dev" target="_blank" style="background:#E8632A;color:white;padding:0.45rem 1.2rem;border-radius:3px;font-size:0.82rem;font-weight:700;text-decoration:none;white-space:nowrap;flex-shrink:0;">了解建站服务 →</a>
+</div>
+<footer>
+  <p><strong>和宿 Tokyo · WASYUKU</strong> — 东京华人民宿</p>
+  <p style="margin-top:0.4rem">
+    © 2025 和宿Tokyo · 东京华人民宿 · 中文预订 · 直订更优惠 ·
+    <a href="https://abm-mj.pages.dev" target="_blank">网站建设：墨金</a>
+  </p>
+</footer>
+
+<script>
+// FAQ
+document.querySelectorAll('.faq-item').forEach(item => {
+  item.addEventListener('click', () => {
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  });
+});
+
+// 滚动入场
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.style.opacity = '1';
+      e.target.style.transform = 'translateY(0)';
+    }
+  });
+}, { threshold: 0.08 });
+
+document.querySelectorAll('.room-card,.why-card,.route-item,.rv-card,.gm-item').forEach(el => {
+  el.style.cssText += 'opacity:0;transform:translateY(16px);transition:opacity 0.5s ease,transform 0.5s ease';
+  obs.observe(el);
+});
+</script>
+</body>
+</html>

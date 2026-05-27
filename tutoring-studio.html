@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>东京华人补习 | 日语·数学·英语一对一教学 | 学桥Tokyo</title>
+<meta name="description" content="东京华人专业补习，提供日语、数学、英语、理化一对一或小班教学。华人老师，中文授课，在线/面授均可，针对日本学校课程与留学考试。">
+<meta name="keywords" content="东京补习,日本华人补习,日语补习,东京家教,在日华人补习,日本留学补习,东京一对一教学">
+<meta property="og:title" content="东京华人补习 · 学桥Tokyo | 日语/数学/英语">
+<meta property="og:description" content="东京华人老师，中文授课，日语/数学/英语/理化，一对一或小班，在线面授均可。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --blue:#2060C8;--blue-l:#3A80E8;--blue-d:#1848A0;
+  --blue-bg:#EEF4FF;--bg:#F8F9FF;--white:#FFFFFF;
+  --ink:#1A1A2E;--muted:#6A7090;--border:#DDE4F4;--card:#F2F5FF;
+  --green:#2A9A6E;--green-l:#EDF8F4;--dark:#0E1428;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Noto Sans SC',sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;font-size:15px}
+
+nav{position:sticky;top:0;z-index:100;background:rgba(248,249,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{display:flex;align-items:center;gap:.6rem}
+.logo-icon{width:34px;height:34px;background:var(--blue);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.1rem}
+.logo-text{font-weight:700;font-size:1.05rem;color:var(--ink)}
+.logo-sub{font-size:.6rem;color:var(--muted);display:block;letter-spacing:.12em}
+.nav-links{display:flex;gap:1.8rem;list-style:none}
+.nav-links a{font-size:.8rem;color:var(--muted);text-decoration:none;transition:color .2s}
+.nav-links a:hover{color:var(--blue)}
+.nav-cta{background:var(--blue);color:white;padding:.4rem 1.2rem;border-radius:20px;font-size:.8rem;font-weight:700;text-decoration:none;transition:background .2s}
+.nav-cta:hover{background:var(--blue-d)}
+
+/* HERO */
+.hero{background:linear-gradient(135deg,#0A1428 0%,#102050 60%,#0A1A40 100%);min-height:88vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:5rem 2rem 4rem;gap:3rem;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-120px;right:-80px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(32,96,200,.2),transparent);pointer-events:none}
+.hero-eyebrow{font-size:.72rem;letter-spacing:.2em;color:#88AAEE;text-transform:uppercase;margin-bottom:1.2rem;display:flex;align-items:center;gap:.6rem}
+.hero-eyebrow::before{content:'';width:24px;height:1px;background:var(--blue-l)}
+h1.hero-h1{font-family:'DM Serif Display',serif;font-size:clamp(2rem,4.5vw,3.4rem);line-height:1.15;color:white;margin-bottom:1rem}
+h1.hero-h1 em{color:#6AAAF0;font-style:italic}
+.hero-desc{font-size:.92rem;color:rgba(255,255,255,.6);max-width:420px;line-height:1.85;margin-bottom:2rem}
+.hero-perks{display:flex;flex-direction:column;gap:.5rem;margin-bottom:2rem}
+.perk{display:flex;align-items:center;gap:.5rem;font-size:.82rem;color:rgba(255,255,255,.75)}
+.perk::before{content:'✓';color:#6AAAF0;font-weight:700;flex-shrink:0}
+.hero-btns{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:2.5rem}
+.btn-blue{background:var(--blue);color:white;padding:.82rem 1.8rem;border-radius:6px;font-size:.88rem;font-weight:700;text-decoration:none;transition:all .2s;display:inline-flex;align-items:center;gap:.4rem}
+.btn-blue:hover{background:var(--blue-l);transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:white;padding:.82rem 1.8rem;border-radius:6px;font-size:.88rem;text-decoration:none;transition:all .2s;display:inline-flex;align-items:center;gap:.4rem}
+.btn-ghost:hover{background:rgba(255,255,255,.18)}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.hstat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:8px;padding:.9rem;text-align:center}
+.hstat-num{font-family:'DM Serif Display',serif;font-size:1.5rem;color:white;line-height:1}
+.hstat-label{font-size:.68rem;color:rgba(255,255,255,.5);margin-top:.25rem}
+
+/* SECTION */
+section{padding:5rem 2rem}
+.container{max-width:1100px;margin:0 auto}
+.sec-label{font-size:.7rem;letter-spacing:.2em;color:var(--blue);text-transform:uppercase;margin-bottom:.4rem;display:flex;align-items:center;gap:.6rem}
+.sec-label::after{content:'';flex:1;height:1px;background:var(--border)}
+.sec-title{font-family:'DM Serif Display',serif;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--ink);margin-bottom:.6rem}
+.sec-desc{font-size:.88rem;color:var(--muted);max-width:520px;margin-bottom:2.5rem;line-height:1.85}
+
+/* SUBJECTS */
+#subjects{background:var(--white)}
+.subj-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.2rem}
+.subj-card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:1.6rem;transition:all .25s;position:relative;overflow:hidden}
+.subj-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--blue);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.subj-card:hover{box-shadow:0 8px 24px rgba(32,96,200,.1);transform:translateY(-3px)}
+.subj-card:hover::before{transform:scaleX(1)}
+.subj-icon{font-size:2rem;margin-bottom:.8rem}
+.subj-name{font-size:.95rem;font-weight:700;color:var(--ink);margin-bottom:.3rem}
+.subj-desc{font-size:.8rem;color:var(--muted);line-height:1.7;margin-bottom:.8rem}
+.subj-tags{display:flex;flex-wrap:wrap;gap:.4rem}
+.stag{font-size:.68rem;background:var(--blue-bg);color:var(--blue);padding:.15rem .5rem;border-radius:3px}
+
+/* PLANS */
+#plans{background:var(--bg)}
+.plans-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem}
+.plan-card{background:var(--white);border:1.5px solid var(--border);border-radius:12px;padding:2rem;position:relative}
+.plan-card.featured{border-color:var(--blue);box-shadow:0 8px 32px rgba(32,96,200,.12)}
+.plan-badge{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--blue);color:white;font-size:.72rem;padding:.22rem 1rem;border-radius:10px;white-space:nowrap;font-weight:700}
+.plan-name{font-size:.82rem;color:var(--muted);margin-bottom:.4rem}
+.plan-price{font-family:'DM Serif Display',serif;font-size:2rem;color:var(--ink);margin-bottom:.2rem}
+.plan-price span{font-family:'Noto Sans SC',sans-serif;font-size:.78rem;color:var(--muted);font-weight:400}
+.plan-list{list-style:none;margin:1.2rem 0;display:flex;flex-direction:column;gap:.5rem}
+.plan-list li{font-size:.82rem;color:var(--muted);display:flex;align-items:flex-start;gap:.4rem}
+.plan-list li::before{content:'✓';color:var(--blue);font-weight:700;flex-shrink:0}
+.plan-btn{display:block;text-align:center;background:var(--blue);color:white;padding:.65rem;border-radius:6px;font-size:.82rem;font-weight:700;text-decoration:none;margin-top:1rem;transition:background .2s}
+.plan-btn:hover{background:var(--blue-d)}
+.plan-card.featured .plan-btn{background:var(--blue-l)}
+
+/* TEACHERS */
+#teachers{background:var(--white)}
+.teachers-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem}
+.teacher-card{background:var(--card);border:1px solid var(--border);border-radius:12px;overflow:hidden;transition:all .25s}
+.teacher-card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(32,96,200,.1)}
+.teacher-img{height:180px;background:var(--blue-bg);display:flex;align-items:center;justify-content:center;position:relative}
+.teacher-img svg{width:100%;height:100%;display:block}
+.teacher-body{padding:1.3rem}
+.teacher-name{font-size:.95rem;font-weight:700;color:var(--ink);margin-bottom:.2rem}
+.teacher-title{font-size:.78rem;color:var(--blue);margin-bottom:.6rem}
+.teacher-desc{font-size:.8rem;color:var(--muted);line-height:1.75}
+.teacher-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.8rem}
+.ttag{font-size:.68rem;border:1px solid var(--border);color:var(--muted);padding:.14rem .5rem;border-radius:3px}
+.ttag.blue{border-color:var(--blue);color:var(--blue)}
+
+/* PROCESS */
+#process{background:var(--blue-bg)}
+.proc-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+.proc-steps::before{content:'';position:absolute;top:28px;left:12.5%;right:12.5%;height:2px;background:var(--border)}
+.pstep{text-align:center;padding:0 .8rem}
+.pstep-dot{width:56px;height:56px;border-radius:50%;border:2px solid var(--blue);background:white;display:flex;align-items:center;justify-content:center;font-family:'DM Serif Display',serif;font-size:1.3rem;color:var(--blue);margin:0 auto 1rem;position:relative;z-index:1;box-shadow:0 4px 12px rgba(32,96,200,.15)}
+.pstep-title{font-size:.88rem;font-weight:700;color:var(--ink);margin-bottom:.3rem}
+.pstep-desc{font-size:.76rem;color:var(--muted);line-height:1.7}
+
+/* REVIEWS */
+#reviews{background:var(--bg)}
+.rv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.rv-card{background:var(--white);border:1px solid var(--border);border-radius:10px;padding:1.5rem}
+.rv-stars{color:#E8A020;font-size:.88rem;letter-spacing:.08em;margin-bottom:.7rem}
+.rv-text{font-size:.86rem;color:var(--ink);line-height:1.82;margin-bottom:1rem}
+.rv-author{font-size:.78rem;font-weight:700;color:var(--blue)}
+.rv-detail{font-size:.72rem;color:var(--muted)}
+
+/* FAQ */
+#faq{background:var(--white)}
+.faq-list{max-width:760px;display:flex;flex-direction:column;gap:.8rem}
+.faq-item{border:1px solid var(--border);border-radius:8px;cursor:pointer;background:white;transition:border-color .2s}
+.faq-item:hover,.faq-item.open{border-color:var(--blue)}
+.faq-q{padding:1rem 1.2rem;font-size:.9rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:.5rem;user-select:none}
+.faq-ico{width:22px;height:22px;border-radius:50%;background:var(--blue-bg);color:var(--blue);display:flex;align-items:center;justify-content:center;font-size:.9rem;flex-shrink:0;transition:all .25s}
+.faq-item.open .faq-ico{background:var(--blue);color:white;transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem 1rem;font-size:.83rem;color:var(--muted);line-height:1.82;display:none}
+.faq-item.open .faq-a{display:block}
+
+/* CTA */
+#cta{background:var(--blue);position:relative;overflow:hidden}
+#cta::before{content:'';position:absolute;top:-80px;right:-80px;width:300px;height:300px;border-radius:50%;background:rgba(255,255,255,.08)}
+.cta-inner{max-width:680px;margin:0 auto;text-align:center;position:relative;z-index:1}
+.cta-title{font-family:'DM Serif Display',serif;font-size:clamp(1.6rem,3.5vw,2.5rem);color:white;margin-bottom:.6rem}
+.cta-sub{color:rgba(255,255,255,.8);font-size:.9rem;margin-bottom:2.5rem;line-height:1.8}
+.cta-btns{display:flex;justify-content:center;gap:.8rem;flex-wrap:wrap;margin-bottom:1rem}
+.cta-btn{background:white;color:var(--blue);padding:.9rem 2rem;border-radius:6px;font-size:.9rem;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:.45rem;transition:all .2s}
+.cta-btn:hover{background:#EEF4FF;transform:translateY(-2px)}
+.cta-btn.outline{background:transparent;color:white;border:1.5px solid rgba(255,255,255,.5)}
+.cta-btn.outline:hover{background:rgba(255,255,255,.1)}
+.cta-note{font-size:.76rem;color:rgba(255,255,255,.6)}
+
+footer{background:var(--dark);color:rgba(255,255,255,.45);text-align:center;padding:2rem;font-size:.8rem}
+footer strong{color:rgba(255,255,255,.75)}
+footer a{color:rgba(255,255,255,.45);text-decoration:none}
+footer a:hover{color:var(--blue-l)}
+
+@media(max-width:768px){
+  .hero{grid-template-columns:1fr;min-height:auto;padding:4rem 1.5rem 3rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .proc-steps{grid-template-columns:1fr 1fr}
+  .proc-steps::before{display:none}
+  .nav-links{display:none}
+  section{padding:3.5rem 1.5rem}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">
+    <div class="logo-icon">📚</div>
+    <div>
+      <div class="logo-text">学桥 Tokyo</div>
+      <span class="logo-sub">GAKUKYO · 东京华人补习</span>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#subjects">科目</a></li>
+    <li><a href="#plans">收费</a></li>
+    <li><a href="#teachers">老师</a></li>
+    <li><a href="#process">流程</a></li>
+    <li><a href="#reviews">评价</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <a href="#cta" class="nav-cta">免费试课</a>
+</nav>
+
+<div class="hero">
+  <div>
+    <div class="hero-eyebrow">东京 · 华人一对一补习</div>
+    <h1 class="hero-h1">在日本读书<br><em>不用一个人扛</em></h1>
+    <p class="hero-desc">华人老师，中文授课，帮你啃下日语、数学、英语。一对一或小班，在线面授随你选，针对日本学校课程与留学考试。</p>
+    <div class="hero-perks">
+      <div class="perk">华人老师，中文解释，听得懂</div>
+      <div class="perk">针对日本中小学/大学/JLPT/留考</div>
+      <div class="perk">在线/面授均可，时间灵活</div>
+      <div class="perk">免费试课，满意再续费</div>
+    </div>
+    <div class="hero-btns">
+      <a href="#cta" class="btn-blue">预约免费试课</a>
+      <a href="#subjects" class="btn-ghost">查看科目</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hstat"><div class="hstat-num">300+</div><div class="hstat-label">服务学生</div></div>
+      <div class="hstat"><div class="hstat-num">4.9★</div><div class="hstat-label">好评率</div></div>
+      <div class="hstat"><div class="hstat-num">1节</div><div class="hstat-label">免费试课</div></div>
+      <div class="hstat"><div class="hstat-num">8+</div><div class="hstat-label">科目覆盖</div></div>
+    </div>
+  </div>
+  <div>
+    <svg viewBox="0 0 460 480" xmlns="http://www.w3.org/2000/svg">
+      <rect width="460" height="480" fill="transparent"/>
+      <!-- 黑板 -->
+      <rect x="40" y="40" width="380" height="240" rx="8" fill="#1A3A1A"/>
+      <rect x="40" y="40" width="380" height="240" rx="8" fill="none" stroke="#2A4A2A" stroke-width="2"/>
+      <rect x="52" y="52" width="356" height="216" rx="4" fill="#1E3E1E"/>
+      <!-- 板书内容 -->
+      <text x="80" y="100" font-family="serif" font-size="18" fill="rgba(255,255,255,.85)" font-weight="bold">日本語能力試験</text>
+      <text x="80" y="130" font-family="serif" font-size="14" fill="rgba(255,255,255,.6)">N1 → N2 → N3</text>
+      <line x1="70" y1="145" x2="390" y2="145" stroke="rgba(255,255,255,.15)" stroke-width="1"/>
+      <text x="80" y="175" font-family="sans-serif" font-size="13" fill="rgba(255,255,255,.7)">y = ax² + bx + c</text>
+      <text x="80" y="200" font-family="sans-serif" font-size="12" fill="rgba(255,255,255,.5)">△ = b² - 4ac</text>
+      <line x1="70" y1="212" x2="390" y2="212" stroke="rgba(255,255,255,.15)" stroke-width="1"/>
+      <text x="80" y="240" font-family="sans-serif" font-size="12" fill="rgba(255,255,255,.6)">TOEFL / IELTS / EIKEN</text>
+      <!-- 粉笔托盘 -->
+      <rect x="40" y="280" width="380" height="16" rx="0 0 4 4" fill="#2A2A2A"/>
+      <rect x="60" y="282" width="28" height="8" rx="2" fill="white" opacity=".6"/>
+      <rect x="96" y="282" width="28" height="8" rx="2" fill="#FFD0D0" opacity=".7"/>
+      <rect x="132" y="282" width="28" height="8" rx="2" fill="#D0D0FF" opacity=".7"/>
+      <!-- 课桌椅 -->
+      <rect x="80" y="350" width="140" height="90" rx="4" fill="#C4955A" opacity=".8"/>
+      <rect x="85" y="355" width="130" height="80" rx="3" fill="#D4A568" opacity=".7"/>
+      <rect x="80" y="436" width="14" height="30" rx="2" fill="#A07840"/>
+      <rect x="206" y="436" width="14" height="30" rx="2" fill="#A07840"/>
+      <!-- 书本 -->
+      <rect x="92" y="368" width="50" height="62" rx="3" fill="#3A6AB8"/>
+      <rect x="95" y="371" width="44" height="56" rx="2" fill="#4A7AC8" opacity=".8"/>
+      <text x="117" y="395" text-anchor="middle" font-size="8" fill="white" opacity=".8">日本語</text>
+      <text x="117" y="408" text-anchor="middle" font-size="7" fill="white" opacity=".6">TEXTBOOK</text>
+      <rect x="148" y="374" width="42" height="56" rx="3" fill="#3A9A5A"/>
+      <text x="169" y="398" text-anchor="middle" font-size="8" fill="white" opacity=".8">数学</text>
+      <!-- 笔记本 -->
+      <rect x="240" y="350" width="140" height="100" rx="4" fill="#E8E8E8" opacity=".9"/>
+      <rect x="246" y="358" width="128" height="84" rx="2" fill="white"/>
+      <line x1="246" y1="375" x2="374" y2="375" stroke="#DDE" stroke-width="1"/>
+      <line x1="246" y1="390" x2="374" y2="390" stroke="#DDE" stroke-width="1"/>
+      <line x1="246" y1="405" x2="374" y2="405" stroke="#DDE" stroke-width="1"/>
+      <line x1="246" y1="420" x2="374" y2="420" stroke="#DDE" stroke-width="1"/>
+      <text x="260" y="371" font-size="8" fill="#3A6AB8" opacity=".7">授業ノート</text>
+      <rect x="240" y="446" width="14" height="30" rx="2" fill="#B0A088"/>
+      <rect x="366" y="446" width="14" height="30" rx="2" fill="#B0A088"/>
+      <!-- 说明 -->
+      <text x="230" y="472" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="10" fill="rgba(255,255,255,.3)">替换为老师/教学真实照片</text>
+    </svg>
+  </div>
+</div>
+
+<!-- 科目 -->
+<section id="subjects">
+  <div class="container">
+    <div class="sec-label">Subjects · 教学科目</div>
+    <h2 class="sec-title">覆盖主要科目</h2>
+    <p class="sec-desc">针对日本学校课程体系，从小学到大学均可辅导，也涵盖留学考试备考。</p>
+    <div class="subj-grid">
+      <div class="subj-card"><div class="subj-icon">🇯🇵</div><div class="subj-name">日语</div><p class="subj-desc">日常会话、读写、JLPT备考（N5–N1）、日本中学国語</p><div class="subj-tags"><span class="stag">JLPT</span><span class="stag">国語</span><span class="stag">日常会话</span></div></div>
+      <div class="subj-card"><div class="subj-icon">📐</div><div class="subj-name">数学</div><p class="subj-desc">日本中学/高中数学，微积分，统计，大学入学考试对应</p><div class="subj-tags"><span class="stag">中学数学</span><span class="stag">高校数学</span><span class="stag">受験</span></div></div>
+      <div class="subj-card"><div class="subj-icon">🌍</div><div class="subj-name">英语</div><p class="subj-desc">TOEFL/IELTS备考、日本英检（英語検定）、英会話</p><div class="subj-tags"><span class="stag">TOEFL</span><span class="stag">IELTS</span><span class="stag">英検</span></div></div>
+      <div class="subj-card"><div class="subj-icon">⚗️</div><div class="subj-name">理化生</div><p class="subj-desc">日本理系科目：物理、化学、生物，中文讲解概念难点</p><div class="subj-tags"><span class="stag">物理</span><span class="stag">化学</span><span class="stag">生物</span></div></div>
+      <div class="subj-card"><div class="subj-icon">🎓</div><div class="subj-name">留学考试</div><p class="subj-desc">EJU日本留学试验、JLPT、大学入学共通テスト备考</p><div class="subj-tags"><span class="stag">EJU</span><span class="stag">共通テスト</span></div></div>
+      <div class="subj-card"><div class="subj-icon">💼</div><div class="subj-name">商务日语</div><p class="subj-desc">职场日语、商务邮件写法、面试日语，在职华人进阶专用</p><div class="subj-tags"><span class="stag">ビジネス</span><span class="stag">就活</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 收费 -->
+<section id="plans">
+  <div class="container">
+    <div class="sec-label">Plans · 课程套餐</div>
+    <h2 class="sec-title">透明定价</h2>
+    <p class="sec-desc">第一节免费试课，满意再报名，不满意不收费。</p>
+    <div class="plans-grid">
+      <div class="plan-card">
+        <div class="plan-name">单次课</div>
+        <div class="plan-price">¥3,500 <span>/60分钟</span></div>
+        <ul class="plan-list">
+          <li>一对一授课</li>
+          <li>线上/面授均可</li>
+          <li>中文全程授课</li>
+          <li>课后笔记发送</li>
+        </ul>
+        <a href="#cta" class="plan-btn">预约试课</a>
+      </div>
+      <div class="plan-card featured">
+        <div class="plan-badge">最受欢迎</div>
+        <div class="plan-name">月课包（8节）</div>
+        <div class="plan-price">¥24,000 <span>/月</span></div>
+        <ul class="plan-list">
+          <li>一对一 × 8节/月</li>
+          <li>每节75分钟</li>
+          <li>定制学习计划</li>
+          <li>微信随时答疑</li>
+          <li>每月学习报告</li>
+        </ul>
+        <a href="#cta" class="plan-btn">预约试课</a>
+      </div>
+      <div class="plan-card">
+        <div class="plan-name">小班课（2–4人）</div>
+        <div class="plan-price">¥2,000 <span>/人/60分钟</span></div>
+        <ul class="plan-list">
+          <li>2–4人同一水平</li>
+          <li>互动学习更高效</li>
+          <li>线上小班为主</li>
+          <li>可自带朋友组班</li>
+        </ul>
+        <a href="#cta" class="plan-btn">了解详情</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 老师 -->
+<section id="teachers">
+  <div class="container">
+    <div class="sec-label">Teachers · 老师介绍</div>
+    <h2 class="sec-title">认识我们的老师</h2>
+    <p class="sec-desc">每位老师都是在日华人，有教学经验，中文授课，懂你的困境。</p>
+    <div class="teachers-grid">
+      <div class="teacher-card">
+        <div class="teacher-img">
+          <svg viewBox="0 0 280 180" xmlns="http://www.w3.org/2000/svg">
+            <rect width="280" height="180" fill="#EEF4FF"/>
+            <circle cx="140" cy="65" r="40" fill="#C8D8F8"/>
+            <ellipse cx="140" cy="65" rx="24" ry="28" fill="#B0C4F0"/>
+            <ellipse cx="140" cy="55" rx="26" ry="16" fill="#98B0E8"/>
+            <path d="M80,180 Q100,130 140,125 Q180,130 200,180Z" fill="#C8D8F8"/>
+            <text x="140" y="168" text-anchor="middle" font-family="Noto Sans SC" font-size="10" fill="#2060C8" opacity=".6">老师照片放这里</text>
+          </svg>
+        </div>
+        <div class="teacher-body">
+          <div class="teacher-name">陈老师</div>
+          <div class="teacher-title">日语 · JLPT备考专家</div>
+          <p class="teacher-desc">东京大学日语语言学硕士，有5年JLPT备考辅导经验，N1通过率95%以上。</p>
+          <div class="teacher-tags"><span class="ttag blue">日语</span><span class="ttag blue">JLPT</span><span class="ttag">国語</span></div>
+        </div>
+      </div>
+      <div class="teacher-card">
+        <div class="teacher-img">
+          <svg viewBox="0 0 280 180" xmlns="http://www.w3.org/2000/svg">
+            <rect width="280" height="180" fill="#EDF8F4"/>
+            <circle cx="140" cy="65" r="40" fill="#B8E8D0"/>
+            <ellipse cx="140" cy="65" rx="24" ry="28" fill="#98D8B8"/>
+            <ellipse cx="140" cy="55" rx="26" ry="16" fill="#7AC8A0"/>
+            <path d="M80,180 Q100,130 140,125 Q180,130 200,180Z" fill="#B8E8D0"/>
+            <text x="140" y="168" text-anchor="middle" font-family="Noto Sans SC" font-size="10" fill="#2A9A6E" opacity=".6">老师照片放这里</text>
+          </svg>
+        </div>
+        <div class="teacher-body">
+          <div class="teacher-name">李老师</div>
+          <div class="teacher-title">数学 · 理化 · 受験対応</div>
+          <p class="teacher-desc">早稻田大学数学专业，精通日本高中数学与大学入学考试体系，学生成绩提升明显。</p>
+          <div class="teacher-tags"><span class="ttag blue">数学</span><span class="ttag blue">物理</span><span class="ttag">共通テスト</span></div>
+        </div>
+      </div>
+      <div class="teacher-card">
+        <div class="teacher-img">
+          <svg viewBox="0 0 280 180" xmlns="http://www.w3.org/2000/svg">
+            <rect width="280" height="180" fill="#FFF8EE"/>
+            <circle cx="140" cy="65" r="40" fill="#F8DDB8"/>
+            <ellipse cx="140" cy="65" rx="24" ry="28" fill="#F0C898"/>
+            <ellipse cx="140" cy="55" rx="26" ry="16" fill="#E8B878"/>
+            <path d="M80,180 Q100,130 140,125 Q180,130 200,180Z" fill="#F8DDB8"/>
+            <text x="140" y="168" text-anchor="middle" font-family="Noto Sans SC" font-size="10" fill="#C88020" opacity=".6">老师照片放这里</text>
+          </svg>
+        </div>
+        <div class="teacher-body">
+          <div class="teacher-name">Wang Sensei</div>
+          <div class="teacher-title">英语 · TOEFL/IELTS</div>
+          <p class="teacher-desc">TOEFL 118分，IELTS 8.5，有丰富留学考试辅导经验，帮助多名学生考入英美顶校。</p>
+          <div class="teacher-tags"><span class="ttag blue">TOEFL</span><span class="ttag blue">IELTS</span><span class="ttag">英検1級</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 流程 -->
+<section id="process">
+  <div class="container">
+    <div class="sec-label">Flow · 报名流程</div>
+    <h2 class="sec-title">4步开始学习</h2>
+    <div class="proc-steps">
+      <div class="pstep"><div class="pstep-dot">1</div><div class="pstep-title">联系咨询</div><p class="pstep-desc">微信/LINE说明学习目标和当前水平，推荐合适老师</p></div>
+      <div class="pstep"><div class="pstep-dot">2</div><div class="pstep-title">免费试课</div><p class="pstep-desc">第一节课完全免费，感受教学方式，无压力体验</p></div>
+      <div class="pstep"><div class="pstep-dot">3</div><div class="pstep-title">制定计划</div><p class="pstep-desc">根据目标制定学习计划，选择课时套餐，灵活安排时间</p></div>
+      <div class="pstep"><div class="pstep-dot">4</div><div class="pstep-title">开始上课</div><p class="pstep-desc">正式开课，每节课后笔记发送，微信随时答疑跟进</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 评价 -->
+<section id="reviews">
+  <div class="container">
+    <div class="sec-label">Reviews · 学生评价</div>
+    <h2 class="sec-title">他们学有所成</h2>
+    <div class="rv-grid">
+      <div class="rv-card"><div class="rv-stars">★★★★★</div><p class="rv-text">日语N2一次通过！陈老师的教学方法很系统，每周给我整理错题，用中文解释语法让我终于搞懂了助词。</p><div class="rv-author">小磊 · N2备考</div><div class="rv-detail">日语JLPT · 2024.12</div></div>
+      <div class="rv-card"><div class="rv-stars">★★★★★</div><p class="rv-text">孩子刚转到日本学校，数学课完全跟不上。李老师用中文解释日本数学的表达方式，一个月后成绩明显提升。</p><div class="rv-author">张妈妈</div><div class="rv-detail">中学数学 · 2024.11</div></div>
+      <div class="rv-card"><div class="rv-stars">★★★★★</div><p class="rv-text">TOEFL从88分提到105分，花了三个月。Wang老师的阅读和听力技巧非常实用，比自己备考效率高多了。</p><div class="rv-author">Cindy</div><div class="rv-detail">TOEFL备考 · 2024.10</div></div>
+      <div class="rv-card"><div class="rv-stars">★★★★★</div><p class="rv-text">商务日语课让我在公司开会终于敢发言了，敬语用法之前总搞错，陈老师教了很多实用的职场表达，太受用了。</p><div class="rv-author">阿诚</div><div class="rv-detail">商务日语 · 2024.09</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="sec-label">FAQ · 常见问题</div>
+    <h2 class="sec-title">报名前看看</h2>
+    <div class="faq-list">
+      <div class="faq-item"><div class="faq-q">试课真的免费吗？有什么条件吗？<span class="faq-ico">＋</span></div><div class="faq-a">完全免费，没有任何条件。第一节课（60分钟）免费体验，试完满意再报名，不满意不强制续费，也不会推销。</div></div>
+      <div class="faq-item"><div class="faq-q">在线课还是面授课？效果有差别吗？<span class="faq-ico">＋</span></div><div class="faq-a">两种都可以，根据您的位置和偏好选择。在线课用Zoom，可以共享屏幕写字板，效果和面授相当。东京23区内的学生也可以选择面授。</div></div>
+      <div class="faq-item"><div class="faq-q">孩子日语完全不会，能学吗？<span class="faq-ico">＋</span></div><div class="faq-a">完全可以，从零开始也接受。老师会用中文教授日语，循序渐进，根据孩子的年龄和学习节奏定制进度。</div></div>
+      <div class="faq-item"><div class="faq-q">课程时间可以灵活安排吗？<span class="faq-ico">＋</span></div><div class="faq-a">完全可以，工作日晚上和周末均有课程。每月固定时间，也可以当月内灵活调课（提前24小时告知）。</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="container">
+    <div class="cta-inner">
+      <h2 class="cta-title">预约一节免费试课</h2>
+      <p class="cta-sub">告诉我们你想学什么、目前的水平，我们推荐最合适的老师。<br>第一节课完全免费，满意再续，没有任何压力。</p>
+      <div class="cta-btns">
+        <a href="https://line.me/ti/p/XXXXXXXX" class="cta-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          LINE 预约试课
+        </a>
+        <a href="weixin://dl/business" class="cta-btn outline">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="12" r="1"/><circle cx="15" cy="12" r="1"/><path d="M12 2C6.48 2 2 6.02 2 11c0 2.76 1.28 5.23 3.3 6.94L4 22l4.36-1.59A10.66 10.66 0 0 0 12 21c5.52 0 10-4.02 10-9S17.52 2 12 2z"/></svg>
+          微信：GAKUKYO_JP
+        </a>
+      </div>
+      <p class="cta-note">每日 10:00–21:00 · 中文服务 · 第一节免费</p>
+    </div>
+  </div>
+</section>
+
+<div style="background:#1A1A1A;border-top:1px solid #2A2A2A;border-bottom:1px solid #2A2A2A;padding:1.1rem 2rem;display:flex;align-items:center;justify-content:center;gap:1.5rem;flex-wrap:wrap;">
+  <p style="font-size:0.84rem;color:#888;margin:0;">🏗️ <strong style="color:#E8632A;">这个页面由墨金建站团队制作</strong> ——「帮东京华人小商家整理线上门面，当天上线，手机端优先」</p>
+  <a href="https://abm-mj.pages.dev" target="_blank" style="background:#E8632A;color:white;padding:0.45rem 1.2rem;border-radius:3px;font-size:0.82rem;font-weight:700;text-decoration:none;white-space:nowrap;flex-shrink:0;">了解建站服务 →</a>
+</div>
+
+<footer>
+  <p><strong>学桥 Tokyo · GAKUKYO</strong> — 东京华人补习教育</p>
+  <p style="margin-top:.4rem">© 2025 学桥Tokyo · 东京华人补习 · 日语数学英语一对一 · <a href="https://abm-mj.pages.dev" target="_blank">网站：墨金建站</a></p>
+</footer>
+
+<script>
+document.querySelectorAll('.faq-item').forEach(item=>{
+  item.addEventListener('click',()=>{
+    const o=item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+    if(!o)item.classList.add('open');
+  });
+});
+const obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting){x.target.style.opacity='1';x.target.style.transform='translateY(0)'}})},{threshold:.08});
+document.querySelectorAll('.subj-card,.plan-card,.teacher-card,.rv-card,.pstep').forEach(el=>{
+  el.style.cssText+='opacity:0;transform:translateY(16px);transition:opacity .5s,transform .5s';
+  obs.observe(el);
+});
+</script>
+</body>
+</html>
